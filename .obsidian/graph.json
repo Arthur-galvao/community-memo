@@ -1,0 +1,43 @@
+{
+ "showTags": false,
+ "showAttachments": false,
+ "hideUnresolved": true,
+ "showOrphans": true,
+ "colorGroups": [
+  {
+   "query": "path:Papers/",
+   "color": {
+    "a": 1,
+    "rgb": 5017087
+   }
+  },
+  {
+   "query": "path:Posts/",
+   "color": {
+    "a": 1,
+    "rgb": 16747069
+   }
+  },
+  {
+   "query": "path:Mapas/",
+   "color": {
+    "a": 1,
+    "rgb": 16765503
+   }
+  },
+  {
+   "query": "path:Temas/",
+   "color": {
+    "a": 1,
+    "rgb": 3785358
+   }
+  },
+  {
+   "query": "path:Briefings/",
+   "color": {
+    "a": 1,
+    "rgb": 11566335
+   }
+  }
+ ]
+}

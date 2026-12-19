@@ -1,0 +1,43 @@
+filters:
+  or:
+    - file.inFolder("Papers")
+    - file.inFolder("Posts")
+views:
+  - type: table
+    name: Papers por citações
+    filters:
+      and:
+        - file.inFolder("Papers")
+    order: [file.name, titulo, area, ano, tipo, nivel, citacoes]
+    sort:
+      - property: citacoes
+        direction: DESC
+  - type: table
+    name: Papers recentes
+    filters:
+      and:
+        - file.inFolder("Papers")
+        - nivel == "recente"
+    order: [file.name, titulo, area, data, tipo]
+    sort:
+      - property: data
+        direction: DESC
+  - type: table
+    name: Fundamentais por área
+    filters:
+      and:
+        - file.inFolder("Papers")
+        - nivel == "fundamental"
+    groupBy:
+      property: area
+      direction: ASC
+    order: [file.name, titulo, ano, citacoes]
+  - type: table
+    name: Posts por data
+    filters:
+      and:
+        - file.inFolder("Posts")
+    order: [file.name, titulo, autor, rede, area, data]
+    sort:
+      - property: data
+        direction: DESC
