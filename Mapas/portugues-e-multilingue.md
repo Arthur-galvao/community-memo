@@ -3,7 +3,7 @@ tags: [mapa, area/portugues-e-multilingue]
 ---
 # Português e multilíngue
 
-[Início](../README.md) · 152 papers · 1 posts · [catálogo com mais 600 papers](../Catalogo/portugues-e-multilingue.md)
+[Início](../README.md) · 152 papers · 3 posts · [catálogo com mais 600 papers](../Catalogo/portugues-e-multilingue.md)
 
 ## Panorama
 
@@ -266,8 +266,10 @@ Outra lacuna é o custo computacional. Quase nenhum trabalho mede energia ou cus
 | [google/fleurs](https://huggingface.co/datasets/google/fleurs) | Versão de fala do benchmark de tradução FLoRes, com 2009 frases paralelas em 102 idiomas e cerca de 10 horas de supervisão por idioma no treino. Os falantes do treino são diferentes dos de dev e teste. | 614 | #tema/multilingue #tema/audio #tema/benchmark #tema/dados |
 | [CohereLabs/aya_dataset](https://huggingface.co/datasets/CohereLabs/aya_dataset) | Dataset de instruction fine-tuning multilíngue com 204 mil pares de prompt e completion anotados por humanos na Aya Annotation Platform, do Cohere Labs, com dados demográficos dos anotadores. Cobre 65 idiomas, 71 com dialetos, e serve para treinar, ajustar e avaliar LLMs multilíngues. | 381 | #tema/multilingue #tema/instrucao #tema/dados #tema/avaliacao |
 
-## Posts (1)
+## Posts (3)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Modelo TTS pt-BR com menos de 1 MB roda em firmware ESP32](../Posts/X/2026-12-24-modelo-tts-pt-br-com-menos-de-1-mb-roda-em-firmware.md) | @semfence | X | 2026-12-24 |
+| [Autor detalha treino do Martelo-1 para português do Brasil](../Posts/X/2026-12-19-autor-detalha-treino-do-martelo-1-para-portugues-do.md) | @fabriciocarraro | X | 2026-12-19 |
 | [Last Translation Benchmark: tradução automática ainda não está resolvida](../Posts/Reddit/2026-09-04-last-translation-benchmark-traducao-automatica.md) | u/zouharvi | Reddit | 2026-09-04 |

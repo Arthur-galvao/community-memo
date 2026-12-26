@@ -3,7 +3,7 @@ tags: [mapa, area/matematica-e-ciencia]
 ---
 # Matemática, prova formal e ciência
 
-[Início](../README.md) · 160 papers · 21 posts · [catálogo com mais 168 papers](../Catalogo/matematica-e-ciencia.md)
+[Início](../README.md) · 160 papers · 24 posts · [catálogo com mais 168 papers](../Catalogo/matematica-e-ciencia.md)
 
 ## Panorama
 
@@ -290,10 +290,13 @@ Na frente de ciência, a lacuna central é a avaliação. O survey de agentes de
 | [openbmb/UltraData-Math](https://huggingface.co/datasets/openbmb/UltraData-Math) | Dataset de pré-treino matemático de larga escala com 290B+ tokens em três níveis progressivos: L1 (170,5B tokens de corpus web), L2 (33,7B selecionados por qualidade) e L3 (88B refinados em múltiplos formatos). Foi aplicado ao pré-treino matemático da série MiniCPM, sob licença Apache-2.0. | 313 | #tema/matematica #tema/pretreino #tema/dados |
 | [TIGER-Lab/MathInstruct](https://huggingface.co/datasets/TIGER-Lab/MathInstruct) | Dataset de instrução em matemática do projeto MAmmoTH, compilado de 13 datasets de racional matemático, seis deles curados no trabalho. Ele combina racionais de chain-of-thought (CoT) e program-of-thought (PoT) e cobre campos variados da matemática. | 312 | #tema/matematica #tema/instrucao #tema/dados #tema/cot |
 
-## Posts (21)
+## Posts (24)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [RAS aplica recursive self-improvement a campanhas científicas](../Posts/X/2026-12-25-ras-aplica-recursive-self-improvement-a-campanhas.md) | @yibo_02 | X | 2026-12-25 |
+| [Autor publica 158 páginas de matemática contra JEPA como base única](../Posts/X/2026-12-22-autor-publica-158-paginas-de-matematica-contra-jepa.md) | @SteinsCTH | X | 2026-12-22 |
+| [NVIDIA abre PhysicsNeMo para simulações científicas aceleradas](../Posts/X/2026-12-20-nvidia-abre-physicsnemo-para-simulacoes-cientificas.md) | @CrazyShyyt | X | 2026-12-20 |
 | [Sete entusiastas e agentes de IA resolvem o Problema #361 de Erdős em Lean 4](../Posts/X/2026-12-19-sete-entusiastas-e-agentes-de-ia-resolvem-o.md) | @RyanYanBuilds | X | 2026-12-19 |
 | [Matemáticos contestam provas Lean embaralhadas de Alpöge; MIT confirma 41 válidas](../Posts/X/2026-12-19-matematicos-contestam-provas-lean-embaralhadas-de.md) | @aeejazkhan | X | 2026-12-19 |
 | [Paper prova em Lean 4 que JEPA e LeJEPA colapsam para 1% de acurácia em todo ótimo global](../Posts/X/2026-12-18-paper-prova-em-lean-4-que-jepa-e-lejepa-colapsam.md) | @superalesha | X | 2026-12-18 |

@@ -157,9 +157,10 @@ O LoRA congela o peso original e aprende duas matrizes de posto baixo cujo produ
 - [torchtune](https://github.com/pytorch/torchtune): Biblioteca PyTorch para escrever, pós-treinar e experimentar com LLMs, com receitas prontas de treino. O repositório avisa que o desenvolvimento foi encerrado em 2025 e que a manutenção não está mais ativa. É licenciada em BSD 3.
 - [PEFT documentation](https://huggingface.co/docs/peft/main/en/index): Documenta??o oficial da biblioteca PEFT (Parameter-Efficient Fine-Tuning), que adapta modelos pr?-treinados grandes ajustando s? um pequeno n?mero de par?metros extras, com custo computacional e de armazenamento menor. A p?gina diz que a biblioteca ? integrada com Transformers, Diffusers e Accelerate e funciona como implementa??o de refer?ncia para muitos m?todos, al?m de listar guias de merging, quantiza??o e m?todos como LoRA, DoRA e AdaLoRA.
 
-## Posts (2)
+## Posts (3)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Alpie Seed 9B combina DoRA, GRPO e quantização de 4 bits](../Posts/X/2026-12-24-alpie-seed-9b-combina-dora-grpo-e-quantizacao-de-4.md) | @169Pi_ai | X | 2026-12-24 |
 | [Usando o próprio modelo como drafter com LoRA](../Posts/X/2026-12-15-usando-o-proprio-modelo-como-drafter-com-lora.md) | @PavloMolchanov | X | 2026-12-15 |
 | [Scaler 1: LoRA rank-32 para programar no espaço de pesos do Inkling-2-Mini](../Posts/X/2026-12-14-scaler-1-lora-rank-32-para-programar-no-espaco-de.md) | @HassamAbdulGani | X | 2026-12-14 |

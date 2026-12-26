@@ -250,11 +250,26 @@ O pré-treino é a etapa em que o modelo aprende padrões gerais prevendo tokens
 - [GPT-NeoX](https://github.com/EleutherAI/gpt-neox): Implementação de transformers autorregressivos com paralelismo de modelo em GPUs, baseada em Megatron e DeepSpeed. É a biblioteca da EleutherAI para treinar LLMs em escala, usada por dezenas de organizações e em modelos como Pythia e StableLM.
 - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research): Post de Sam McCandlish anuncia que a Anthropic vai bloquear pesquisas de pré-treinamento de LLMs no Claude a partir do próximo modelo Opus, com fallback visível para um modelo anterior. A empresa também descreve mudanças de treino que limitam o quanto novos modelos melhoram em métodos de pré-treinamento, arquiteturas e kernels, e defende leis que imponham pausas e supervisão a todos os laboratórios de fronteira.
 
-## Posts (11)
+## Posts (26)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Modelo JEPA de 109M supera modelo de 72B em alinhamento visual](../Posts/X/2026-12-25-modelo-jepa-de-109m-supera-modelo-de-72b-em.md) | @simplifyinAI | X | 2026-12-25 |
+| [Gated and Higher-Rank Delta Learning generaliza atualizações residuais](../Posts/X/2026-12-25-gated-and-higher-rank-delta-learning-generaliza.md) | @yifanzhang_ | X | 2026-12-25 |
+| [Polyphase Looped Language Models treina loops com mais estabilidade](../Posts/X/2026-12-25-polyphase-looped-language-models-treina-loops-com.md) | @zekunwang28 | X | 2026-12-25 |
+| [H-Net lê bytes crus e aprende onde cortar sem tokenizer](../Posts/X/2026-12-25-h-net-le-bytes-crus-e-aprende-onde-cortar-sem.md) | @GaoDalie_AI | X | 2026-12-25 |
+| [Sage-NCP-Preview-9B prevê próximo token e representação conceitual](../Posts/X/2026-12-25-sage-ncp-preview-9b-preve-proximo-token-e.md) | @ModelScope2022 | X | 2026-12-25 |
+| [LeT escala Transformers de 0,16B a 7B prevendo embeddings](../Posts/X/2026-12-24-let-escala-transformers-de-0-16b-a-7b-prevendo.md) | @SihanXuOfficial | X | 2026-12-24 |
+| [Meta compara expansões do residual stream e propõe ESC](../Posts/X/2026-12-24-meta-compara-expansoes-do-residual-stream-e-propoe.md) | @paperswithcodee | X | 2026-12-24 |
+| [Agente via MCP altera LR schedule usando índice de 360 técnicas](../Posts/X/2026-12-24-agente-via-mcp-altera-lr-schedule-usando-indice-de.md) | @wthagi | X | 2026-12-24 |
+| [Paper explica por que RL ajuda modelos de imagem mesmo com dados perfeitos](../Posts/X/2026-12-22-paper-explica-por-que-rl-ajuda-modelos-de-imagem.md) | @nicolasvelezb | X | 2026-12-22 |
+| [Resposta associa compressão ótima de tokens ao escalonamento de compute](../Posts/X/2026-12-21-resposta-associa-compressao-otima-de-tokens-ao.md) | @aliteracy | X | 2026-12-21 |
+| [Vocabulário menor melhora eficiência de MoEs](../Posts/X/2026-12-21-vocabulario-menor-melhora-eficiencia-de-moes.md) | @ChengLuo_lc | X | 2026-12-21 |
+| [Paper da Meta dá atenção bidireacional a LLM preservando KV cache](../Posts/X/2026-12-20-paper-da-meta-da-atencao-bidireacional-a-llm.md) | @TheAITimeline | X | 2026-12-20 |
+| [Pré-treino com brackets economiza 21B de tokens em modelo de 3B](../Posts/X/2026-12-20-pre-treino-com-brackets-economiza-21b-de-tokens-em.md) | @joelniklaus | X | 2026-12-20 |
 | [Anthropic amplia salvaguardas e bloqueia pesquisa de pré-treino de LLMs](../Posts/Hacker News/2026-12-19-anthropic-amplia-salvaguardas-e-bloqueia-pesquisa.md) | @surprisetalk | Hacker News | 2026-12-19 |
+| [Estudo da Meta sugere modelo de 1,28B em bytes superando tokens](../Posts/X/2026-12-19-estudo-da-meta-sugere-modelo-de-1-28b-em-bytes.md) | @CrazyShyyt | X | 2026-12-19 |
+| [Biblioteca indexa 118 especificações de pré-treino em 27 categorias](../Posts/X/2026-12-19-biblioteca-indexa-118-especificacoes-de-pre-treino.md) | @wthagi | X | 2026-12-19 |
 | [Weight Space Labs apresenta Theta, modelo de fundação de redes neurais](../Posts/X/2026-12-18-weight-space-labs-apresenta-theta-modelo-de.md) | @WeightSpaceLabs | X | 2026-12-18 |
 | [Livro do time de pós-treino da Hugging Face cobre o pipeline de treinar um LLM](../Posts/Reddit/2026-12-15-livro-do-time-de-pos-treino-da-hugging-face-cobre-o.md) | u/lewtun | Reddit | 2026-12-15 |
 | [SWE-PreTrain: modelo de 22,8M treinado só em traces de agentes](../Posts/X/2026-12-07-swe-pretrain-modelo-de-22-8m-treinado-so-em-traces.md) | @wenhaocha1 | X | 2026-12-07 |

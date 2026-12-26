@@ -5,11 +5,11 @@ tags: [tema/instrucao]
 
 O ajuste por instruções treina o modelo de forma supervisionada em pares de instrução e resposta. O objetivo é fazer com que ele siga comandos em vez de apenas continuar texto. O processo depende de curadoria cuidadosa e pode estreitar o estilo das respostas, além de reforçar a tendência de concordar com o usuário.
 
-**Temas vizinhos:** [Modelos pequenos (small language models)](modelos-pequenos.md), [Avaliação (evaluation)](avaliacao.md), [Raciocínio (reasoning)](raciocinio.md), [Multimodal](multimodal.md), [Pesos abertos (open weights)](pesos-abertos.md), [Cadeia de raciocínio (chain of thought, CoT)](cot.md)
+**Temas vizinhos:** [Modelos pequenos (small language models)](modelos-pequenos.md), [Avaliação (evaluation)](avaliacao.md), [Pesos abertos (open weights)](pesos-abertos.md), [Raciocínio (reasoning)](raciocinio.md), [Multimodal](multimodal.md), [Cadeia de raciocínio (chain of thought, CoT)](cot.md)
 
 [Início](../README.md)
 
-## Papers (149)
+## Papers (151)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -146,6 +146,8 @@ O ajuste por instruções treina o modelo de forma supervisionada em pares de in
 | [CodeT5+: Open Code Large Language Models for Code Understanding and Generation](../Papers/codigo/2305.07922-codet5-open-code-large-language-models-for-code.md) | 2023 | modelo |  | #tema/codigo #tema/pesos-abertos #tema/instrucao #tema/pretreino |
 | [RAFT: Adapting Language Model to Domain Specific RAG](../Papers/memoria-rag-contexto/2403.10131-raft-adapting-language-model-to-domain-specific-rag.md) | 2024 | metodo |  | #tema/rag #tema/cot #tema/instrucao |
 | [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](../Papers/memoria-rag-contexto/2310.11511-self-rag-learning-to-retrieve-generate-and-critique-through.md) | 2023 | metodo |  | #tema/rag #tema/verificacao #tema/instrucao #tema/autocorrecao |
+| [PandaLM: An Automatic Evaluation Benchmark for LLM Instruction Tuning Optimization](../Papers/avaliacao/2306.05087-pandalm-an-automatic-evaluation-benchmark-for-llm.md) | 2023 | benchmark |  | #tema/avaliacao #tema/juiz-llm #tema/instrucao #tema/pesos-abertos |
+| [JudgeLM: Fine-tuned Large Language Models are Scalable Judges](../Papers/avaliacao/2310.17631-judgelm-fine-tuned-large-language-models-are-scalable-judges.md) | 2023 | modelo |  | #tema/avaliacao #tema/juiz-llm #tema/pesos-abertos #tema/instrucao |
 | [Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond](../Papers/multimodal-e-mundo/2308.12966-qwen-vl-a-versatile-vision-language-model-for-understanding.md) | 2023 | modelo |  | #tema/multimodal #tema/visao #tema/imagem #tema/ocr #tema/instrucao |
 | [Video-ChatGPT: Towards Detailed Video Understanding via Large Vision and Language Models](../Papers/multimodal-e-mundo/2306.05424-video-chatgpt-towards-detailed-video-understanding-via.md) | 2023 | modelo |  | #tema/video #tema/multimodal #tema/instrucao #tema/dados #tema/avaliacao |
 | [BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models](../Papers/multimodal-e-mundo/2301.12597-blip-2-bootstrapping-language-image-pre-training-with.md) | 2023 | metodo |  | #tema/multimodal #tema/visao #tema/imagem #tema/peft #tema/instrucao |

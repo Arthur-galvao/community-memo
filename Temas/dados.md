@@ -9,7 +9,7 @@ Em IA, dados são o corpus de texto, imagens, áudio ou código usado no treino,
 
 [Início](../README.md)
 
-## Papers (234)
+## Papers (236)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -213,6 +213,8 @@ Em IA, dados são o corpus de texto, imagens, áudio ou código usado no treino,
 | [StarCoder 2 and The Stack v2: The Next Generation](../Papers/codigo/2402.19173-starcoder-2-and-the-stack-v2-the-next-generation.md) | 2024 | dataset |  | #tema/codigo #tema/dados #tema/pesos-abertos #tema/multilingue |
 | [SWE-Trail: History-Guided Trajectory Collection for Coding Agent Training](../Papers/codigo/2611.02074-swe-trail-history-guided-trajectory-collection-for-coding.md) | 2026 | metodo |  | #tema/dados #tema/agentes #tema/swe #tema/codigo |
 | [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](../Papers/codigo/2612.17181-3d-coding-foundations-representations-methods-benchmarks.md) | 2026 | survey |  | #tema/survey #tema/3d #tema/codigo #tema/multimodal #tema/benchmark #tema/dados |
+| [HellaSwag: Can a Machine Really Finish Your Sentence?](../Papers/avaliacao/1905.07830-hellaswag-can-a-machine-really-finish-your-sentence.md) | 2019 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/dados |
+| [Measuring Massive Multitask Language Understanding](../Papers/avaliacao/2009.03300-measuring-massive-multitask-language-understanding.md) | 2020 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/raciocinio #tema/dados |
 | [Follow the Gradient: Tracing Safety Degradation Back to Training Data](../Papers/avaliacao/2610.37481-follow-the-gradient-tracing-safety-degradation-back-to.md) | 2026 | metodo | 0 | #tema/seguranca #tema/dados #tema/alinhamento #tema/avaliacao |
 | [UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents](../Papers/avaliacao/2610.30932-userarena-benchmarking-interactive-user-simulation-for-long.md) | 2026 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/usuario-simulado #tema/agentes #tema/dados |
 | [Less is Enough: Synthesizing Diverse Data in Feature Space of LLMs](../Papers/interpretabilidade/2602.10388-less-is-enough-synthesizing-diverse-data-in-feature-space.md) | 2026 | metodo |  | #tema/sae #tema/dados #tema/dados-sinteticos #tema/interpretabilidade |
@@ -472,10 +474,21 @@ Em IA, dados são o corpus de texto, imagens, áudio ou código usado no treino,
 - [Hugging Face Daily Papers](https://huggingface.co/papers): Página de acompanhamento diário de artigos enviados pela comunidade, com abas diária, semanal e mensal. Serve para descobrir trabalhos recentes de multimodalidade e mundo por data.
 - [NuminaMath-CoT](https://huggingface.co/datasets/AI-MO/NuminaMath-CoT): Dataset de textos de matemática com cadeias de raciocínio, em formato parquet e idioma inglês, com tamanho entre 100 mil e 1 milhão de amostras. A página do Hugging Face indica licença Apache-2.0 e as tags aimo e math.
 
-## Posts (14)
+## Posts (25)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [H-Net lê bytes crus e aprende onde cortar sem tokenizer](../Posts/X/2026-12-25-h-net-le-bytes-crus-e-aprende-onde-cortar-sem.md) | @GaoDalie_AI | X | 2026-12-25 |
+| [Dataset aberto reúne 10.051 traces verificadas para small models](../Posts/X/2026-12-25-dataset-aberto-reune-10-051-traces-verificadas-para.md) | @NFT_Chen | X | 2026-12-25 |
+| [Horizon agrega sete fontes e gera briefing bilíngue com IA](../Posts/X/2026-12-25-horizon-agrega-sete-fontes-e-gera-briefing-bilingue.md) | @jackluos3lpo | X | 2026-12-25 |
+| [MMView melhora aprendizado multimodal tabular em 80 datasets](../Posts/X/2026-12-25-mmview-melhora-aprendizado-multimodal-tabular-em-80.md) | @predict_addict | X | 2026-12-25 |
+| [Autor mapeia 12 endpoints públicos da API fxtwitter para agentes](../Posts/X/2026-12-24-autor-mapeia-12-endpoints-publicos-da-api-fxtwitter.md) | @voidJan | X | 2026-12-24 |
+| [SOLO transforma trajetórias offline em RL on-policy para agentes](../Posts/X/2026-12-22-solo-transforma-trajetorias-offline-em-rl-on-policy.md) | @EthanMendes3 | X | 2026-12-22 |
+| [Paper SOLO treina agentes LLM com RL on-policy sem simulador](../Posts/X/2026-12-22-paper-solo-treina-agentes-llm-com-rl-on-policy-sem.md) | @arXivBangers | X | 2026-12-22 |
+| [Estudo da Meta sugere modelo de 1,28B em bytes superando tokens](../Posts/X/2026-12-19-estudo-da-meta-sugere-modelo-de-1-28b-em-bytes.md) | @CrazyShyyt | X | 2026-12-19 |
+| [Autor detalha treino do Martelo-1 para português do Brasil](../Posts/X/2026-12-19-autor-detalha-treino-do-martelo-1-para-portugues-do.md) | @fabriciocarraro | X | 2026-12-19 |
+| [Biblioteca indexa 118 especificações de pré-treino em 27 categorias](../Posts/X/2026-12-19-biblioteca-indexa-118-especificacoes-de-pre-treino.md) | @wthagi | X | 2026-12-19 |
+| [Google Research apresenta Model Specializer para customizar modelos](../Posts/X/2026-12-18-google-research-apresenta-model-specializer-para.md) | @GoogleResearch | X | 2026-12-18 |
 | [Antinuous lança plataforma de ajuste fino construída com a Context.dev](../Posts/X/2026-12-17-antinuous-lanca-plataforma-de-ajuste-fino.md) | @antinuous_ | X | 2026-12-17 |
 | [Livro do time de pós-treino da Hugging Face cobre o pipeline de treinar um LLM](../Posts/Reddit/2026-12-15-livro-do-time-de-pos-treino-da-hugging-face-cobre-o.md) | u/lewtun | Reddit | 2026-12-15 |
 | [Receita de agente de código treinada com 1,76M de sessões de 21 fontes](../Posts/X/2026-12-07-receita-de-agente-de-codigo-treinada-com-1-76m-de.md) | @wenhaocha1 | X | 2026-12-07 |

@@ -3,7 +3,7 @@ tags: [mapa, area/arquiteturas]
 ---
 # Arquiteturas e atenção
 
-[Início](../README.md) · 162 papers · 34 posts · [catálogo com mais 600 papers](../Catalogo/arquiteturas.md)
+[Início](../README.md) · 162 papers · 52 posts · [catálogo com mais 600 papers](../Catalogo/arquiteturas.md)
 
 ## Panorama
 
@@ -305,10 +305,28 @@ O acervo tem muita arquitetura e pouca avaliação padronizada. Não cobre bench
 | [sahibzada-allahyar/Obsidian-Memory-Transformer](https://github.com/sahibzada-allahyar/Obsidian-Memory-Transformer) | Arquitetura de LLM escrita em C++/CUDA otimizado, com um mecanismo de memória de longo prazo (LTM) voltado a janelas de contexto grandes. O autor a apresenta como uma arquitetura nova. | 183 | outra | #tema/memoria #tema/contexto-longo #tema/kernel |
 | [kyegomez/Open-Neon](https://github.com/kyegomez/Open-Neon) | Implementação em um único arquivo PyTorch de uma arquitetura aberta e orientada à pesquisa inspirada no Gemini 4 Neon, combinando backbone de mistura de especialistas esparsa com a atenção híbrida do Gemma 4. | 118 | ? | #tema/moe #tema/atencao #tema/hibrido |
 
-## Posts (34)
+## Posts (52)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [DiffuMamba-H-8B reduz pico de GPU e dobra throughput](../Posts/X/2026-12-25-diffumamba-h-8b-reduz-pico-de-gpu-e-dobra-throughput.md) | @VaibhavS_16 | X | 2026-12-25 |
+| [Gated and Higher-Rank Delta Learning generaliza atualizações residuais](../Posts/X/2026-12-25-gated-and-higher-rank-delta-learning-generaliza.md) | @yifanzhang_ | X | 2026-12-25 |
+| [Polyphase Looped Language Models treina loops com mais estabilidade](../Posts/X/2026-12-25-polyphase-looped-language-models-treina-loops-com.md) | @zekunwang28 | X | 2026-12-25 |
+| [Sage-NCP-Preview-9B prevê próximo token e representação conceitual](../Posts/X/2026-12-25-sage-ncp-preview-9b-preve-proximo-token-e.md) | @ModelScope2022 | X | 2026-12-25 |
+| [FloMoT usa difusão contínua sem verificação autorregressiva](../Posts/X/2026-12-25-flomot-usa-difusao-continua-sem-verificacao.md) | @xxxdemo9 | X | 2026-12-25 |
+| [LLM escreve pesos de Transformers looped sem gradiente descendente](../Posts/X/2026-12-25-llm-escreve-pesos-de-transformers-looped-sem.md) | @AhmedHeaklAI | X | 2026-12-25 |
+| [Paper sobre Loop Transformer combina loops paralelos e decodificação especulativa](../Posts/X/2026-12-24-paper-sobre-loop-transformer-combina-loops.md) | @rosinality | X | 2026-12-24 |
+| [LeT escala Transformers de 0,16B a 7B prevendo embeddings](../Posts/X/2026-12-24-let-escala-transformers-de-0-16b-a-7b-prevendo.md) | @SihanXuOfficial | X | 2026-12-24 |
+| [Recurloop preserva estado entre tokens em modelos looped](../Posts/X/2026-12-24-recurloop-preserva-estado-entre-tokens-em-modelos.md) | @GaoDalie_AI | X | 2026-12-24 |
+| [Panorama reúne 12 arquiteturas looped de outubro a dezembro](../Posts/X/2026-12-24-panorama-reune-12-arquiteturas-looped-de-outubro-a.md) | @TheTuringPost | X | 2026-12-24 |
+| [Meta compara expansões do residual stream e propõe ESC](../Posts/X/2026-12-24-meta-compara-expansoes-do-residual-stream-e-propoe.md) | @paperswithcodee | X | 2026-12-24 |
+| [Looped CNNs superam Looped ViTs com o mesmo número de parâmetros](../Posts/X/2026-12-24-looped-cnns-superam-looped-vits-com-o-mesmo-numero.md) | @askalphaxiv | X | 2026-12-24 |
+| [Autor aposta em looped transformers como próxima mudança de infra](../Posts/X/2026-12-22-autor-aposta-em-looped-transformers-como-proxima.md) | @eray_baydemir | X | 2026-12-22 |
+| [Memor usa Scene Memory compacta (1/16 do KV cache) e decoders flexíveis](../Posts/X/2026-12-22-memor-usa-scene-memory-compacta-1-16-do-kv-cache-e.md) | @YuchenZhan54250 | X | 2026-12-22 |
+| [Vocabulário menor melhora eficiência de MoEs](../Posts/X/2026-12-21-vocabulario-menor-melhora-eficiencia-de-moes.md) | @ChengLuo_lc | X | 2026-12-21 |
+| [NemoSand transplanta Engram ao Mistral 5 Nano sem novo treino](../Posts/X/2026-12-21-nemosand-transplanta-engram-ao-mistral-5-nano-sem.md) | @rna4219 | X | 2026-12-21 |
+| [Sequential separa estado e predição em Transformers](../Posts/X/2026-12-20-sequential-separa-estado-e-predicao-em-transformers.md) | @ryankim17920 | X | 2026-12-20 |
+| [Paper da Meta dá atenção bidireacional a LLM preservando KV cache](../Posts/X/2026-12-20-paper-da-meta-da-atencao-bidireacional-a-llm.md) | @TheAITimeline | X | 2026-12-20 |
 | [CORTEX: Mamba 130M com 94,3% em suites do BIG-Bench Hard sem thinking tokens](../Posts/X/2026-12-18-cortex-mamba-130m-com-94-3-em-suites-do-big-bench.md) | @unifiedenergy11 | X | 2026-12-18 |
 | [Diferença entre LLMs autorregressivos e LLMs de difusão](../Posts/X/2026-12-18-diferenca-entre-llms-autorregressivos-e-llms-de.md) | @akshay_pachaar | X | 2026-12-18 |
 | [Liquid AI apresenta ParaTTT para acelerar modelos recorrentes](../Posts/X/2026-12-18-liquid-ai-apresenta-parattt-para-acelerar-modelos.md) | @liquidai | X | 2026-12-18 |

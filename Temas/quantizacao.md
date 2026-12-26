@@ -236,10 +236,19 @@ Quantização é a redução da precisão numérica de pesos e ativações, por 
 - [TinyML and Efficient AI Computing (6.5940)](https://efficientml.ai/): Curso do MIT sobre computação de IA eficiente, focado em técnicas que viabilizam deep learning em dispositivos com poucos recursos. Os tópicos incluem compressão de modelos, poda, quantização, neural architecture search, treinamento distribuído, serving, paralelismo de modelos, compressão de gradientes e ajuste fino on-device, com aplicações a LLMs e modelos de difusão.
 - [Unsloth Docs](https://docs.unsloth.ai/): Documentação do Unsloth, framework de código aberto para rodar e treinar LLMs no próprio hardware local. Cobre treino com múltiplas GPUs, MoE, pré-treino continuado, treino com contexto de 500K, quantização-aware training e GGUF.
 
-## Posts (25)
+## Posts (34)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [MoKV dá memória externa dinâmica sem alongar o prompt](../Posts/X/2026-12-25-mokv-da-memoria-externa-dinamica-sem-alongar-o.md) | @yorori_yoroxi | X | 2026-12-25 |
+| [Quantização com grade espiral girada supera NF4 e INT4](../Posts/X/2026-12-25-quantizacao-com-grade-espiral-girada-supera-nf4-e.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [Razão áurea reduz erro de KV cache em 1.073× em 7B](../Posts/X/2026-12-25-razao-aurea-reduz-erro-de-kv-cache-em-1-073-em-7b.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [Neutrino-2 comprime Inkling-2-Mini 11× para 4,8 GB](../Posts/X/2026-12-25-neutrino-2-comprime-inkling-2-mini-11-para-4-8-gb.md) | @paperswithcodee | X | 2026-12-25 |
+| [Alpie Seed 9B combina DoRA, GRPO e quantização de 4 bits](../Posts/X/2026-12-24-alpie-seed-9b-combina-dora-grpo-e-quantizacao-de-4.md) | @169Pi_ai | X | 2026-12-24 |
+| [Neutrino-2 comprime modelo looped de 26,4B para 4,8 GB](../Posts/X/2026-12-24-neutrino-2-comprime-modelo-looped-de-26-4b-para-4-8.md) | @fermion_ai | X | 2026-12-24 |
+| [Nested-MoE evita checkpoints comprimidos por faixa de memória](../Posts/X/2026-12-24-nested-moe-evita-checkpoints-comprimidos-por-faixa.md) | @ethantsliu | X | 2026-12-24 |
+| [Magnitude 0.3.51 roda três modelos locais com quants próprios](../Posts/X/2026-12-24-magnitude-0-3-51-roda-tres-modelos-locais-com.md) | @tomgreenwald | X | 2026-12-24 |
+| [Manter últimos 128 tokens em BF16 reduz perda do KV em 2 bits](../Posts/X/2026-12-20-manter-ultimos-128-tokens-em-bf16-reduz-perda-do-kv.md) | @KurodaTech | X | 2026-12-20 |
 | [Cascade-3 roda em BF16 em máquina de 128 GB, diz autor](../Posts/X/2026-12-19-cascade-3-roda-em-bf16-em-maquina-de-128-gb-diz.md) | @plotarmordev | X | 2026-12-19 |
 | [PR no llama.cpp melhora a qualidade de modelos GGUF de 3 bits](../Posts/X/2026-12-19-pr-no-llama-cpp-melhora-a-qualidade-de-modelos-gguf.md) | @Oluwaphilemon1 | X | 2026-12-19 |
 | [Muse Glimmer 1.5: teste local em Mac mini M5 Pro mostra contexto de 1M](../Posts/X/2026-12-19-muse-glimmer-1-5-teste-local-em-mac-mini-m5-pro.md) | @pratikg | X | 2026-12-19 |

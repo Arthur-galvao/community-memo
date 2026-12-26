@@ -3,7 +3,7 @@ tags: [mapa, area/modelos-pequenos-e-local]
 ---
 # Modelos pequenos e LLM local
 
-[Início](../README.md) · 158 papers · 57 posts · [catálogo com mais 600 papers](../Catalogo/modelos-pequenos-e-local.md)
+[Início](../README.md) · 158 papers · 62 posts · [catálogo com mais 600 papers](../Catalogo/modelos-pequenos-e-local.md)
 
 ## Panorama
 
@@ -283,10 +283,15 @@ A base cobre bem compressão, destilação e sistemas, mas há buracos. Quase tu
 | [leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet) | Runtime em Swift e Metal que roda grandes modelos Qwen MoE localmente em dispositivos Apple, fazendo streaming dos pesos dos especialistas a partir do armazenamento. Segundo o projeto, permite rodar modelos de 35B e 80B com pouca RAM, inclusive em iPhone, sob licença Apache-2.0. | 680 | Apache-2.0 | #tema/moe #tema/on-device #tema/modelos-pequenos |
 | [logitcai/tinybrain](https://github.com/logitcai/tinybrain) | Pequeno modelo de linguagem chinês-first construído do zero: dataset aberto de 60B tokens, tokenizer, arquitetura mHC + Engram + MoE e pré-treinamento até RL, tudo em PyTorch. | 642 | MIT | #tema/pretreino #tema/moe #tema/dados #tema/pesos-abertos |
 
-## Posts (57)
+## Posts (62)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Choir Choir propõe modelo tiny com loops em experts e entre eles](../Posts/X/2026-12-25-choir-choir-propoe-modelo-tiny-com-loops-em-experts.md) | @puhcko | X | 2026-12-25 |
+| [Spark-ACE é harness local feito para modelos de 1,7B e 4B](../Posts/X/2026-12-25-spark-ace-e-harness-local-feito-para-modelos-de-1.md) | @SparkLLM | X | 2026-12-25 |
+| [Neutrino-2 comprime Inkling-2-Mini 11× para 4,8 GB](../Posts/X/2026-12-25-neutrino-2-comprime-inkling-2-mini-11-para-4-8-gb.md) | @paperswithcodee | X | 2026-12-25 |
+| [Magnitude 0.3.51 roda três modelos locais com quants próprios](../Posts/X/2026-12-24-magnitude-0-3-51-roda-tres-modelos-locais-com.md) | @tomgreenwald | X | 2026-12-24 |
+| [Inkling 2 Mini roda em MacBook com world models simbólicos](../Posts/X/2026-12-22-inkling-2-mini-roda-em-macbook-com-world-models.md) | @ysu_nlp | X | 2026-12-22 |
 | [Hugging Face destaca Cascade-3, MoE de 30B com 3B ativos](../Posts/X/2026-12-19-hugging-face-destaca-cascade-3-moe-de-30b-com-3b.md) | @HuggingPapers | X | 2026-12-19 |
 | [HuggingPapers aponta contexto de 1M e modo de raciocínio no Cascade-3](../Posts/X/2026-12-19-huggingpapers-aponta-contexto-de-1m-e-modo-de.md) | @HuggingPapers | X | 2026-12-19 |
 | [Cascade-3 roda em BF16 em máquina de 128 GB, diz autor](../Posts/X/2026-12-19-cascade-3-roda-em-bf16-em-maquina-de-128-gb-diz.md) | @plotarmordev | X | 2026-12-19 |

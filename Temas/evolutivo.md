@@ -59,8 +59,9 @@ Métodos evolutivos mantêm uma população de soluções e aplicam variação e
 - [aiming-lab/MetaClaw](https://github.com/aiming-lab/MetaClaw): Projeto em Python e MIT em que o agente aprende e evolui apenas conversando, segundo o autor. Os tópicos incluem aprendizado contínuo, LoRA, meta-aprendizado, aprendizado online e reinforcement learning.
 - [alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill): Sistema inspirado em autoresearch que faz uma skill evoluir em ciclo: avalia, melhora, testa e mantém ou reverte. Segundo o autor, é feito para o Claude Code.
 
-## Posts (1)
+## Posts (2)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [RAS aplica recursive self-improvement a campanhas científicas](../Posts/X/2026-12-25-ras-aplica-recursive-self-improvement-a-campanhas.md) | @yibo_02 | X | 2026-12-25 |
 | [Evolution Strategies para ajustar LLMs de até 8B sem backprop](../Posts/X/2026-12-11-evolution-strategies-para-ajustar-llms-de-ate-8b.md) | @HowToPrompt__ | X | 2026-12-11 |

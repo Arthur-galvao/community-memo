@@ -3,7 +3,7 @@ tags: [mapa, area/codigo]
 ---
 # Código e engenharia de software
 
-[Início](../README.md) · 166 papers · 55 posts · [catálogo com mais 600 papers](../Catalogo/codigo.md)
+[Início](../README.md) · 166 papers · 62 posts · [catálogo com mais 600 papers](../Catalogo/codigo.md)
 
 ## Panorama
 
@@ -306,10 +306,16 @@ Por fim, a própria medição virou tema. SWE-Bench+ [SWE-Bench+: Enhanced Codin
 | [code-search-net/code_search_net](https://huggingface.co/datasets/code-search-net/code_search_net) | Corpus com 2 milhões de pares de comentário e código vindos de bibliotecas open source do GitHub, em várias linguagens de programação. Foi reunido para o CodeSearchNet Challenge, que explora recuperação de código a partir de linguagem natural. | 344 | #tema/codigo #tema/dados #tema/embeddings |
 | [nampdn-ai/tiny-codes](https://huggingface.co/datasets/nampdn-ai/tiny-codes) | Dataset sintético com 1,6 milhão de trechos curtos e claros de código para ajudar LLMs a raciocinar em linguagem natural e de programação, cobrindo Python, TypeScript, Rust, C++, SQL, Cypher e outras. | 313 | #tema/dados-sinteticos #tema/codigo #tema/raciocinio #tema/dados |
 
-## Posts (55)
+## Posts (62)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Alinhamento geral de chat melhora 14B em 9,2 pontos em código](../Posts/X/2026-12-25-alinhamento-geral-de-chat-melhora-14b-em-9-2-pontos.md) | @che_shr_cat | X | 2026-12-25 |
+| [Autor mostra primeiro framework web full-stack escrito em Blood](../Posts/X/2026-12-24-autor-mostra-primeiro-framework-web-full-stack.md) | @taylorotwell | X | 2026-12-24 |
+| [Lista com 10 repositórios de motion design para agentes de código](../Posts/X/2026-12-24-lista-com-10-repositorios-de-motion-design-para.md) | @pixclipper | X | 2026-12-24 |
+| [Ship-it entrega pipeline de ideia a PR para coding agents](../Posts/X/2026-12-21-ship-it-entrega-pipeline-de-ideia-a-pr-para-coding.md) | @samsantosb | X | 2026-12-21 |
+| [Vercel lança toolchain para código de máquina escrito por agentes](../Posts/X/2026-12-20-vercel-lanca-toolchain-para-codigo-de-maquina.md) | @ctatedev | X | 2026-12-20 |
+| [ZeroChrome reescreve Remotion em Rattle e cai para 337 KB](../Posts/X/2026-12-20-zerochrome-reescreve-remotion-em-rattle-e-cai-para.md) | @Av1dlive | X | 2026-12-20 |
 | [Anthropic divulga Rattle, linguagem de programação verificável, em preview](../Posts/X/2026-12-18-anthropic-divulga-rattle-linguagem-de-programacao.md) | @deedydas | X | 2026-12-18 |
 | [Anthropic cria Rattle, linguagem tipo Rust com verificação formal](../Posts/Reddit/2026-12-18-anthropic-cria-rattle-linguagem-tipo-rust-com.md) | u/Effective_Scheme2158 | Reddit | 2026-12-18 |
 | [Post destaca Rattle, linguagem da Anthropic para provar programas](../Posts/X/2026-12-18-post-destaca-rattle-linguagem-da-anthropic-para.md) | @kimmonismus | X | 2026-12-18 |
@@ -364,4 +370,5 @@ Por fim, a própria medição virou tema. SWE-Bench+ [SWE-Bench+: Enhanced Codin
 | [Antigravity: dicas para gastar menos tokens](../Posts/X/2026-10-30-antigravity-dicas-para-gastar-menos-tokens.md) | @EdwinCh43136084 | X | 2026-10-30 |
 | [Checklist de segurança para vibe coders](../Posts/X/2026-10-19-checklist-de-seguranca-para-vibe-coders.md) | @buffering_capy | X | 2026-10-19 |
 | [Curso de 1 hora do Claude Opus 5.5](../Posts/X/2026-10-11-curso-de-1-hora-do-claude-opus-5-5.md) | @deanwperkins | X | 2026-10-11 |
+| [Bend 2 usa checagem de provas para bloquear erros de IA](../Posts/X/2026-09-17-bend-2-usa-checagem-de-provas-para-bloquear-erros.md) | @VictorTaelin | X | 2026-09-17 |
 | [Lista de projetos open source de IA hospedados no GitHub](../Posts/Threads/2026-09-16-lista-de-projetos-open-source-de-ia-hospedados-no.md) | @digibreadpty | Threads | 2026-09-16 |

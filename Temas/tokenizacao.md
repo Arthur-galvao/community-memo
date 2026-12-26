@@ -72,8 +72,12 @@ A tokenização converte texto em símbolos discretos do vocabulário, em geral 
 - [huggingface/tokenizers](https://github.com/huggingface/tokenizers): Motor de tokenização veloz otimizado para pesquisa e produção. Suporta os modelos BPE, Unigram, WordPiece e WordLevel com o pipeline completo de normalização, pré-tokenização e pós-processamento.
 - [CS336: Language Modeling from Scratch](https://stanford-cs336.github.io/spring2025/): Disciplina de Stanford que ensina a construir um modelo de linguagem do zero. As tarefas cobrem tokenizador, arquitetura e otimizador, leis de escala e conversão de dumps crus do Common Crawl em dados de pretreino utilizáveis.
 
-## Posts (1)
+## Posts (5)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [H-Net lê bytes crus e aprende onde cortar sem tokenizer](../Posts/X/2026-12-25-h-net-le-bytes-crus-e-aprende-onde-cortar-sem.md) | @GaoDalie_AI | X | 2026-12-25 |
+| [Resposta associa compressão ótima de tokens ao escalonamento de compute](../Posts/X/2026-12-21-resposta-associa-compressao-otima-de-tokens-ao.md) | @aliteracy | X | 2026-12-21 |
+| [Vocabulário menor melhora eficiência de MoEs](../Posts/X/2026-12-21-vocabulario-menor-melhora-eficiencia-de-moes.md) | @ChengLuo_lc | X | 2026-12-21 |
+| [Estudo da Meta sugere modelo de 1,28B em bytes superando tokens](../Posts/X/2026-12-19-estudo-da-meta-sugere-modelo-de-1-28b-em-bytes.md) | @CrazyShyyt | X | 2026-12-19 |
 | [Next-Concept Models geram texto por conceitos hierárquicos mais rápido que difusão](../Posts/X/2026-10-14-next-concept-models-geram-texto-por-conceitos.md) | @Azaliamirh | X | 2026-10-14 |

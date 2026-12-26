@@ -103,10 +103,13 @@ O GRPO é uma variante de aprendizado por reforço em que a vantagem de cada res
 - [verl](https://github.com/volcengine/verl): Biblioteca de treino por reforço para LLMs inspirada no Volcano Engine. É usada para rodar algoritmos como GRPO e PPO em modelos de raciocínio.
 - [TRL (Transformers Reinforcement Learning)](https://huggingface.co/docs/trl): Biblioteca completa para treinar modelos de linguagem com SFT, GRPO, DPO, modelagem de recompensa e outros métodos. Inclui o AsyncGRPOTrainer estável, que desacopla geração e treino com um servidor vLLM. Documenta integrações com PEFT, DeepSpeed, Unsloth e vLLM.
 
-## Posts (5)
+## Posts (8)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Método supera SFT e GRPO quando o modelo falha em todos os rollouts](../Posts/X/2026-12-25-metodo-supera-sft-e-grpo-quando-o-modelo-falha-em.md) | @ShubhamPat1556 | X | 2026-12-25 |
+| [Nesterov Policy Optimization estabiliza RL assíncrono sem esquecimento](../Posts/X/2026-12-25-nesterov-policy-optimization-estabiliza-rl.md) | @paperswithcodee | X | 2026-12-25 |
+| [Alpie Seed 9B combina DoRA, GRPO e quantização de 4 bits](../Posts/X/2026-12-24-alpie-seed-9b-combina-dora-grpo-e-quantizacao-de-4.md) | @169Pi_ai | X | 2026-12-24 |
 | [Doze métodos de RL pós-treino para raciocínio de LLMs, de 2017 a 2026](../Posts/X/2026-12-18-doze-metodos-de-rl-pos-treino-para-raciocinio-de.md) | @TheTuringPost | X | 2026-12-18 |
 | [Ora leva infra de RL de LLM para robótica com Miles e SGLang](../Posts/X/2026-12-16-ora-leva-infra-de-rl-de-llm-para-robotica-com-miles.md) | @radixark | X | 2026-12-16 |
 | [NVIDIA usa TensorRT LLM como rollout no NeMo RL e lidera tempo de treino GRPO](../Posts/X/2026-12-14-nvidia-usa-tensorrt-llm-como-rollout-no-nemo-rl-e.md) | @NVIDIAAIInfra | X | 2026-12-14 |

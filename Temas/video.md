@@ -126,10 +126,15 @@ Vídeo é uma sequência de quadros com dinâmica temporal, usada em tarefas de 
 - [Awesome Multimodal Large Language Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models): Lista curada que acompanha a literatura de MLLMs, organizada por tópicos como modelos, benchmarks, alucinação, raciocínio e agentes. Reúne links para papers, código e demos de cada entrada.
 - [Stability AI Generative Models](https://github.com/Stability-AI/generative-models): Repositório da Stability AI com modelos generativos de imagem e vídeo, incluindo a base do Stable Video Diffusion e do SDXL. Oferece código de treino e inferência para difusão latente em escala.
 
-## Posts (20)
+## Posts (25)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Lista com 10 repositórios de motion design para agentes de código](../Posts/X/2026-12-24-lista-com-10-repositorios-de-motion-design-para.md) | @pixclipper | X | 2026-12-24 |
+| [WorldFlow gera estado do mundo antes dos pixels em vídeo](../Posts/X/2026-12-24-worldflow-gera-estado-do-mundo-antes-dos-pixels-em.md) | @paperswithcodee | X | 2026-12-24 |
+| [ZeroChrome reescreve Remotion em Rattle e cai para 337 KB](../Posts/X/2026-12-20-zerochrome-reescreve-remotion-em-rattle-e-cai-para.md) | @Av1dlive | X | 2026-12-20 |
+| [Astra 6.3 edita vídeo guiado por tutoriais e skill de gosto](../Posts/X/2026-12-19-astra-6-3-edita-video-guiado-por-tutoriais-e-skill.md) | @beegnyc | X | 2026-12-19 |
+| [AndrewFrames reescreve o HyperFrames na linguagem Rattle](../Posts/X/2026-12-19-andrewframes-reescreve-o-hyperframes-na-linguagem.md) | @bndrw88 | X | 2026-12-19 |
 | [OpenAI lança GPT-Live-1.2 com vídeo full-duplex e 15 novas vozes](../Posts/X/2026-12-18-openai-lanca-gpt-live-1-2-com-video-full-duplex-e.md) | @OpenAI | X | 2026-12-18 |
 | [Qwen4 e Gemma 4 editando vídeo via Ollama com 73 ferramentas](../Posts/Reddit/2026-12-17-qwen4-e-gemma-4-editando-video-via-ollama-com-73.md) | u/gouterz | Reddit | 2026-12-17 |
 | [Claude reconstrói quarto em Blender a partir de vídeo de 33 segundos](../Posts/Reddit/2026-12-16-claude-reconstroi-quarto-em-blender-a-partir-de.md) | u/TiElixir | Reddit | 2026-12-16 |

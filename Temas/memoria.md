@@ -173,10 +173,16 @@ Memória, em sistemas de IA, é o conjunto de mecanismos que preservam informaç
 - [Letta Documentation](https://docs.letta.com/): Documentação do Letta, descrito como a plataforma para construir agentes com estado. Cobre o Agent SDK e os conceitos de agentes stateful e conversas.
 - [Mem0 Documentation](https://docs.mem0.ai/): Documentação do Mem0, 'Build AI apps that remember': memória de longo prazo para agentes que persiste entre sessões, ferramentas e execuções. Cobre a plataforma, a versão open source, integrações e referência de API.
 
-## Posts (32)
+## Posts (38)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [MoKV dá memória externa dinâmica sem alongar o prompt](../Posts/X/2026-12-25-mokv-da-memoria-externa-dinamica-sem-alongar-o.md) | @yorori_yoroxi | X | 2026-12-25 |
+| [Knowledge Compiler organiza documentos em memória local para agentes](../Posts/X/2026-12-25-knowledge-compiler-organiza-documentos-em-memoria.md) | @YanzhuT95936 | X | 2026-12-25 |
+| [Autor relata 4,2M de tokens em memória fixa abaixo de 12 MB](../Posts/X/2026-12-25-autor-relata-4-2m-de-tokens-em-memoria-fixa-abaixo.md) | @RealAntonShur | X | 2026-12-25 |
+| [Memor usa Scene Memory compacta (1/16 do KV cache) e decoders flexíveis](../Posts/X/2026-12-22-memor-usa-scene-memory-compacta-1-16-do-kv-cache-e.md) | @YuchenZhan54250 | X | 2026-12-22 |
+| [NemoSand transplanta Engram ao Mistral 5 Nano sem novo treino](../Posts/X/2026-12-21-nemosand-transplanta-engram-ao-mistral-5-nano-sem.md) | @rna4219 | X | 2026-12-21 |
+| [Fast Weight External Memory dá memória sem gradientes em tempo de teste](../Posts/X/2026-12-21-fast-weight-external-memory-da-memoria-sem.md) | @paperswithcodee | X | 2026-12-21 |
 | [Intern, sistema de IA pessoal da Nace AI que combina modelos pequenos e grandes](../Posts/X/2026-12-18-intern-sistema-de-ia-pessoal-da-nace-ai-que-combina.md) | @Sumanth_077 | X | 2026-12-18 |
 | [Cinco skills para Claude Code e o que cada uma faz](../Posts/X/2026-12-17-cinco-skills-para-claude-code-e-o-que-cada-uma-faz.md) | @honchodotdev | X | 2026-12-17 |
 | [AutoRAG Agent: RAG open-source em arquivos locais e mensageiros, sem migrar dados](../Posts/Reddit/2026-12-17-autorag-agent-rag-open-source-em-arquivos-locais-e.md) | u/jeffrey-0711 | Reddit | 2026-12-17 |

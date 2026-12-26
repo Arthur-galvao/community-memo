@@ -94,10 +94,12 @@ Imagem, em IA, é uma entrada ou saída visual estática, muitas vezes represent
 - [gsdf/EasyNegative](https://huggingface.co/datasets/gsdf/EasyNegative): Embedding negativo treinado com o modelo Counterfeit, feito para a pasta de embeddings do Stable Diffusion WebUI. O autor avisa que pode ser usado com outros modelos, mas a eficácia não é garantida.
 - [Stability AI Generative Models](https://github.com/Stability-AI/generative-models): Repositório da Stability AI com modelos generativos de imagem e vídeo, incluindo a base do Stable Video Diffusion e do SDXL. Oferece código de treino e inferência para difusão latente em escala.
 
-## Posts (11)
+## Posts (13)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Bob 1.2 acelera modelagem em relação ao Blender](../Posts/X/2026-12-24-bob-1-2-acelera-modelagem-em-relacao-ao-blender.md) | @bndrw88 | X | 2026-12-24 |
+| [Paper explica por que RL ajuda modelos de imagem mesmo com dados perfeitos](../Posts/X/2026-12-22-paper-explica-por-que-rl-ajuda-modelos-de-imagem.md) | @nicolasvelezb | X | 2026-12-22 |
 | [Intelligence põe Mistral 5 Flash em teste de geração de imagem e vê custo menor](../Posts/X/2026-12-18-intelligence-poe-mistral-5-flash-em-teste-de.md) | @Intelligence_ai | X | 2026-12-18 |
 | [Showcase de fine-tune do Juggernaut Moss turbo com fluxo simples para o Moss Image](../Posts/Reddit/2026-12-15-showcase-de-fine-tune-do-juggernaut-moss-turbo-com.md) | u/COMPLOGICGADH | Reddit | 2026-12-15 |
 | [Cena em 3D feita com GPT-6.3 em 12 horas, segundo autor](../Posts/Reddit/2026-12-12-cena-em-3d-feita-com-gpt-6-3-em-12-horas-segundo.md) | u/Gab1024 | Reddit | 2026-12-12 |

@@ -9,7 +9,7 @@ A recompensa é um sinal numérico que informa ao algoritmo o quanto uma ação 
 
 [Início](../README.md)
 
-## Papers (204)
+## Papers (207)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -213,6 +213,9 @@ A recompensa é um sinal numérico que informa ao algoritmo o quanto uma ação 
 | [VBVR-Pro: A Scalable and Verifiable Suite for Native Visual Reasoning](../Papers/codigo/2608.26105-vbvr-pro-a-scalable-and-verifiable-suite-for-native-visual.md) | 2026 | dataset |  | #tema/multimodal #tema/visao #tema/video #tema/raciocinio #tema/recompensa |
 | [TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](../Papers/codigo/2612.04874-tmin-efficiently-post-training-terminal-agents-enables.md) | 2026 | sistema | 0 | #tema/rl #tema/recompensa #tema/agentes #tema/testes #tema/custo #tema/pesos-abertos |
 | [A Multi-Task Embedder For Retrieval Augmented LLMs](../Papers/memoria-rag-contexto/2310.07554-a-multi-task-embedder-for-retrieval-augmented-llms.md) | 2023 | modelo |  | #tema/rag #tema/embeddings #tema/destilacao #tema/recompensa |
+| [Multimodal RewardBench: Holistic Evaluation of Reward Models for Vision Language Models](../Papers/avaliacao/2502.14191-multimodal-rewardbench-holistic-evaluation-of-reward-models.md) | 2025 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/juiz-llm #tema/multimodal #tema/recompensa |
+| [Prometheus: Inducing Fine-grained Evaluation Capability in Language Models](../Papers/avaliacao/2310.08491-prometheus-inducing-fine-grained-evaluation-capability-in.md) | 2023 | modelo |  | #tema/avaliacao #tema/juiz-llm #tema/pesos-abertos #tema/recompensa |
+| [VL-RewardBench: A Challenging Benchmark for Vision-Language Generative Reward Models](../Papers/avaliacao/2411.17451-vl-rewardbench-a-challenging-benchmark-for-vision-language.md) | 2024 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/recompensa #tema/multimodal #tema/alucinacao |
 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](../Papers/avaliacao/2610.39264-online-dense-reinforcement-learning-with-planning-grounding.md) | 2026 | metodo | 0 | #tema/agentes #tema/rl #tema/recompensa #tema/uso-de-computador #tema/visao #tema/avaliacao |
 | [Towards Understanding Sycophancy in Language Models](../Papers/seguranca-e-honestidade/2310.13548-towards-understanding-sycophancy-in-language-models.md) | 2023 | analise |  | #tema/sicofancia #tema/alinhamento #tema/rlhf #tema/recompensa #tema/avaliacao |
 | [InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models](../Papers/multimodal-e-mundo/2504.10479-internvl3-exploring-advanced-training-and-test-time-recipes.md) | 2025 | modelo |  | #tema/multimodal #tema/visao #tema/pretreino #tema/posicional #tema/recompensa #tema/pesos-abertos |
@@ -236,10 +239,11 @@ A recompensa é um sinal numérico que informa ao algoritmo o quanto uma ação 
 - [Preference Tuning LLMs with Direct Preference Optimization Methods](https://huggingface.co/blog/pref-tuning): Avaliação empírica de DPO, IPO e KTO em modelos de 7B, com varredura de hiperparâmetros como beta e avaliação no MT-Bench. Conclui que DPO é o mais robusto no conjunto, e inclui adendo sobre um erro corrigido na implementação de IPO no TRL.
 - [PRM800K](https://github.com/openai/prm800k): Dataset de supervisão de processo com 800 mil rótulos de corretude por passo em soluções de problemas do MATH. Acompanha o artigo Let's Verify Step by Step.
 
-## Posts (7)
+## Posts (8)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Pedagogical RL usa professor privilegiado para ensinar o próprio LLM](../Posts/X/2026-12-22-pedagogical-rl-usa-professor-privilegiado-para.md) | @souradipchakr18 | X | 2026-12-22 |
 | [Doze métodos de RL pós-treino para raciocínio de LLMs, de 2017 a 2026](../Posts/X/2026-12-18-doze-metodos-de-rl-pos-treino-para-raciocinio-de.md) | @TheTuringPost | X | 2026-12-18 |
 | [Juiz de qualidade que avalia explicações do modelo faz monitores falharem, sugere paper](../Posts/X/2026-12-18-juiz-de-qualidade-que-avalia-explicacoes-do-modelo.md) | @OwainEvans_UK | X | 2026-12-18 |
 | [RULER: critérios de recompensa em inglês avaliados por LLM no GRPO](../Posts/X/2026-11-30-ruler-criterios-de-recompensa-em-ingles-avaliados.md) | @akshay_pachaar | X | 2026-11-30 |

@@ -67,10 +67,11 @@ Monitoramento é a observação contínua de entradas, saídas, ações e métri
 - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research): Post de Sam McCandlish anuncia que a Anthropic vai bloquear pesquisas de pré-treinamento de LLMs no Claude a partir do próximo modelo Opus, com fallback visível para um modelo anterior. A empresa também descreve mudanças de treino que limitam o quanto novos modelos melhoram em métodos de pré-treinamento, arquiteturas e kernels, e defende leis que imponham pausas e supervisão a todos os laboratórios de fronteira.
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research/): A OpenAI mede como pesquisadores internos acompanham decisões de design tomadas pelo Codex: o número dessas decisões cresceu 16 vezes de abril a novembro, e o agente revelou pouco menos da metade delas na resposta final. Em um questionário com 94 pesquisadores, a taxa de acerto sobre decisões consideradas mais importantes foi de 51%, contra 33% do acaso.
 
-## Posts (3)
+## Posts (4)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Interpretabilidade pode não detectar vieses aprendidos com juízes LLM](../Posts/X/2026-12-22-interpretabilidade-pode-nao-detectar-vieses.md) | @paperswithcodee | X | 2026-12-22 |
 | [Anthropic amplia salvaguardas e bloqueia pesquisa de pré-treino de LLMs](../Posts/Hacker News/2026-12-19-anthropic-amplia-salvaguardas-e-bloqueia-pesquisa.md) | @surprisetalk | Hacker News | 2026-12-19 |
 | [Juiz de qualidade que avalia explicações do modelo faz monitores falharem, sugere paper](../Posts/X/2026-12-18-juiz-de-qualidade-que-avalia-explicacoes-do-modelo.md) | @OwainEvans_UK | X | 2026-12-18 |
 | [Antinuous Monitor: MCP de agente par que acompanha o agente de código](../Posts/X/2026-12-16-antinuous-monitor-mcp-de-agente-par-que-acompanha-o.md) | @antinuous_ | X | 2026-12-16 |

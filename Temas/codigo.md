@@ -9,7 +9,7 @@ Geração de código é a produção, explicação ou transformação de program
 
 [Início](../README.md)
 
-## Papers (202)
+## Papers (204)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -68,6 +68,7 @@ Geração de código é a produção, explicação ou transformação de program
 | [ProgramBench: Can Language Models Rebuild Programs From Scratch?](../Papers/codigo/2605.03546-programbench-can-language-models-rebuild-programs-from.md) | 2026 | benchmark | 95 | #tema/benchmark #tema/codigo #tema/agentes #tema/swe |
 | [UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench](../Papers/codigo/2506.09289-utboost-rigorous-evaluation-of-coding-agents-on-swe-bench.md) | 2025 | metodo | 95 | #tema/swe #tema/testes #tema/avaliacao #tema/codigo #tema/agentes |
 | [FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation](../Papers/codigo/2503.06680-fea-bench-a-benchmark-for-evaluating-repository-level-code.md) | 2025 | benchmark | 93 | #tema/benchmark #tema/avaliacao #tema/codigo #tema/swe #tema/testes |
+| [The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason](../Papers/avaliacao/2506.12286-the-swe-bench-illusion-when-state-of-the-art-llms-remember.md) | 2025 | analise | 89 | #tema/avaliacao #tema/benchmark #tema/contaminacao #tema/codigo #tema/swe |
 | [SWE-Exp: Experience-Driven Software Issue Resolution](../Papers/codigo/2507.23361-swe-exp-experience-driven-software-issue-resolution.md) | 2025 | metodo | 88 | #tema/agentes #tema/swe #tema/memoria #tema/codigo |
 | [On the Effectiveness of LLM-as-a-judge for Code Generation and Summarization](../Papers/avaliacao/2507.16587-on-the-effectiveness-of-llm-as-a-judge-for-code-generation.md) | 2025 | analise | 81 | #tema/avaliacao #tema/juiz-llm #tema/codigo |
 | [HyperAgent: Generalist Software Engineering Agents to Solve Coding Tasks at Scale](../Papers/codigo/2409.16299-hyperagent-generalist-software-engineering-agents-to-solve.md) | 2024 | sistema | 77 | #tema/agentes #tema/multiagente #tema/swe #tema/codigo #tema/ferramentas |
@@ -108,6 +109,7 @@ Geração de código é a produção, explicação ou transformação de program
 | [Bolmo: Byteifying the Next Generation of Language Models](../Papers/arquiteturas/2512.15586-bolmo-byteifying-the-next-generation-of-language-models.md) | 2025 | modelo | 15 | #tema/tokenizacao #tema/pesos-abertos #tema/codigo #tema/biologia |
 | [LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling](../Papers/arquiteturas/2606.18023-loopcoder-v2-only-loop-once-for-efficient-test-time.md) | 2026 | analise | 15 | #tema/recorrencia #tema/codigo #tema/swe #tema/latencia #tema/kv-cache |
 | [Agentic Hardware Design as Repository-Level Code Evolution](../Papers/codigo/2606.28279-agentic-hardware-design-as-repository-level-code-evolution.md) | 2026 | sistema | 15 | #tema/agentes #tema/codigo #tema/harness #tema/evolutivo #tema/ferramentas |
+| [SWE-Bench Mobile: Can Large Language Model Agents Develop Industry-Level Mobile Applications?](../Papers/avaliacao/2602.09540-swe-bench-mobile-can-large-language-model-agents-develop.md) | 2026 | benchmark | 15 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/codigo #tema/swe |
 | [GraLoRA: Granular Low-Rank Adaptation for Parameter-Efficient Fine-Tuning](../Papers/ajuste-fino-e-fusao/2505.20355-gralora-granular-low-rank-adaptation-for-parameter.md) | 2025 | metodo | 15 | #tema/lora #tema/peft #tema/codigo |
 | [SWE-bench Science: Can Coding Agents Resolve Engineering Tasks in Science?](../Papers/codigo/2608.19799-swe-bench-science-can-coding-agents-resolve-engineering.md) | 2026 | benchmark | 14 | #tema/benchmark #tema/avaliacao #tema/ciencia #tema/agentes #tema/swe #tema/codigo |
 | [Latent Refinement Decoding: Enhancing Diffusion-Based Language Models by Refining Belief States](../Papers/arquiteturas/2510.11052-latent-refinement-decoding-enhancing-diffusion-based.md) | 2025 | metodo | 12 | #tema/difusao #tema/latencia #tema/raciocinio #tema/codigo |
@@ -328,10 +330,22 @@ Geração de código é a produção, explicação ou transformação de program
 - [InternVL](https://github.com/OpenGVLab/InternVL): Repositório da família InternVL de modelos multimodais abertos, com código, pesos e instruções de treino. É a implementação de referência para os relatórios técnicos InternVL 2.5 e InternVL3.
 - [Hugging Face Transformers Documentation](https://huggingface.co/docs/transformers): Documentação oficial da biblioteca Transformers, com referência de classes, tarefas e exemplos para modelos de texto, visão, áudio e multimodais. Cobre versões desde a v1 até a v5.27.0.
 
-## Posts (121)
+## Posts (134)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Alinhamento geral de chat melhora 14B em 9,2 pontos em código](../Posts/X/2026-12-25-alinhamento-geral-de-chat-melhora-14b-em-9-2-pontos.md) | @che_shr_cat | X | 2026-12-25 |
+| [FloMoT usa difusão contínua sem verificação autorregressiva](../Posts/X/2026-12-25-flomot-usa-difusao-continua-sem-verificacao.md) | @xxxdemo9 | X | 2026-12-25 |
+| [Autor mostra primeiro framework web full-stack escrito em Blood](../Posts/X/2026-12-24-autor-mostra-primeiro-framework-web-full-stack.md) | @taylorotwell | X | 2026-12-24 |
+| [Lista com 10 repositórios de motion design para agentes de código](../Posts/X/2026-12-24-lista-com-10-repositorios-de-motion-design-para.md) | @pixclipper | X | 2026-12-24 |
+| [Recurloop preserva estado entre tokens em modelos looped](../Posts/X/2026-12-24-recurloop-preserva-estado-entre-tokens-em-modelos.md) | @GaoDalie_AI | X | 2026-12-24 |
+| [Criador do Claude Code detalha fluxo com subagentes e Projects](../Posts/X/2026-12-24-criador-do-claude-code-detalha-fluxo-com-subagentes.md) | @bcherny | X | 2026-12-24 |
+| [OpenCode explica Code Mode antes de torná-lo padrão](../Posts/X/2026-12-24-opencode-explica-code-mode-antes-de-torna-lo-padrao.md) | @opencode | X | 2026-12-24 |
+| [Pack gratuito reúne skills de web-scraping e motion design](../Posts/X/2026-12-21-pack-gratuito-reune-skills-de-web-scraping-e-motion.md) | @greco_dev | X | 2026-12-21 |
+| [Ship-it entrega pipeline de ideia a PR para coding agents](../Posts/X/2026-12-21-ship-it-entrega-pipeline-de-ideia-a-pr-para-coding.md) | @samsantosb | X | 2026-12-21 |
+| [Agentes reescrevem tarefas de RL e mais que dobram ganho no Terminal-Bench](../Posts/X/2026-12-20-agentes-reescrevem-tarefas-de-rl-e-mais-que-dobram.md) | @TheAITimeline | X | 2026-12-20 |
+| [Vercel lança toolchain para código de máquina escrito por agentes](../Posts/X/2026-12-20-vercel-lanca-toolchain-para-codigo-de-maquina.md) | @ctatedev | X | 2026-12-20 |
+| [ZeroChrome reescreve Remotion em Rattle e cai para 337 KB](../Posts/X/2026-12-20-zerochrome-reescreve-remotion-em-rattle-e-cai-para.md) | @Av1dlive | X | 2026-12-20 |
 | [Prime Intellect lança INTELLECT-4, pós-treinado do DeepSeek V4 Flash Base](../Posts/X/2026-12-19-prime-intellect-lanca-intellect-4-pos-treinado-do.md) | @samsja19 | X | 2026-12-19 |
 | [OpenCode API passa a oferecer Kimi K3.1 Pro Fast e GLM-5.3 Fast](../Posts/X/2026-12-19-opencode-api-passa-a-oferecer-kimi-k3-1-pro-fast-e.md) | @opencode | X | 2026-12-19 |
 | [Sete entusiastas e agentes de IA resolvem o Problema #361 de Erdős em Lean 4](../Posts/X/2026-12-19-sete-entusiastas-e-agentes-de-ia-resolvem-o.md) | @RyanYanBuilds | X | 2026-12-19 |
@@ -444,6 +458,7 @@ Geração de código é a produção, explicação ou transformação de program
 | [Checklist de segurança para vibe coders](../Posts/X/2026-10-19-checklist-de-seguranca-para-vibe-coders.md) | @buffering_capy | X | 2026-10-19 |
 | [Curso de 1 hora do Claude Opus 5.5](../Posts/X/2026-10-11-curso-de-1-hora-do-claude-opus-5-5.md) | @deanwperkins | X | 2026-10-11 |
 | [Simulador open-source de Clash Royale para RL, em C++, com PPO recorrente](../Posts/Reddit/2026-09-27-simulador-open-source-de-clash-royale-para-rl-em-c.md) | u/Potential-Barber8658 | Reddit | 2026-09-27 |
+| [Bend 2 usa checagem de provas para bloquear erros de IA](../Posts/X/2026-09-17-bend-2-usa-checagem-de-provas-para-bloquear-erros.md) | @VictorTaelin | X | 2026-09-17 |
 | [Lista de projetos open source de IA hospedados no GitHub](../Posts/Threads/2026-09-16-lista-de-projetos-open-source-de-ia-hospedados-no.md) | @digibreadpty | Threads | 2026-09-16 |
 | [MiniCPM5-2B: denso de 2B para raciocínio, código e tool use em hardware limitado](../Posts/X/2026-09-12-minicpm5-2b-denso-de-2b-para-raciocinio-codigo-e.md) | @_avichawla | X | 2026-09-12 |
 | [Pré-print: ensinar o raciocínio clínico de médicos em vez de só escalar o modelo](../Posts/X/2026-09-08-pre-print-ensinar-o-raciocinio-clinico-de-medicos.md) | @Parisa__Rashidi | X | 2026-09-08 |

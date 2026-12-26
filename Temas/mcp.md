@@ -83,11 +83,16 @@ O Model Context Protocol é um padrão aberto que define como aplicações expõ
 - [Context.dev documentation](https://docs.context.dev/): Documentação oficial da Context.dev, descrita como API de dados da web para agentes de IA. A página lista as APIs principais (Scrape, Search, Answer, Brand, Map) e as de automação (Crawl, Monitor, Batch), com exemplos em cURL e nos SDKs TypeScript, Python, Ruby, Go e PHP, além de guias de MCP, CLI e chaves de API.
 - [MCP server (documentação)](https://docs.context.dev/install-mcp.md): Página de documentação do servidor MCP hospedado da Context.dev em https://mcp.context.dev/mcp. Explica que clientes diretos podem começar sem conta com as ferramentas search e scrape, que após o login OAuth ganham map, answer, enrich, usage e feedback, e traz instruções de conexão para Codex, Claude Code, Gemini CLI, Cursor, VS Code, OpenCode e outros clientes.
 
-## Posts (39)
+## Posts (44)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Gemini Web Bridge v0.2.0 permite escolher nível de raciocínio](../Posts/X/2026-12-25-gemini-web-bridge-v0-2-0-permite-escolher-nivel-de.md) | @ANAg2bGOD | X | 2026-12-25 |
+| [Autor mapeia 12 endpoints públicos da API fxtwitter para agentes](../Posts/X/2026-12-24-autor-mapeia-12-endpoints-publicos-da-api-fxtwitter.md) | @voidJan | X | 2026-12-24 |
+| [OpenCode explica Code Mode antes de torná-lo padrão](../Posts/X/2026-12-24-opencode-explica-code-mode-antes-de-torna-lo-padrao.md) | @opencode | X | 2026-12-24 |
+| [Agente via MCP altera LR schedule usando índice de 360 técnicas](../Posts/X/2026-12-24-agente-via-mcp-altera-lr-schedule-usando-indice-de.md) | @wthagi | X | 2026-12-24 |
 | [Pergunta de entrevista: MCP server comprometido exfiltrando dados do agente](../Posts/X/2026-12-19-pergunta-de-entrevista-mcp-server-comprometido.md) | @nikks_techie | X | 2026-12-19 |
+| [Biblioteca indexa 118 especificações de pré-treino em 27 categorias](../Posts/X/2026-12-19-biblioteca-indexa-118-especificacoes-de-pre-treino.md) | @wthagi | X | 2026-12-19 |
 | [Skills via MCP ficam disponíveis em geral no Claude Code v2.1.353](../Posts/X/2026-12-18-skills-via-mcp-ficam-disponiveis-em-geral-no-claude.md) | @dani_avila7 | X | 2026-12-18 |
 | [Claude Code 2.1.353: skills via MCP e correções de arquivos](../Posts/X/2026-12-18-claude-code-2-1-353-skills-via-mcp-e-correcoes-de.md) | @alexmichael | X | 2026-12-18 |
 | [ZeroGrep é aberto com 90.0% no ReviewBench e 87.4% no VulnBench 2.0](../Posts/X/2026-12-18-zerogrep-e-aberto-com-90-0-no-reviewbench-e-87-4-no.md) | @yigitkxk | X | 2026-12-18 |

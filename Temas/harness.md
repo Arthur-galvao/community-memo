@@ -9,7 +9,7 @@ Harness é a camada de software que envolve o modelo e define o laço de intera�
 
 [Início](../README.md)
 
-## Papers (84)
+## Papers (86)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -93,6 +93,8 @@ Harness é a camada de software que envolve o modelo e define o laço de intera�
 | [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](../Papers/agentes/2308.08155-autogen-enabling-next-gen-llm-applications-via-multi-agent.md) | 2023 | sistema |  | #tema/multiagente #tema/agentes #tema/harness #tema/codigo |
 | [Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem](../Papers/agentes/2612.02356-sage-med-harness-scaling-medical-agents-with-a-co-evolving.md) | 2026 | sistema | 0 | #tema/harness #tema/agentes #tema/ferramentas #tema/biologia |
 | [CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels](../Papers/codigo/2612.29125-cuverflo-an-agentic-harness-for-generating-formally.md) | 2026 | sistema | 0 | #tema/agentes #tema/harness #tema/prova-formal #tema/codigo #tema/gpu #tema/verificacao |
+| [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](../Papers/avaliacao/2612.23623-rsi-index-large-scale-evaluation-infrastructure-for.md) | 2026 | sistema | 0 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/harness #tema/reproducibilidade |
+| [Auditing Web Agent Evaluation on WebArena-Lite: Human Review of Outcomes and Trajectories](../Papers/avaliacao/2610.01491-auditing-web-agent-evaluation-on-webarena-lite-human-review.md) | 2026 | analise |  | #tema/avaliacao #tema/agentes #tema/web #tema/harness |
 | [Benchmark Radar: A Living Database and Search Engine for AI Benchmarks and Evaluation](../Papers/avaliacao/2609.11115-benchmark-radar-a-living-database-and-search-engine-for-ai.md) | 2026 | sistema |  | #tema/avaliacao #tema/benchmark #tema/harness #tema/reproducibilidade |
 | [SPILLWAY: Separating Target Admission from Sanitization to Defend Tool-Using Agents against Prompt Injection](../Papers/seguranca-e-honestidade/2611.07222-spillway-separating-target-admission-from-sanitization-to.md) | 2026 | metodo |  | #tema/agentes #tema/ferramentas #tema/prompt-injection #tema/seguranca #tema/harness |
 | [Do Theorem Provers Need Theorem-Proving Agents? mini-Lean-agent: A Coding-Agent Baseline for Lean](../Papers/matematica-e-ciencia/2610.17331-do-theorem-provers-need-theorem-proving-agents-mini-lean.md) | 2026 | sistema |  | #tema/agentes #tema/harness #tema/lean #tema/prova-formal #tema/ferramentas |
@@ -153,10 +155,14 @@ Harness é a camada de software que envolve o modelo e define o laço de intera�
 - [NVIDIA/AutoFA (repositório)](https://github.com/NVIDIA/AutoFA): Repositório da NVIDIA para o AutoFA, research preview de análise automatizada de falhas para modelos e harnesses de agentes. Segundo a descrição e o README, ele diagnostica modos de falha conhecidos e revela falhas emergentes em traces de agentes, construindo um banco de conhecimento reutilizável de verificações. O projeto roda com Claude Code ou Codex e traz licença Apache 2.0 para código e CC BY 4.0 para conteúdo.
 - [lm-evaluation-harness-pt](https://github.com/eduagarcia/lm-evaluation-harness-pt): Suíte de avaliação em português derivada do lm-evaluation-harness da EleutherAI e usada pelo Open Portuguese LLM Leaderboard. Define tarefas como assin2_rte, assin2_sts, bluex, enem e faquad_nli com seus poucos disparos e métricas principais.
 
-## Posts (85)
+## Posts (89)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Spark-ACE é harness local feito para modelos de 1,7B e 4B](../Posts/X/2026-12-25-spark-ace-e-harness-local-feito-para-modelos-de-1.md) | @SparkLLM | X | 2026-12-25 |
+| [Gemini Web Bridge v0.2.0 permite escolher nível de raciocínio](../Posts/X/2026-12-25-gemini-web-bridge-v0-2-0-permite-escolher-nivel-de.md) | @ANAg2bGOD | X | 2026-12-25 |
+| [Criador do Claude Code detalha fluxo com subagentes e Projects](../Posts/X/2026-12-24-criador-do-claude-code-detalha-fluxo-com-subagentes.md) | @bcherny | X | 2026-12-24 |
+| [OpenCode explica Code Mode antes de torná-lo padrão](../Posts/X/2026-12-24-opencode-explica-code-mode-antes-de-torna-lo-padrao.md) | @opencode | X | 2026-12-24 |
 | [Grok Bot próprio com Gemini 4 Neon e Google ADK (open source)](../Posts/X/2026-12-18-grok-bot-proprio-com-gemini-4-neon-e-google-adk.md) | @Saboo_Shubham_ | X | 2026-12-18 |
 | [Anthropic atualiza boas práticas do Claude Code e recomenda limpar o CLAUDE.md](../Posts/X/2026-12-18-anthropic-atualiza-boas-praticas-do-claude-code-e.md) | @towards_AI | X | 2026-12-18 |
 | [River AI abre código do River Pilot, harness para times de agentes](../Posts/X/2026-12-18-river-ai-abre-codigo-do-river-pilot-harness-para.md) | @river_ai_inc | X | 2026-12-18 |

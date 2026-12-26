@@ -5,11 +5,11 @@ tags: [tema/swe]
 
 Engenharia de software, no contexto de agentes, é a prática de ler uma base de código real, localizar o problema, fazer mudanças incrementais e revisar o resultado. Ela vai além de escrever um trecho isolado, pois envolve dependências, histórico e efeitos colaterais. Por isso, agentes nesse domínio precisam de isolamento, testes e supervisão humana para produzir mudanças confiáveis.
 
-**Temas vizinhos:** [Agentes (agents)](agentes.md), [Código (code generation)](codigo.md), [Benchmark](benchmark.md), [Avaliação (evaluation)](avaliacao.md), [Aprendizado por reforço (RL)](rl.md), [Dados](dados.md)
+**Temas vizinhos:** [Agentes (agents)](agentes.md), [Código (code generation)](codigo.md), [Benchmark](benchmark.md), [Avaliação (evaluation)](avaliacao.md), [Aprendizado por reforço (RL)](rl.md), [Testes (testing)](testes.md)
 
 [Início](../README.md)
 
-## Papers (76)
+## Papers (80)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -31,10 +31,12 @@ Engenharia de software, no contexto de agentes, é a prática de ler uma base de
 | [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](../Papers/codigo/2607.07946-deepswe-measuring-frontier-coding-agents-on-original-long.md) | 2026 | benchmark | 140 | #tema/benchmark #tema/swe #tema/avaliacao #tema/contaminacao #tema/agentes |
 | [Understanding Software Engineering Agents: A Study of Thought-Action-Result Trajectories](../Papers/codigo/2506.18824-understanding-software-engineering-agents-a-study-of.md) | 2025 | analise | 138 | #tema/agentes #tema/swe #tema/avaliacao |
 | [Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?](../Papers/codigo/2511.13646-live-swe-agent-can-software-engineering-agents-self-evolve.md) | 2025 | sistema | 134 | #tema/agentes #tema/swe #tema/codigo #tema/evolutivo |
+| [Are "Solved Issues" in SWE-bench Really Solved Correctly? An Empirical Study](../Papers/avaliacao/2503.15223-are-solved-issues-in-swe-bench-really-solved-correctly-an.md) | 2025 | analise | 129 | #tema/avaliacao #tema/benchmark #tema/swe #tema/testes |
 | [SWE-bench Goes Live!](../Papers/codigo/2505.23419-swe-bench-goes-live.md) | 2025 | benchmark | 122 | #tema/benchmark #tema/contaminacao #tema/agentes #tema/swe |
 | [ProgramBench: Can Language Models Rebuild Programs From Scratch?](../Papers/codigo/2605.03546-programbench-can-language-models-rebuild-programs-from.md) | 2026 | benchmark | 95 | #tema/benchmark #tema/codigo #tema/agentes #tema/swe |
 | [UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench](../Papers/codigo/2506.09289-utboost-rigorous-evaluation-of-coding-agents-on-swe-bench.md) | 2025 | metodo | 95 | #tema/swe #tema/testes #tema/avaliacao #tema/codigo #tema/agentes |
 | [FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation](../Papers/codigo/2503.06680-fea-bench-a-benchmark-for-evaluating-repository-level-code.md) | 2025 | benchmark | 93 | #tema/benchmark #tema/avaliacao #tema/codigo #tema/swe #tema/testes |
+| [The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason](../Papers/avaliacao/2506.12286-the-swe-bench-illusion-when-state-of-the-art-llms-remember.md) | 2025 | analise | 89 | #tema/avaliacao #tema/benchmark #tema/contaminacao #tema/codigo #tema/swe |
 | [SWE-Exp: Experience-Driven Software Issue Resolution](../Papers/codigo/2507.23361-swe-exp-experience-driven-software-issue-resolution.md) | 2025 | metodo | 88 | #tema/agentes #tema/swe #tema/memoria #tema/codigo |
 | [HyperAgent: Generalist Software Engineering Agents to Solve Coding Tasks at Scale](../Papers/codigo/2409.16299-hyperagent-generalist-software-engineering-agents-to-solve.md) | 2024 | sistema | 77 | #tema/agentes #tema/multiagente #tema/swe #tema/codigo #tema/ferramentas |
 | [CodeMonkeys: Scaling Test-Time Compute for Software Engineering](../Papers/raciocinio/2501.14723-codemonkeys-scaling-test-time-compute-for-software.md) | 2025 | sistema | 73 | #tema/agentes #tema/codigo #tema/swe #tema/orcamento-de-raciocinio #tema/testes #tema/reparo |
@@ -63,6 +65,7 @@ Engenharia de software, no contexto de agentes, é a prática de ler uma base de
 | [Satori-SWE: Evolutionary Test-Time Scaling for Sample-Efficient Software Engineering](../Papers/codigo/2505.23604-satori-swe-evolutionary-test-time-scaling-for-sample.md) | 2025 | metodo | 16 | #tema/rl #tema/agentes #tema/swe #tema/orcamento-de-raciocinio #tema/modelos-pequenos |
 | [LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling](../Papers/arquiteturas/2606.18023-loopcoder-v2-only-loop-once-for-efficient-test-time.md) | 2026 | analise | 15 | #tema/recorrencia #tema/codigo #tema/swe #tema/latencia #tema/kv-cache |
 | [Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills](../Papers/codigo/2606.07412-socratic-swe-self-evolving-coding-agents-via-trace-derived.md) | 2026 | metodo | 15 | #tema/agentes #tema/swe #tema/dados-sinteticos #tema/skills #tema/evolutivo |
+| [SWE-Bench Mobile: Can Large Language Model Agents Develop Industry-Level Mobile Applications?](../Papers/avaliacao/2602.09540-swe-bench-mobile-can-large-language-model-agents-develop.md) | 2026 | benchmark | 15 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/codigo #tema/swe |
 | [SWE-Bench Pro V2: A Cleaner, Harder-to-Game Coding Benchmark](../Papers/codigo/2610.24206-swe-bench-pro-v2-a-cleaner-harder-to-game-coding-benchmark.md) | 2026 | benchmark | 14 | #tema/benchmark #tema/contaminacao #tema/agentes #tema/swe |
 | [SWE-bench Science: Can Coding Agents Resolve Engineering Tasks in Science?](../Papers/codigo/2608.19799-swe-bench-science-can-coding-agents-resolve-engineering.md) | 2026 | benchmark | 14 | #tema/benchmark #tema/avaliacao #tema/ciencia #tema/agentes #tema/swe #tema/codigo |
 | [Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering](../Papers/codigo/2607.01087-cheap-code-costly-judgment-a-case-study-on-governable.md) | 2026 | analise | 13 | #tema/agentes #tema/swe #tema/custo #tema/monitoramento |
@@ -79,6 +82,7 @@ Engenharia de software, no contexto de agentes, é a prática de ler uma base de
 | [MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents](../Papers/codigo/2612.01540-medswe-bench-a-benchmark-for-biomedical-software.md) | 2026 | benchmark | 1 | #tema/benchmark #tema/agentes #tema/swe #tema/ciencia #tema/biologia #tema/multilingue |
 | [FC-SWE: Failure-Conditioned RL for Long-Horizon Software Engineering Agents](../Papers/codigo/2610.07898-fc-swe-failure-conditioned-rl-for-long-horizon-software.md) | 2026 | metodo | 1 | #tema/rl #tema/agentes #tema/swe #tema/grpo #tema/recompensa |
 | [ROSS: Relearning from Self-Generated Rollouts through Selective Supervision](../Papers/codigo/2609.35954-ross-relearning-from-self-generated-rollouts-through.md) | 2026 | metodo | 1 | #tema/rl #tema/destilacao #tema/agentes #tema/dados #tema/swe |
+| [Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks](../Papers/avaliacao/2611.31839-spec-test-coverage-gap-detecting-overspecified-tests-in-swe.md) | 2026 | analise | 1 | #tema/avaliacao #tema/benchmark #tema/swe #tema/testes #tema/juiz-llm |
 | [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](../Papers/agentes/2308.00352-metagpt-meta-programming-for-a-multi-agent-collaborative.md) | 2023 | sistema |  | #tema/multiagente #tema/agentes #tema/codigo #tema/swe |
 | [ChatDev: Communicative Agents for Software Development](../Papers/agentes/2307.07924-chatdev-communicative-agents-for-software-development.md) | 2023 | sistema |  | #tema/multiagente #tema/agentes #tema/codigo #tema/swe |
 | [Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches](../Papers/codigo/2612.23351-same-issues-different-fixes-code-quality-in-llm-generated.md) | 2026 | analise | 0 | #tema/avaliacao #tema/codigo #tema/swe #tema/reparo #tema/estatistica |
@@ -103,10 +107,11 @@ Engenharia de software, no contexto de agentes, é a prática de ler uma base de
 - [SWE-bench (repositório oficial)](https://github.com/princeton-nlp/SWE-bench): Repositório oficial do SWE-bench no GitHub, o benchmark em que agentes precisam resolver issues reais de repositórios Python.
 - [SWE-bench Leaderboard](https://www.swebench.com/): Leaderboard com os subconjuntos Verified, Multimodal, Multilingual, Lite e Full; a tabela mostra taxa de resolução, custo médio e número de trajetórias por modelo e agente (por exemplo, Claude 4.5 Opus com o Sonar Foundation Agent).
 
-## Posts (7)
+## Posts (8)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Ship-it entrega pipeline de ideia a PR para coding agents](../Posts/X/2026-12-21-ship-it-entrega-pipeline-de-ideia-a-pr-para-coding.md) | @samsantosb | X | 2026-12-21 |
 | [NVIDIA apresenta o Cascade-3, MoE de 30B com 3B ativos para código](../Posts/X/2026-12-18-nvidia-apresenta-o-cascade-3-moe-de-30b-com-3b.md) | @_weiping | X | 2026-12-18 |
 | [NavRSI otimiza sucesso, segurança, tokens e custo de ferramentas no harness](../Posts/X/2026-12-17-navrsi-otimiza-sucesso-seguranca-tokens-e-custo-de.md) | @dair_ai | X | 2026-12-17 |
 | [Pedir mudança mínima ao agente de código reduz o patch em 40%](../Posts/X/2026-12-14-pedir-mudanca-minima-ao-agente-de-codigo-reduz-o.md) | @rohanpaul_ai | X | 2026-12-14 |

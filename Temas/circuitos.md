@@ -77,9 +77,13 @@ Circuitos são subgrafos de atenção e de camadas de alimentação que, juntos,
 - [A Comprehensive Mechanistic Interpretability Explainer & Glossary](https://www.neelnanda.io/mechanistic-interpretability/glossary): Glossário e explicador abrangente de interpretabilidade mecanicista, com foco em modelos de linguagem transformer. O documento está hospedado no Dynalist, com um dump em HTML para quem prefere essa interface, e busca explicar conceitos, intuições e armadilhas do campo.
 - [Thread: Circuits](https://distill.pub/2020/circuits/): Thread do Distill que pergunta o que se pode aprender ao investir pesadamente na engenharia reversa de uma única rede neural. Reúne uma série de artigos visuais sobre circuitos em redes neurais.
 
-## Posts (2)
+## Posts (6)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Goodfire adiciona neurônios QK esparsos à atenção para interpretabilidade](../Posts/X/2026-12-25-goodfire-adiciona-neuronios-qk-esparsos-a-atencao.md) | @GoodfireAI | X | 2026-12-25 |
+| [Atenção linear do Qwen3.5 já teria neurônios interpretáveis](../Posts/X/2026-12-24-atencao-linear-do-qwen3-5-ja-teria-neuronios.md) | @treetowntree | X | 2026-12-24 |
+| [Stress test do Plato’s Key mostra direção forte sem transferir respostas](../Posts/X/2026-12-22-stress-test-do-platos-key-mostra-direcao-forte-sem.md) | @latentone_ | X | 2026-12-22 |
+| [Plato’s Key gera novas linhas de pesquisa entre LLMs](../Posts/X/2026-12-21-platos-key-gera-novas-linhas-de-pesquisa-entre-llms.md) | @viviencheng__ | X | 2026-12-21 |
 | [Princípios para interpretabilidade voltada à descoberta](../Posts/X/2026-12-12-principios-para-interpretabilidade-voltada-a.md) | @ChenhaoTan | X | 2026-12-12 |
 | [Pesquisador: neurônios em modelos grandes são muito mais legíveis](../Posts/X/2026-10-15-pesquisador-neuronios-em-modelos-grandes-sao-muito.md) | @nickcammarata | X | 2026-10-15 |

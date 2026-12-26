@@ -9,7 +9,7 @@ Modelos multilíngues compreendem e geram vários idiomas, às vezes com transfe
 
 [Início](../README.md)
 
-## Papers (197)
+## Papers (200)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -55,6 +55,7 @@ Modelos multilíngues compreendem e geram vários idiomas, às vezes com transfe
 | [WorldCuisines: A Massive-Scale Benchmark for Multilingual and Multicultural Visual Question Answering on Global Cuisines](../Papers/portugues-e-multilingue/2410.12705-worldcuisines-a-massive-scale-benchmark-for-multilingual.md) | 2024 | benchmark | 58 | #tema/multimodal #tema/visao #tema/multilingue #tema/cultura #tema/benchmark #tema/avaliacao |
 | [From Machine Translation to Code-Switching: Generating High-Quality Code-Switched Text](../Papers/pretreino-e-dados/2107.06483-from-machine-translation-to-code-switching-generating-high.md) | 2021 | metodo | 56 | #tema/dados-sinteticos #tema/traducao #tema/multilingue #tema/dados |
 | [SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale](../Papers/codigo/2602.23866-swe-rebench-v2-language-agnostic-swe-task-collection-at.md) | 2026 | dataset | 53 | #tema/dados #tema/swe #tema/agentes #tema/rl #tema/multilingue |
+| [M-Prometheus: A Suite of Open Multilingual LLM Judges](../Papers/avaliacao/2504.04953-m-prometheus-a-suite-of-open-multilingual-llm-judges.md) | 2025 | modelo | 53 | #tema/avaliacao #tema/juiz-llm #tema/multilingue #tema/traducao #tema/pesos-abertos |
 | [CRUXEval-X: A Benchmark for Multilingual Code Reasoning, Understanding and Execution](../Papers/portugues-e-multilingue/2408.13001-cruxeval-x-a-benchmark-for-multilingual-code-reasoning.md) | 2024 | benchmark | 52 | #tema/benchmark #tema/codigo #tema/multilingue #tema/avaliacao #tema/contaminacao |
 | [Multilingual Large Language Models: A Systematic Survey](../Papers/portugues-e-multilingue/2411.11072-multilingual-large-language-models-a-systematic-survey.md) | 2024 | survey | 49 | #tema/survey #tema/multilingue #tema/avaliacao #tema/interpretabilidade #tema/vies #tema/dados |
 | [Crosslingual Reasoning through Test-Time Scaling](../Papers/portugues-e-multilingue/2505.05408-crosslingual-reasoning-through-test-time-scaling.md) | 2025 | analise | 49 | #tema/raciocinio #tema/cot #tema/multilingue #tema/orcamento-de-raciocinio #tema/avaliacao |
@@ -171,6 +172,8 @@ Modelos multilíngues compreendem e geram vários idiomas, às vezes com transfe
 | [SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations](../Papers/codigo/2611.20218-swe-cowork-benchmarking-coding-agents-as-digital-employees.md) | 2026 | benchmark |  | #tema/benchmark #tema/agentes #tema/swe #tema/usuario-simulado #tema/multilingue |
 | [PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish](../Papers/memoria-rag-contexto/2612.19069-polirag-bench-a-multi-domain-benchmark-for-citation-aware.md) | 2026 | benchmark | 0 | #tema/rag #tema/benchmark #tema/avaliacao #tema/multilingue #tema/juiz-llm |
 | [Investigating the Role of Reasoning-Language Alignment in Monolingual Retrieval-Augmented Generation](../Papers/memoria-rag-contexto/2610.03136-investigating-the-role-of-reasoning-language-alignment-in.md) | 2026 | analise | 0 | #tema/rag #tema/multilingue #tema/raciocinio #tema/avaliacao |
+| [C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models](../Papers/avaliacao/2305.08322-c-eval-a-multi-level-multi-discipline-chinese-evaluation.md) | 2023 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/multilingue |
+| [MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models](../Papers/avaliacao/2612.29149-mira-mint-a-german-benchmark-for-generating-and-checking.md) | 2026 | benchmark | 0 | #tema/avaliacao #tema/benchmark #tema/juiz-llm #tema/educacao #tema/multilingue |
 | [Qwen3 Technical Report](../Papers/avaliacao/2505.09388-qwen3-technical-report.md) | 2025 | modelo |  | #tema/pesos-abertos #tema/relatorio-tecnico #tema/moe #tema/raciocinio #tema/multilingue #tema/orcamento-de-raciocinio |
 | [On Evaluating User Simulators for Interactive Agents](../Papers/avaliacao/2611.24892-on-evaluating-user-simulators-for-interactive-agents.md) | 2026 | analise | 0 | #tema/usuario-simulado #tema/avaliacao #tema/benchmark #tema/multilingue |
 | [LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics](../Papers/interpretabilidade/2611.41539-lenslapse-in-browser-logit-lens-for-interactive-exploration.md) | 2026 | sistema | 0 | #tema/interpretabilidade #tema/ferramentas #tema/web #tema/multilingue #tema/privacidade |

@@ -3,7 +3,7 @@ tags: [mapa, area/agentes]
 ---
 # Agentes, ferramentas e orquestração
 
-[Início](../README.md) · 170 papers · 184 posts · [catálogo com mais 600 papers](../Catalogo/agentes.md)
+[Início](../README.md) · 170 papers · 201 posts · [catálogo com mais 600 papers](../Catalogo/agentes.md)
 
 ## Panorama
 
@@ -374,14 +374,30 @@ Há também buracos de cobertura nesta coleção. Os resultados de autoaperfeiç
 | [nvidia/Open-SWE-Traces](https://huggingface.co/datasets/nvidia/Open-SWE-Traces) | Dataset de trajetórias de agentes de engenharia de software para destilação. A versão 2.0 acrescenta rollouts do Qwen3.8-Flash-Next em harnesses como OpenHands, SWE-agent, mini-swe-agent, Claude Code e OpenCode, e a v1.2 trouxe trajetórias do Qwen3.8-27B. | 389 | #tema/swe #tema/agentes #tema/destilacao #tema/dados |
 | [lambda/hermes-agent-reasoning-traces](https://huggingface.co/datasets/lambda/hermes-agent-reasoning-traces) | Trajetórias multi-turno de chamadas de ferramenta para treinar agentes no harness Hermes Agent, com raciocínio passo a passo e resultados reais de execução. Tem duas configurações, com 7.646 amostras do Kimi-K2.5 e 7.055 do GLM-5.1-FP8. | 380 | #tema/agentes #tema/ferramentas #tema/raciocinio #tema/cot #tema/harness |
 
-## Posts (184)
+## Posts (201)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [RecurSearch aplica RLMs a AutoResearch com contexto crescente](../Posts/X/2026-12-25-recursearch-aplica-rlms-a-autoresearch-com-contexto.md) | @tylilacKaruha | X | 2026-12-25 |
+| [Horizon agrega sete fontes e gera briefing bilíngue com IA](../Posts/X/2026-12-25-horizon-agrega-sete-fontes-e-gera-briefing-bilingue.md) | @jackluos3lpo | X | 2026-12-25 |
+| [Zerodive é alternativa open-source ao Skydive no DeepSeek V4.1](../Posts/X/2026-12-25-zerodive-e-alternativa-open-source-ao-skydive-no.md) | @harizero63 | X | 2026-12-25 |
+| [Gemini Web Bridge v0.2.0 permite escolher nível de raciocínio](../Posts/X/2026-12-25-gemini-web-bridge-v0-2-0-permite-escolher-nivel-de.md) | @ANAg2bGOD | X | 2026-12-25 |
+| [Autor mapeia 12 endpoints públicos da API fxtwitter para agentes](../Posts/X/2026-12-24-autor-mapeia-12-endpoints-publicos-da-api-fxtwitter.md) | @voidJan | X | 2026-12-24 |
+| [Skill research-visuals combina HTML/SVG e Nano Banana 3](../Posts/X/2026-12-24-skill-research-visuals-combina-html-svg-e-nano.md) | @_philschmid | X | 2026-12-24 |
+| [Criador do Claude Code detalha fluxo com subagentes e Projects](../Posts/X/2026-12-24-criador-do-claude-code-detalha-fluxo-com-subagentes.md) | @bcherny | X | 2026-12-24 |
+| [OpenCode explica Code Mode antes de torná-lo padrão](../Posts/X/2026-12-24-opencode-explica-code-mode-antes-de-torna-lo-padrao.md) | @opencode | X | 2026-12-24 |
+| [Agente via MCP altera LR schedule usando índice de 360 técnicas](../Posts/X/2026-12-24-agente-via-mcp-altera-lr-schedule-usando-indice-de.md) | @wthagi | X | 2026-12-24 |
+| [SOLO transforma trajetórias offline em RL on-policy para agentes](../Posts/X/2026-12-22-solo-transforma-trajetorias-offline-em-rl-on-policy.md) | @EthanMendes3 | X | 2026-12-22 |
+| [Paper SOLO treina agentes LLM com RL on-policy sem simulador](../Posts/X/2026-12-22-paper-solo-treina-agentes-llm-com-rl-on-policy-sem.md) | @arXivBangers | X | 2026-12-22 |
+| [Versailles abre versão open-source do SkyDive com voz local](../Posts/X/2026-12-22-versailles-abre-versao-open-source-do-skydive-com.md) | @grrL_ | X | 2026-12-22 |
+| [Pack gratuito reúne skills de web-scraping e motion design](../Posts/X/2026-12-21-pack-gratuito-reune-skills-de-web-scraping-e-motion.md) | @greco_dev | X | 2026-12-21 |
+| [paper-craft-skills gera slides e HTML de artigos a partir de PDF](../Posts/X/2026-12-20-paper-craft-skills-gera-slides-e-html-de-artigos-a.md) | @gshota666 | X | 2026-12-20 |
+| [Agentes reescrevem tarefas de RL e mais que dobram ganho no Terminal-Bench](../Posts/X/2026-12-20-agentes-reescrevem-tarefas-de-rl-e-mais-que-dobram.md) | @TheAITimeline | X | 2026-12-20 |
 | [Modelo de decisão de 8B da NVIDIA reduz custo de agentes de código](../Posts/X/2026-12-19-modelo-de-decisao-de-8b-da-nvidia-reduz-custo-de.md) | @TeksEdge | X | 2026-12-19 |
 | [OpenCode API passa a oferecer Kimi K3.1 Pro Fast e GLM-5.3 Fast](../Posts/X/2026-12-19-opencode-api-passa-a-oferecer-kimi-k3-1-pro-fast-e.md) | @opencode | X | 2026-12-19 |
 | [Agentes de busca são facilmente direcionados pela ordem dos resultados e por palpites errados](../Posts/X/2026-12-19-agentes-de-busca-sao-facilmente-direcionados-pela.md) | @rohanpaul_ai | X | 2026-12-19 |
 | [Prime Intellect lança INTELLECT-4, aberto e treinado como RLM](../Posts/X/2026-12-19-prime-intellect-lanca-intellect-4-aberto-e-treinado.md) | @PrimeIntellect | X | 2026-12-19 |
+| [AndrewFrames reescreve o HyperFrames na linguagem Rattle](../Posts/X/2026-12-19-andrewframes-reescreve-o-hyperframes-na-linguagem.md) | @bndrw88 | X | 2026-12-19 |
 | [Grok Bot próprio com Gemini 4 Neon e Google ADK (open source)](../Posts/X/2026-12-18-grok-bot-proprio-com-gemini-4-neon-e-google-adk.md) | @Saboo_Shubham_ | X | 2026-12-18 |
 | [Google AI detalha Gemini Helium para código e fluxos agênticos](../Posts/X/2026-12-18-google-ai-detalha-gemini-helium-para-codigo-e.md) | @GoogleAI | X | 2026-12-18 |
 | [LiteLLM Enterprise chega ao OpenCode com SSO corporativo](../Posts/X/2026-12-18-litellm-enterprise-chega-ao-opencode-com-sso.md) | @LiteLLM | X | 2026-12-18 |
@@ -395,6 +411,7 @@ Há também buracos de cobertura nesta coleção. Os resultados de autoaperfeiç
 | [ZeroGrep é aberto com 90.0% no ReviewBench e 87.4% no VulnBench 2.0](../Posts/X/2026-12-18-zerogrep-e-aberto-com-90-0-no-reviewbench-e-87-4-no.md) | @yigitkxk | X | 2026-12-18 |
 | [Context.dev lança CLI v2 em Go com busca e scraping no terminal](../Posts/X/2026-12-18-context-dev-lanca-cli-v2-em-go-com-busca-e-scraping.md) | @getcontextdev | X | 2026-12-18 |
 | [Autor ligado à Context.dev destaca CLI v2 reescrita em Go](../Posts/X/2026-12-18-autor-ligado-a-context-dev-destaca-cli-v2-reescrita.md) | @mynameisyahia | X | 2026-12-18 |
+| [Google Research apresenta Model Specializer para customizar modelos](../Posts/X/2026-12-18-google-research-apresenta-model-specializer-para.md) | @GoogleResearch | X | 2026-12-18 |
 | [Pipeline de vídeo com Codex: Blender, numpy/scipy, ffmpeg e OpenCV](../Posts/X/2026-12-17-pipeline-de-video-com-codex-blender-numpy-scipy.md) | @MarcoWorms | X | 2026-12-17 |
 | [TasteSkill v2.6: layouts melhores, skill de copywriting e designs limpos](../Posts/X/2026-12-17-tasteskill-v2-6-layouts-melhores-skill-de.md) | @LexnLin | X | 2026-12-17 |
 | [MCP é protocolo, não padrão de projeto](../Posts/X/2026-12-17-mcp-e-protocolo-nao-padrao-de-projeto.md) | @SaidAitmbarek | X | 2026-12-17 |

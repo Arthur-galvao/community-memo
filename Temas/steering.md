@@ -64,10 +64,12 @@ Steering é a intervenção em ativações internas, muitas vezes somando vetore
 
 - [rattlesnakey/Awesome-Actionable-MI-Survey](https://github.com/rattlesnakey/Awesome-Actionable-MI-Survey): Repositório do artigo Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in Large Language Models. Licença MIT.
 
-## Posts (3)
+## Posts (5)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Stress test do Plato’s Key mostra direção forte sem transferir respostas](../Posts/X/2026-12-22-stress-test-do-platos-key-mostra-direcao-forte-sem.md) | @latentone_ | X | 2026-12-22 |
+| [Plato’s Key gera novas linhas de pesquisa entre LLMs](../Posts/X/2026-12-21-platos-key-gera-novas-linhas-de-pesquisa-entre-llms.md) | @viviencheng__ | X | 2026-12-21 |
 | [Interpretabilidade mecânica acelera a auto-melhoria recursiva, argumenta autor](../Posts/X/2026-12-12-interpretabilidade-mecanica-acelera-a-auto-melhoria.md) | @policytensor | X | 2026-12-12 |
 | [Site mapeia a resposta do Qwen 3 ao ajustar neurônios individuais](../Posts/Threads/2026-10-28-site-mapeia-a-resposta-do-qwen-3-ao-ajustar.md) | @bryan.manuele | Threads | 2026-10-28 |
 | [Anthropic diz que o Fable limita de forma silenciosa pedidos de desenvolvimento de LLMs](../Posts/Reddit/2026-06-10-anthropic-diz-que-o-fable-limita-de-forma.md) | u/AccomplishedCat4770 | Reddit | 2026-06-10 |

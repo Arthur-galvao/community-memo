@@ -295,10 +295,18 @@ Interpretabilidade é o campo que busca explicar o comportamento de redes neurai
 - [Thread: Circuits](https://distill.pub/2020/circuits/): Thread do Distill que pergunta o que se pode aprender ao investir pesadamente na engenharia reversa de uma única rede neural. Reúne uma série de artigos visuais sobre circuitos em redes neurais.
 - [The Platonic Manifold (Coherence Lattice)](https://coherence.greenloom.org/labs/the-platonic-manifold/): Página do experimento Platonic Manifold, de Michael Sharpe (Project 89), que usa osciladores acoplados em CPU e texto em inglês para recuperar parte da geometria de significado sem treinar rede neural. A página relata que, após alinhar 8,000 pares conhecidos, 1,791 de 2,000 tokens de teste encontraram seu par no mapa do GPT-2 na primeira tentativa.
 
-## Posts (25)
+## Posts (33)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Goodfire adiciona neurônios QK esparsos à atenção para interpretabilidade](../Posts/X/2026-12-25-goodfire-adiciona-neuronios-qk-esparsos-a-atencao.md) | @GoodfireAI | X | 2026-12-25 |
+| [Proteger a camada KV de maior erro não é a melhor escolha](../Posts/X/2026-12-25-proteger-a-camada-kv-de-maior-erro-nao-e-a-melhor.md) | @i_mranjan | X | 2026-12-25 |
+| [Modelo usa apenas seis tokens latentes para resolver problemas de matemática](../Posts/X/2026-12-25-modelo-usa-apenas-seis-tokens-latentes-para.md) | @0xpipimd | X | 2026-12-25 |
+| [Atenção linear do Qwen3.5 já teria neurônios interpretáveis](../Posts/X/2026-12-24-atencao-linear-do-qwen3-5-ja-teria-neuronios.md) | @treetowntree | X | 2026-12-24 |
+| [Stress test do Plato’s Key mostra direção forte sem transferir respostas](../Posts/X/2026-12-22-stress-test-do-platos-key-mostra-direcao-forte-sem.md) | @latentone_ | X | 2026-12-22 |
+| [Interpretabilidade pode não detectar vieses aprendidos com juízes LLM](../Posts/X/2026-12-22-interpretabilidade-pode-nao-detectar-vieses.md) | @paperswithcodee | X | 2026-12-22 |
+| [Plato’s Key gera novas linhas de pesquisa entre LLMs](../Posts/X/2026-12-21-platos-key-gera-novas-linhas-de-pesquisa-entre-llms.md) | @viviencheng__ | X | 2026-12-21 |
+| [Sondas causais revelam dois mecanismos por trás do mesmo ganho](../Posts/X/2026-12-20-sondas-causais-revelam-dois-mecanismos-por-tras-do.md) | @gurtej__gill_ | X | 2026-12-20 |
 | [Líder de interpretabilidade do Google DeepMind teria pedido demissão, relata post](../Posts/X/2026-12-19-lider-de-interpretabilidade-do-google-deepmind.md) | @maryashakil | X | 2026-12-19 |
 | [Paper no ICLR 2027 otimiza explicações de LLM com simulador de usuário treinado em decisões reais](../Posts/X/2026-12-18-paper-no-iclr-2027-otimiza-explicacoes-de-llm-com.md) | @JessicaHullman | X | 2026-12-18 |
 | [Neel Nanda diz estar mais otimista com a interpretabilidade após um bom 2026](../Posts/X/2026-12-18-neel-nanda-diz-estar-mais-otimista-com-a.md) | @NeelNanda5 | X | 2026-12-18 |

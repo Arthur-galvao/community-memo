@@ -3,7 +3,7 @@ tags: [mapa, area/multimodal-e-mundo]
 ---
 # Multimodal, voz, vídeo e modelos de mundo
 
-[Início](../README.md) · 161 papers · 47 posts · [catálogo com mais 600 papers](../Catalogo/multimodal-e-mundo.md)
+[Início](../README.md) · 161 papers · 53 posts · [catálogo com mais 600 papers](../Catalogo/multimodal-e-mundo.md)
 
 ## Panorama
 
@@ -358,10 +358,16 @@ A coleção cobre bem modelos de imagem e vídeo e a fronteira recente de VLAs e
 | [atomscott/soccertrack-v2](https://huggingface.co/datasets/atomscott/soccertrack-v2) | Dez partidas de futebol universitário, com 934 minutos, gravadas por câmeras panorâmicas fixas que cobrem todo o campo, junto com anotações de estado de jogo por frame e eventos de bola ligados a jogadores no mesmo vídeo. Inclui 20 vídeos panorâmicos de meio-jogo e arquivos JSON de anotação por tempo. | 313 | #tema/video #tema/visao #tema/dados |
 | [nvidia/aerial-isac-srs-iq](https://huggingface.co/datasets/nvidia/aerial-isac-srs-iq) | Dados brutos de I/Q do Sounding Reference Signal (SRS) de uplink, capturados no testbed 5G Aerial da NVIDIA em dois cenários externos. Vêm pareados com vídeo sincronizado e ground truth derivado da câmera para pedestres, carros e robôs, e o SDK Aerial ISAC processa tudo. | 312 | #tema/dados #tema/video #tema/multimodal |
 
-## Posts (47)
+## Posts (53)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [A²-JEPA melhora planejamento com metas não vistas de 23,9% a 71,9%](../Posts/X/2026-12-25-a2-jepa-melhora-planejamento-com-metas-nao-vistas.md) | @Zhiwei4869 | X | 2026-12-25 |
+| [Modelo JEPA de 109M supera modelo de 72B em alinhamento visual](../Posts/X/2026-12-25-modelo-jepa-de-109m-supera-modelo-de-72b-em.md) | @simplifyinAI | X | 2026-12-25 |
+| [MMView melhora aprendizado multimodal tabular em 80 datasets](../Posts/X/2026-12-25-mmview-melhora-aprendizado-multimodal-tabular-em-80.md) | @predict_addict | X | 2026-12-25 |
+| [Bob 1.2 acelera modelagem em relação ao Blender](../Posts/X/2026-12-24-bob-1-2-acelera-modelagem-em-relacao-ao-blender.md) | @bndrw88 | X | 2026-12-24 |
+| [WorldFlow gera estado do mundo antes dos pixels em vídeo](../Posts/X/2026-12-24-worldflow-gera-estado-do-mundo-antes-dos-pixels-em.md) | @paperswithcodee | X | 2026-12-24 |
+| [Astra 6.3 edita vídeo guiado por tutoriais e skill de gosto](../Posts/X/2026-12-19-astra-6-3-edita-video-guiado-por-tutoriais-e-skill.md) | @beegnyc | X | 2026-12-19 |
 | [360-JEPA: GitHub, checkpoints no Hugging Face e paper do dia](../Posts/X/2026-12-18-360-jepa-github-checkpoints-no-hugging-face-e-paper.md) | @Sofilyzia_1 | X | 2026-12-18 |
 | [OpenAI lança GPT-Live-1.2 com vídeo full-duplex e 15 novas vozes](../Posts/X/2026-12-18-openai-lanca-gpt-live-1-2-com-video-full-duplex-e.md) | @OpenAI | X | 2026-12-18 |
 | [Post relata prova de que JEPA e LeJEPA podem descartar informação](../Posts/X/2026-12-18-post-relata-prova-de-que-jepa-e-lejepa-podem.md) | @NFT_Chen | X | 2026-12-18 |

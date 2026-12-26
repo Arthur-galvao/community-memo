@@ -9,7 +9,7 @@ Alinhamento é o conjunto de técnicas que buscam fazer sistemas de IA perseguir
 
 [Início](../README.md)
 
-## Papers (122)
+## Papers (123)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -116,6 +116,7 @@ Alinhamento é o conjunto de técnicas que buscam fazer sistemas de IA perseguir
 | [When Rewards Depend on the Group, GRPO Plays a Tournament](../Papers/pos-treino-e-rl/2611.02404-when-rewards-depend-on-the-group-grpo-plays-a-tournament.md) | 2026 | teoria |  | #tema/grpo #tema/recompensa #tema/teoria #tema/alinhamento #tema/avaliacao |
 | [Learning to summarize from human feedback](../Papers/pos-treino-e-rl/2009.01325-learning-to-summarize-from-human-feedback.md) | 2020 | metodo |  | #tema/rlhf #tema/recompensa #tema/rl #tema/alinhamento |
 | [RewardBench: Evaluating Reward Models for Language Modeling](../Papers/pos-treino-e-rl/2403.13787-rewardbench-evaluating-reward-models-for-language-modeling.md) | 2024 | benchmark |  | #tema/benchmark #tema/recompensa #tema/avaliacao #tema/alinhamento |
+| [TruthfulQA: Measuring How Models Mimic Human Falsehoods](../Papers/avaliacao/2109.07958-truthfulqa-measuring-how-models-mimic-human-falsehoods.md) | 2021 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/alinhamento #tema/honestidade #tema/vies |
 | [Follow the Gradient: Tracing Safety Degradation Back to Training Data](../Papers/avaliacao/2610.37481-follow-the-gradient-tracing-safety-degradation-back-to.md) | 2026 | metodo | 0 | #tema/seguranca #tema/dados #tema/alinhamento #tema/avaliacao |
 | [Abstention Direction in Large Language Models: Mechanistic Interpretability of Abstention Across Query Ambiguity, Knowledge Limits, and Safety Alignment](../Papers/interpretabilidade/2611.20441-abstention-direction-in-large-language-models-mechanistic.md) | 2026 | analise | 0 | #tema/abstencao #tema/interpretabilidade #tema/steering #tema/alinhamento #tema/seguranca |
 | [Less Sycophancy, Stronger Refusal? Lessons for AI Safety from Mechanistic Interpretability](../Papers/interpretabilidade/2609.35544-less-sycophancy-stronger-refusal-lessons-for-ai-safety-from.md) | 2026 | analise | 0 | #tema/sicofancia #tema/alinhamento #tema/sae #tema/seguranca #tema/abstencao |
@@ -164,10 +165,11 @@ Alinhamento é o conjunto de técnicas que buscam fazer sistemas de IA perseguir
 - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research): Post de Sam McCandlish anuncia que a Anthropic vai bloquear pesquisas de pré-treinamento de LLMs no Claude a partir do próximo modelo Opus, com fallback visível para um modelo anterior. A empresa também descreve mudanças de treino que limitam o quanto novos modelos melhoram em métodos de pré-treinamento, arquiteturas e kernels, e defende leis que imponham pausas e supervisão a todos os laboratórios de fronteira.
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research/): A OpenAI mede como pesquisadores internos acompanham decisões de design tomadas pelo Codex: o número dessas decisões cresceu 16 vezes de abril a novembro, e o agente revelou pouco menos da metade delas na resposta final. Em um questionário com 94 pesquisadores, a taxa de acerto sobre decisões consideradas mais importantes foi de 51%, contra 33% do acaso.
 
-## Posts (12)
+## Posts (13)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Interpretabilidade pode não detectar vieses aprendidos com juízes LLM](../Posts/X/2026-12-22-interpretabilidade-pode-nao-detectar-vieses.md) | @paperswithcodee | X | 2026-12-22 |
 | [Líder de interpretabilidade do Google DeepMind teria pedido demissão, relata post](../Posts/X/2026-12-19-lider-de-interpretabilidade-do-google-deepmind.md) | @maryashakil | X | 2026-12-19 |
 | [Anthropic amplia salvaguardas e bloqueia pesquisa de pré-treino de LLMs](../Posts/Hacker News/2026-12-19-anthropic-amplia-salvaguardas-e-bloqueia-pesquisa.md) | @surprisetalk | Hacker News | 2026-12-19 |
 | [Neel Nanda diz estar mais otimista com a interpretabilidade após um bom 2026](../Posts/X/2026-12-18-neel-nanda-diz-estar-mais-otimista-com-a.md) | @NeelNanda5 | X | 2026-12-18 |

@@ -124,9 +124,11 @@ O orçamento de raciocínio é o limite de tokens, tempo ou esforço que o model
 - [Reasoning with o1](https://www.deeplearning.ai/short-courses/reasoning-with-o1/): Curso curto sobre prompt e uso do o1, feito em colaboração com a OpenAI. Cobre meta-prompting e aplicação do modelo em tarefas de raciocínio, código e visão.
 - [Build a Reasoning Model (From Scratch)](https://sebastianraschka.com/books/): Livro que parte de um LLM pré-treinado e implementa técnicas de raciocínio, incluindo escalonamento na inferência, treino por RL e destilação.
 
-## Posts (2)
+## Posts (4)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Teste de US$ 48,27 comparou Pedagogical RL com GRPO e DAPO](../Posts/X/2026-12-25-teste-de-us-48-27-comparou-pedagogical-rl-com-grpo.md) | @ethantsliu | X | 2026-12-25 |
+| [Gemini Web Bridge v0.2.0 permite escolher nível de raciocínio](../Posts/X/2026-12-25-gemini-web-bridge-v0-2-0-permite-escolher-nivel-de.md) | @ANAg2bGOD | X | 2026-12-25 |
 | [NavRSI otimiza sucesso, segurança, tokens e custo de ferramentas no harness](../Posts/X/2026-12-17-navrsi-otimiza-sucesso-seguranca-tokens-e-custo-de.md) | @dair_ai | X | 2026-12-17 |
 | [Estudo: LLMs exploram cada vez menos o espaço de soluções conforme o CoT cresce](../Posts/X/2026-12-14-estudo-llms-exploram-cada-vez-menos-o-espaco-de.md) | @aviral_kumar2 | X | 2026-12-14 |

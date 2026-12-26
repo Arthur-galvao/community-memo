@@ -138,10 +138,17 @@ Latência é o tempo entre a requisição e a resposta, ou entre a geração de 
 - [Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/): Blog do Google que apresenta o Gemini Helium para cargas de alto volume, subagentes paralelos e tarefas cotidianas. O texto afirma que, no ajuste padrão, ele iguala a pontuação máxima do Gemini Hydrogen usando mais de 40% menos tokens de saída, com contexto de 1 milhão de tokens, preço de 1.50 dólar por milhão de entrada e 7.50 dólares por milhão de saída.
 - [QVAC Grid (repositório oficial)](https://github.com/tetherto/qvac-grid): Repositório do QVAC Grid, motor de inferência em C++20 para GPUs NVIDIA, sob licença Apache 2.0, derivado de um port do SGLang sem Python no processo de serving. O README descreve kernels compilados antecipadamente, pools de KV maiores, API compatível com OpenAI e suporte a GPUs H100, B300, RTX 5090 e DGX Spark.
 
-## Posts (51)
+## Posts (59)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [StrideKV busca o KV cache a cada dois passos e ganha 66% de vazão](../Posts/X/2026-12-25-stridekv-busca-o-kv-cache-a-cada-dois-passos-e.md) | @crazyMLguy | X | 2026-12-25 |
+| [MFlashKV gera até 9,2× mais rápido com RTX 5090 e NVMe](../Posts/X/2026-12-25-mflashkv-gera-ate-9-2-mais-rapido-com-rtx-5090-e.md) | @saladday | X | 2026-12-25 |
+| [Late-start RL reduz geração de rollouts em tarefas agênticas longas](../Posts/X/2026-12-22-late-start-rl-reduz-geracao-de-rollouts-em-tarefas.md) | @ShubhamPat1556 | X | 2026-12-22 |
+| [Zero Entropy Speculative Decoding acelera decode sem mudar distribuição](../Posts/X/2026-12-22-zero-entropy-speculative-decoding-acelera-decode.md) | @TheAITimeline | X | 2026-12-22 |
+| [Alocador Jenga recupera até 4,92× de vazão em H100](../Posts/X/2026-12-20-alocador-jenga-recupera-ate-4-92-de-vazao-em-h100.md) | @heman10x | X | 2026-12-20 |
+| [NeuralSplice coordena engines de inferência sem forks](../Posts/X/2026-12-20-neuralsplice-coordena-engines-de-inferencia-sem.md) | @AgentSparko | X | 2026-12-20 |
+| [ZeroChrome reescreve Remotion em Rattle e cai para 337 KB](../Posts/X/2026-12-20-zerochrome-reescreve-remotion-em-rattle-e-cai-para.md) | @Av1dlive | X | 2026-12-20 |
 | [llama.cpp integra MTP do Mistral 5 Nano e Flash ao GGUF principal](../Posts/X/2026-12-19-llama-cpp-integra-mtp-do-mistral-5-nano-e-flash-ao.md) | @plotarmordev | X | 2026-12-19 |
 | [Google lança Gemini Helium com foco em eficiência e tarefas do dia a dia](../Posts/X/2026-12-18-google-lanca-gemini-helium-com-foco-em-eficiencia-e.md) | @Google | X | 2026-12-18 |
 | [Sundar Pichai detalha Gemini Helium: 55 pontos no índice da Artificial Analysis](../Posts/X/2026-12-18-sundar-pichai-detalha-gemini-helium-55-pontos-no.md) | @sundarpichai | X | 2026-12-18 |
@@ -154,6 +161,7 @@ Latência é o tempo entre a requisição e a resposta, ou entre a geração de 
 | [Kernels Triton nativos levam throughput do Qwen4-35B-A3B a 1.553,5 tok/s no Ascend](../Posts/X/2026-12-17-kernels-triton-nativos-levam-throughput-do-qwen4.md) | @superalesha | X | 2026-12-17 |
 | [Decodificação especulativa do Qwen4 pode cortar o desempenho em duas RTX 3060](../Posts/X/2026-12-16-decodificacao-especulativa-do-qwen4-pode-cortar-o.md) | @Oluwaphilemon1 | X | 2026-12-16 |
 | [Usando o próprio modelo como drafter com LoRA](../Posts/X/2026-12-15-usando-o-proprio-modelo-como-drafter-com-lora.md) | @PavloMolchanov | X | 2026-12-15 |
+| [LoopMax acelera Looped Transformers em média 9,9×](../Posts/X/2026-12-15-loopmax-acelera-looped-transformers-em-media-9-9.md) | @TheAITimeline | X | 2026-12-15 |
 | [DeepSeek lança V4.1-Flash-1214 com mais autonomia e chamadas paralelas de ferramentas](../Posts/X/2026-12-14-deepseek-lanca-v4-1-flash-1214-com-mais-autonomia-e.md) | @deepseek_ai | X | 2026-12-14 |
 | [KDnuggets: modelos pequenos servem para dados que não podem sair e baixa latência](../Posts/X/2026-12-14-kdnuggets-modelos-pequenos-servem-para-dados-que.md) | @kdnuggets | X | 2026-12-14 |
 | [oMLX corta em cerca de 80% a latência de verify e chega a 426 tok/s em Mac](../Posts/X/2026-12-14-omlx-corta-em-cerca-de-80-a-latencia-de-verify-e.md) | @bebuu_ai | X | 2026-12-14 |

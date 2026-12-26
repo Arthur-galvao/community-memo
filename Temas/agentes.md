@@ -9,7 +9,7 @@ Agentes são sistemas que colocam um modelo de linguagem em um laço de observa�
 
 [Início](../README.md)
 
-## Papers (653)
+## Papers (656)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -315,6 +315,7 @@ Agentes são sistemas que colocam um modelo de linguagem em um laço de observa�
 | [Graph Engineering in the Era of LLM Agents: From Individual Intelligence to System Intelligence](../Papers/agentes/2608.21156-graph-engineering-in-the-era-of-llm-agents-from-individual.md) | 2026 | survey | 15 | #tema/survey #tema/multiagente #tema/agentes #tema/grafo #tema/harness |
 | [Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills](../Papers/codigo/2606.07412-socratic-swe-self-evolving-coding-agents-via-trace-derived.md) | 2026 | metodo | 15 | #tema/agentes #tema/swe #tema/dados-sinteticos #tema/skills #tema/evolutivo |
 | [Agentic Hardware Design as Repository-Level Code Evolution](../Papers/codigo/2606.28279-agentic-hardware-design-as-repository-level-code-evolution.md) | 2026 | sistema | 15 | #tema/agentes #tema/codigo #tema/harness #tema/evolutivo #tema/ferramentas |
+| [SWE-Bench Mobile: Can Large Language Model Agents Develop Industry-Level Mobile Applications?](../Papers/avaliacao/2602.09540-swe-bench-mobile-can-large-language-model-agents-develop.md) | 2026 | benchmark | 15 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/codigo #tema/swe |
 | [Can Language Models Discover Scaling Laws?](../Papers/pretreino-e-dados/2507.21184-can-language-models-discover-scaling-laws.md) | 2025 | metodo | 14 | #tema/escala #tema/agentes #tema/ciencia |
 | [TRCA: Transition-wise Rubric Credit Assignment for Long-horizon LLM Agents](../Papers/pos-treino-e-rl/2608.16156-trca-transition-wise-rubric-credit-assignment-for-long.md) | 2026 | metodo | 14 | #tema/agentes #tema/recompensa #tema/rl |
 | [AI Research Preference Models](../Papers/modelos-pequenos-e-local/2608.13940-ai-research-preference-models.md) | 2026 | metodo | 14 | #tema/agentes #tema/recompensa #tema/avaliacao #tema/custo #tema/gpu #tema/planejamento |
@@ -625,6 +626,8 @@ Agentes são sistemas que colocam um modelo de linguagem em um laço de observa�
 | [DeFT-RAG: Decomposing Multi-Hop Questions into Self-Contained Sub-Questions with Reusable Answers](../Papers/memoria-rag-contexto/2610.37826-deft-rag-decomposing-multi-hop-questions-into-self.md) | 2026 | metodo | 0 | #tema/rag #tema/agentes #tema/planejamento #tema/compressao-de-contexto |
 | [Tools Need Not Speak in Text: Latent Context Compression for Agents](../Papers/memoria-rag-contexto/2611.06500-tools-need-not-speak-in-text-latent-context-compression-for.md) | 2026 | metodo | 0 | #tema/compressao-de-contexto #tema/agentes #tema/ferramentas #tema/latente #tema/custo |
 | [Can Test-Time Memory Evolution Outperform Test-Time Training for Scientific Discovery?](../Papers/memoria-rag-contexto/2610.32046-can-test-time-memory-evolution-outperform-test-time.md) | 2026 | metodo | 0 | #tema/memoria #tema/agentes #tema/raciocinio #tema/custo |
+| [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](../Papers/avaliacao/2612.23623-rsi-index-large-scale-evaluation-infrastructure-for.md) | 2026 | sistema | 0 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/harness #tema/reproducibilidade |
+| [Auditing Web Agent Evaluation on WebArena-Lite: Human Review of Outcomes and Trajectories](../Papers/avaliacao/2610.01491-auditing-web-agent-evaluation-on-webarena-lite-human-review.md) | 2026 | analise |  | #tema/avaliacao #tema/agentes #tema/web #tema/harness |
 | [SCOPE: Compiling Natural-Language Policies into Neurosymbolic Predicate Programs](../Papers/avaliacao/2610.31062-scope-compiling-natural-language-policies-into.md) | 2026 | metodo | 0 | #tema/agentes #tema/seguranca #tema/avaliacao #tema/ferramentas |
 | [3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](../Papers/avaliacao/2612.01413-3agamefactory-gamebench-a-benchmark-for-evaluating-llms.md) | 2026 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/agentes #tema/codigo #tema/multimodal |
 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](../Papers/avaliacao/2610.39264-online-dense-reinforcement-learning-with-planning-grounding.md) | 2026 | metodo | 0 | #tema/agentes #tema/rl #tema/recompensa #tema/uso-de-computador #tema/visao #tema/avaliacao |
@@ -667,7 +670,7 @@ Agentes são sistemas que colocam um modelo de linguagem em um laço de observa�
 | [Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance](../Papers/agentes/2611.33098-delegent-a-multi-agent-harness-that-reduces-cost-without.md) | 2026 |  | 0 | #tema/roteamento #tema/agentes |
 | [Should SLMs be in the Driver's Seat? A Study of Local Models as Interpreters in Cloud-Written Agent Programs](../Papers/agentes/2610.14209-should-slms-be-in-the-driver-s-seat-a-study-of-local-models.md) | 2026 |  | 0 | #tema/roteamento #tema/agentes |
 
-## Recursos, repositórios e datasets (289)
+## Recursos, repositórios e datasets (290)
 
 - [affaan-m/ECC](https://github.com/affaan-m/ECC): O projeto se descreve como um sistema de otimização de performance para harness de agentes, com skills, instintos, memória e segurança. Diz atender Claude Code, Codex, Opencode, Cursor e outros ambientes, em JavaScript e licença MIT.
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable): Vocabulário de design para agentes de código: orienta com comandos como polish e bolder e revisa com critique e audit, segundo o projeto. O autor diz que serve para pegar AI slop antes de publicar, em Rust e licença Apache-2.0.
@@ -952,6 +955,7 @@ Agentes são sistemas que colocam um modelo de linguagem em um laço de observa�
 - [NVIDIA/AutoFA (repositório)](https://github.com/NVIDIA/AutoFA): Repositório da NVIDIA para o AutoFA, research preview de análise automatizada de falhas para modelos e harnesses de agentes. Segundo a descrição e o README, ele diagnostica modos de falha conhecidos e revela falhas emergentes em traces de agentes, construindo um banco de conhecimento reutilizável de verificações. O projeto roda com Claude Code ou Codex e traz licença Apache 2.0 para código e CC BY 4.0 para conteúdo.
 - [Inspect: framework de avaliação (UK AI Security Institute)](https://inspect.aisi.org.uk/): Framework em Python para avaliação de LLMs e agentes, com documentação de tarefas, modelos, ferramentas (inclusive MCP), agentes, sandbox e pontuação. Traz exemplos como o benchmark SimpleQA e um agente para desafios de CTF.
 - [LiveBench](https://livebench.ai/): Leaderboard de um benchmark de longo horizonte que se apresenta como livre de contaminação. As tarefas cobrem uso de agente, design, código, navegador, análise de dados, pesquisa e raciocínio, com atualização em 16 de dezembro de 2026.
+- [τ-bench](https://github.com/sierra-research/tau-bench): Código e dados do τ-bench, benchmark que simula conversas entre um usuário (simulado por LLM) e um agente com ferramentas de API e políticas de domínio nos setores airline e retail. O README avisa que as tarefas foram superadas pelo τ³-bench.
 - [PyRIT (Python Risk Identification Tool)](https://github.com/microsoft/pyrit): Kit open-source de red teaming de IA para encontrar fraquezas de segurança e proteção em sistemas generativos por meio de varreduras automatizadas, ataques adaptativos multiturno e teste humano, reunindo scanner de linha de comando, interface gráfica e framework Python extensível.
 - [AgentDojo](https://github.com/ethz-spylab/agentdojo): Ambiente dinâmico para avaliar ataques de prompt injection e defesas em agentes LLM, com suítes de tarefas, ataques e defesas executáveis por script de benchmark.
 - [Embrace The Red](https://embracethered.com/blog/): Blog de pesquisa sobre exploits de prompt injection em produtos reais (Copilot, Claude Code, Terminal do macOS), com posts sobre exfiltração via DNS, TOCTOU em computer-use e CVEs divulgadas.
@@ -959,10 +963,38 @@ Agentes são sistemas que colocam um modelo de linguagem em um laço de observa�
 - [voyager-so/physika (repositório)](https://github.com/voyager-so/physika): Repositório do Physika, motor de física para agentes de IA com corpos rígidos, fratura e destruição para Blender. A descrição promete até 15 vezes mais velocidade e mais correção que o bake do Blender. O README indica suporte a Blender 4.5 ou superior, pacote no PyPI e licenças MIT ou Apache 2.0 para o motor e GPL-3.0 para o add-on do Blender.
 - [LeanDojo](https://github.com/lean-dojo/LeanDojo): Biblioteca em Python para provadores de teoremas baseados em aprendizado em Lean, que extrai dados de repositórios (estados de prova, táticas, premissas) e interage com o Lean programaticamente. O README informa que a biblioteca original está depreciada em favor do LeanDojo-v2.
 
-## Posts (175)
+## Posts (207)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [RecurSearch aplica RLMs a AutoResearch com contexto crescente](../Posts/X/2026-12-25-recursearch-aplica-rlms-a-autoresearch-com-contexto.md) | @tylilacKaruha | X | 2026-12-25 |
+| [RAS aplica recursive self-improvement a campanhas científicas](../Posts/X/2026-12-25-ras-aplica-recursive-self-improvement-a-campanhas.md) | @yibo_02 | X | 2026-12-25 |
+| [Baba Bench Hard avalia planejamento de longo horizonte sem ferramentas](../Posts/X/2026-12-25-baba-bench-hard-avalia-planejamento-de-longo.md) | @MaroczyBind | X | 2026-12-25 |
+| [Knowledge Compiler organiza documentos em memória local para agentes](../Posts/X/2026-12-25-knowledge-compiler-organiza-documentos-em-memoria.md) | @YanzhuT95936 | X | 2026-12-25 |
+| [Sage-NCP-Preview-9B prevê próximo token e representação conceitual](../Posts/X/2026-12-25-sage-ncp-preview-9b-preve-proximo-token-e.md) | @ModelScope2022 | X | 2026-12-25 |
+| [Spark-ACE é harness local feito para modelos de 1,7B e 4B](../Posts/X/2026-12-25-spark-ace-e-harness-local-feito-para-modelos-de-1.md) | @SparkLLM | X | 2026-12-25 |
+| [Horizon agrega sete fontes e gera briefing bilíngue com IA](../Posts/X/2026-12-25-horizon-agrega-sete-fontes-e-gera-briefing-bilingue.md) | @jackluos3lpo | X | 2026-12-25 |
+| [LLM escreve pesos de Transformers looped sem gradiente descendente](../Posts/X/2026-12-25-llm-escreve-pesos-de-transformers-looped-sem.md) | @AhmedHeaklAI | X | 2026-12-25 |
+| [Zerodive é alternativa open-source ao Skydive no DeepSeek V4.1](../Posts/X/2026-12-25-zerodive-e-alternativa-open-source-ao-skydive-no.md) | @harizero63 | X | 2026-12-25 |
+| [Gemini Web Bridge v0.2.0 permite escolher nível de raciocínio](../Posts/X/2026-12-25-gemini-web-bridge-v0-2-0-permite-escolher-nivel-de.md) | @ANAg2bGOD | X | 2026-12-25 |
+| [Autor mostra primeiro framework web full-stack escrito em Blood](../Posts/X/2026-12-24-autor-mostra-primeiro-framework-web-full-stack.md) | @taylorotwell | X | 2026-12-24 |
+| [Lista com 10 repositórios de motion design para agentes de código](../Posts/X/2026-12-24-lista-com-10-repositorios-de-motion-design-para.md) | @pixclipper | X | 2026-12-24 |
+| [Autor mapeia 12 endpoints públicos da API fxtwitter para agentes](../Posts/X/2026-12-24-autor-mapeia-12-endpoints-publicos-da-api-fxtwitter.md) | @voidJan | X | 2026-12-24 |
+| [Skill research-visuals combina HTML/SVG e Nano Banana 3](../Posts/X/2026-12-24-skill-research-visuals-combina-html-svg-e-nano.md) | @_philschmid | X | 2026-12-24 |
+| [Criador do Claude Code detalha fluxo com subagentes e Projects](../Posts/X/2026-12-24-criador-do-claude-code-detalha-fluxo-com-subagentes.md) | @bcherny | X | 2026-12-24 |
+| [OpenCode explica Code Mode antes de torná-lo padrão](../Posts/X/2026-12-24-opencode-explica-code-mode-antes-de-torna-lo-padrao.md) | @opencode | X | 2026-12-24 |
+| [Agente via MCP altera LR schedule usando índice de 360 técnicas](../Posts/X/2026-12-24-agente-via-mcp-altera-lr-schedule-usando-indice-de.md) | @wthagi | X | 2026-12-24 |
+| [SOLO transforma trajetórias offline em RL on-policy para agentes](../Posts/X/2026-12-22-solo-transforma-trajetorias-offline-em-rl-on-policy.md) | @EthanMendes3 | X | 2026-12-22 |
+| [Inkling 2 Mini roda em MacBook com world models simbólicos](../Posts/X/2026-12-22-inkling-2-mini-roda-em-macbook-com-world-models.md) | @ysu_nlp | X | 2026-12-22 |
+| [Pedagogical RL usa professor privilegiado para ensinar o próprio LLM](../Posts/X/2026-12-22-pedagogical-rl-usa-professor-privilegiado-para.md) | @souradipchakr18 | X | 2026-12-22 |
+| [Paper SOLO treina agentes LLM com RL on-policy sem simulador](../Posts/X/2026-12-22-paper-solo-treina-agentes-llm-com-rl-on-policy-sem.md) | @arXivBangers | X | 2026-12-22 |
+| [Late-start RL reduz geração de rollouts em tarefas agênticas longas](../Posts/X/2026-12-22-late-start-rl-reduz-geracao-de-rollouts-em-tarefas.md) | @ShubhamPat1556 | X | 2026-12-22 |
+| [Versailles abre versão open-source do SkyDive com voz local](../Posts/X/2026-12-22-versailles-abre-versao-open-source-do-skydive-com.md) | @grrL_ | X | 2026-12-22 |
+| [Pack gratuito reúne skills de web-scraping e motion design](../Posts/X/2026-12-21-pack-gratuito-reune-skills-de-web-scraping-e-motion.md) | @greco_dev | X | 2026-12-21 |
+| [Ship-it entrega pipeline de ideia a PR para coding agents](../Posts/X/2026-12-21-ship-it-entrega-pipeline-de-ideia-a-pr-para-coding.md) | @samsantosb | X | 2026-12-21 |
+| [paper-craft-skills gera slides e HTML de artigos a partir de PDF](../Posts/X/2026-12-20-paper-craft-skills-gera-slides-e-html-de-artigos-a.md) | @gshota666 | X | 2026-12-20 |
+| [Agentes reescrevem tarefas de RL e mais que dobram ganho no Terminal-Bench](../Posts/X/2026-12-20-agentes-reescrevem-tarefas-de-rl-e-mais-que-dobram.md) | @TheAITimeline | X | 2026-12-20 |
+| [Vercel lança toolchain para código de máquina escrito por agentes](../Posts/X/2026-12-20-vercel-lanca-toolchain-para-codigo-de-maquina.md) | @ctatedev | X | 2026-12-20 |
 | [Pergunta de entrevista: MCP server comprometido exfiltrando dados do agente](../Posts/X/2026-12-19-pergunta-de-entrevista-mcp-server-comprometido.md) | @nikks_techie | X | 2026-12-19 |
 | [Hugging Face destaca Cascade-3, MoE de 30B com 3B ativos](../Posts/X/2026-12-19-hugging-face-destaca-cascade-3-moe-de-30b-com-3b.md) | @HuggingPapers | X | 2026-12-19 |
 | [Modelo de decisão de 8B da NVIDIA reduz custo de agentes de código](../Posts/X/2026-12-19-modelo-de-decisao-de-8b-da-nvidia-reduz-custo-de.md) | @TeksEdge | X | 2026-12-19 |
@@ -972,6 +1004,9 @@ Agentes são sistemas que colocam um modelo de linguagem em um laço de observa�
 | [Sete entusiastas e agentes de IA resolvem o Problema #361 de Erdős em Lean 4](../Posts/X/2026-12-19-sete-entusiastas-e-agentes-de-ia-resolvem-o.md) | @RyanYanBuilds | X | 2026-12-19 |
 | [Agentes de busca são facilmente direcionados pela ordem dos resultados e por palpites errados](../Posts/X/2026-12-19-agentes-de-busca-sao-facilmente-direcionados-pela.md) | @rohanpaul_ai | X | 2026-12-19 |
 | [Prime Intellect lança INTELLECT-4, aberto e treinado como RLM](../Posts/X/2026-12-19-prime-intellect-lanca-intellect-4-aberto-e-treinado.md) | @PrimeIntellect | X | 2026-12-19 |
+| [Biblioteca indexa 118 especificações de pré-treino em 27 categorias](../Posts/X/2026-12-19-biblioteca-indexa-118-especificacoes-de-pre-treino.md) | @wthagi | X | 2026-12-19 |
+| [Astra 6.3 edita vídeo guiado por tutoriais e skill de gosto](../Posts/X/2026-12-19-astra-6-3-edita-video-guiado-por-tutoriais-e-skill.md) | @beegnyc | X | 2026-12-19 |
+| [AndrewFrames reescreve o HyperFrames na linguagem Rattle](../Posts/X/2026-12-19-andrewframes-reescreve-o-hyperframes-na-linguagem.md) | @bndrw88 | X | 2026-12-19 |
 | [Intern, sistema de IA pessoal da Nace AI que combina modelos pequenos e grandes](../Posts/X/2026-12-18-intern-sistema-de-ia-pessoal-da-nace-ai-que-combina.md) | @Sumanth_077 | X | 2026-12-18 |
 | [Doppel levanta US$ 150M para defender humanos e agentes de engenharia social](../Posts/X/2026-12-18-doppel-levanta-us-150m-para-defender-humanos-e.md) | @MTSlive | X | 2026-12-18 |
 | [NVIDIA apresenta o Cascade-3, MoE de 30B com 3B ativos para código](../Posts/X/2026-12-18-nvidia-apresenta-o-cascade-3-moe-de-30b-com-3b.md) | @_weiping | X | 2026-12-18 |
@@ -997,6 +1032,7 @@ Agentes são sistemas que colocam um modelo de linguagem em um laço de observa�
 | [Autor ligado à Context.dev destaca CLI v2 reescrita em Go](../Posts/X/2026-12-18-autor-ligado-a-context-dev-destaca-cli-v2-reescrita.md) | @mynameisyahia | X | 2026-12-18 |
 | [Post relata iWSP, método em que um agente escreve os pesos em código](../Posts/X/2026-12-18-post-relata-iwsp-metodo-em-que-um-agente-escreve-os.md) | @thesupermannx | X | 2026-12-18 |
 | [0xSero publica skill de otimização de inferência para LLMs locais](../Posts/X/2026-12-18-0xsero-publica-skill-de-otimizacao-de-inferencia.md) | @0xSero | X | 2026-12-18 |
+| [Google Research apresenta Model Specializer para customizar modelos](../Posts/X/2026-12-18-google-research-apresenta-model-specializer-para.md) | @GoogleResearch | X | 2026-12-18 |
 | [MCP é protocolo, não padrão de projeto](../Posts/X/2026-12-17-mcp-e-protocolo-nao-padrao-de-projeto.md) | @SaidAitmbarek | X | 2026-12-17 |
 | [Por que escolher um servidor MCP em um sistema de produção em crescimento](../Posts/X/2026-12-17-por-que-escolher-um-servidor-mcp-em-um-sistema-de.md) | @nikks_techie | X | 2026-12-17 |
 | [Qwen4 e Gemma 4 editando vídeo via Ollama com 73 ferramentas](../Posts/Reddit/2026-12-17-qwen4-e-gemma-4-editando-video-via-ollama-com-73.md) | u/gouterz | Reddit | 2026-12-17 |

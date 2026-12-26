@@ -5,11 +5,11 @@ tags: [tema/testes]
 
 Testes são verificações automáticas que comparam o comportamento observado de um sistema ao esperado. Em IA, eles fornecem sinal objetivo para modelos e agentes corrigirem seu próprio trabalho. A cobertura nunca é completa: testes fracos dão falsa segurança, enquanto uma suíte longa demais encarece a manutenção e atrasa o ciclo de desenvolvimento.
 
-**Temas vizinhos:** [Código (code generation)](codigo.md), [Avaliação (evaluation)](avaliacao.md), [Benchmark](benchmark.md), [Agentes (agents)](agentes.md), [Verificação (verification)](verificacao.md), [Engenharia de software (SWE)](swe.md)
+**Temas vizinhos:** [Código (code generation)](codigo.md), [Avaliação (evaluation)](avaliacao.md), [Benchmark](benchmark.md), [Agentes (agents)](agentes.md), [Engenharia de software (SWE)](swe.md), [Verificação (verification)](verificacao.md)
 
 [Início](../README.md)
 
-## Papers (44)
+## Papers (46)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@ Testes são verificações automáticas que comparam o comportamento observado d
 | [SWE-Bench+: Enhanced Coding Benchmark for LLMs](../Papers/codigo/2410.06992-swe-bench-enhanced-coding-benchmark-for-llms.md) | 2024 | analise | 163 | #tema/avaliacao #tema/benchmark #tema/contaminacao #tema/testes |
 | [Coder Reviewer Reranking for Code Generation](../Papers/codigo/2211.16490-coder-reviewer-reranking-for-code-generation.md) | 2022 | metodo | 147 | #tema/codigo #tema/reranking #tema/verificacao #tema/testes |
 | [Execution-based Code Generation using Deep Reinforcement Learning](../Papers/codigo/2301.13816-execution-based-code-generation-using-deep-reinforcement.md) | 2023 | metodo | 139 | #tema/rl #tema/recompensa #tema/codigo #tema/testes |
+| [Are "Solved Issues" in SWE-bench Really Solved Correctly? An Empirical Study](../Papers/avaliacao/2503.15223-are-solved-issues-in-swe-bench-really-solved-correctly-an.md) | 2025 | analise | 129 | #tema/avaliacao #tema/benchmark #tema/swe #tema/testes |
 | [UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench](../Papers/codigo/2506.09289-utboost-rigorous-evaluation-of-coding-agents-on-swe-bench.md) | 2025 | metodo | 95 | #tema/swe #tema/testes #tema/avaliacao #tema/codigo #tema/agentes |
 | [FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation](../Papers/codigo/2503.06680-fea-bench-a-benchmark-for-evaluating-repository-level-code.md) | 2025 | benchmark | 93 | #tema/benchmark #tema/avaliacao #tema/codigo #tema/swe #tema/testes |
 | [CodeMonkeys: Scaling Test-Time Compute for Software Engineering](../Papers/raciocinio/2501.14723-codemonkeys-scaling-test-time-compute-for-software.md) | 2025 | sistema | 73 | #tema/agentes #tema/codigo #tema/swe #tema/orcamento-de-raciocinio #tema/testes #tema/reparo |
@@ -43,6 +44,7 @@ Testes são verificações automáticas que comparam o comportamento observado d
 | [Trial by Trace: Benchmarking AI Agent Harnesses for Reliability and Failure Attribution](../Papers/agentes/2610.32285-trial-by-trace-benchmarking-ai-agent-harnesses-for.md) | 2026 | benchmark | 4 | #tema/harness #tema/avaliacao #tema/benchmark #tema/agentes #tema/testes |
 | [ExeCRE: Execution-Consistency Guided Reliability Estimation for Self-Correcting Code Generation](../Papers/raciocinio/2608.04439-execre-execution-consistency-guided-reliability-estimation.md) | 2026 | metodo | 1 | #tema/codigo #tema/autocorrecao #tema/verificacao #tema/testes #tema/estatistica #tema/reparo |
 | [What Makes Good Data for Training Coding Agents? A Systematic Study on SWE-Gym](../Papers/codigo/2611.30207-what-makes-good-data-for-training-coding-agents-a.md) | 2026 | analise | 1 | #tema/avaliacao #tema/dados #tema/testes #tema/agentes #tema/contaminacao |
+| [Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks](../Papers/avaliacao/2611.31839-spec-test-coverage-gap-detecting-overspecified-tests-in-swe.md) | 2026 | analise | 1 | #tema/avaliacao #tema/benchmark #tema/swe #tema/testes #tema/juiz-llm |
 | [Beyond Execution: Auditing Experimental Fidelity in LLM-Driven Scientific Research](../Papers/matematica-e-ciencia/2608.26753-beyond-execution-auditing-experimental-fidelity-in-llm.md) | 2026 | metodo | 1 | #tema/agentes #tema/avaliacao #tema/reproducibilidade #tema/verificacao #tema/benchmark #tema/testes |
 | [A Trust Ledger and an Execution Check for CPG-Based C-to-Lean 4 Autoformalization: Separating Declined from Silently Incorrect Translations](../Papers/matematica-e-ciencia/2609.38237-a-trust-ledger-and-an-execution-check-for-cpg-based-c-to.md) | 2026 | metodo | 1 | #tema/lean #tema/verificacao #tema/codigo #tema/reproducibilidade #tema/testes |
 | [From Code to Correctness: Closing the Last Mile of Code Generation with Hierarchical Debugging](../Papers/codigo/2410.01215-from-code-to-correctness-closing-the-last-mile-of-code.md) | 2024 | metodo |  | #tema/codigo #tema/reparo #tema/agentes #tema/testes |

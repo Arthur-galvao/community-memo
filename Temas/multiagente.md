@@ -131,10 +131,11 @@ Sistemas multiagente distribuem uma tarefa entre vários modelos ou papéis espe
 - [AgentEcho (repositório do More Agents, More Echo)](https://github.com/EonHao/AgentEcho): Repositório em licença MIT com o código, as tarefas e os resultados por sessão do paper More Agents, More Echo. O README explica o canal reverso em que cada agente transmite impressões digitais de 8 bytes de seus fatos e relata ganhos de acurácia no HiddenBench, como 30.0% para 93.8% com Gemma 4 E4B, além de resultados em sistemas orquestrador-trabalhador e no BC-HP, derivado do BrowseComp-Plus.
 - [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm): A Hugging Face descreve o SmolSwarm, uma receita aberta de autodestilação que ajusta o Qwen3.5-9B com trajetórias de colaboração do próprio modelo em equipes de quatro agentes. Segundo o post, quatro agentes treinados igualam ou superam dezesseis agentes do modelo base em matemática com cerca de 4.8 vezes menos tokens, e o material inclui modelo, dados e código.
 
-## Posts (16)
+## Posts (17)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Criador do Claude Code detalha fluxo com subagentes e Projects](../Posts/X/2026-12-24-criador-do-claude-code-detalha-fluxo-com-subagentes.md) | @bcherny | X | 2026-12-24 |
 | [Prime Intellect lança INTELLECT-4, aberto e treinado como RLM](../Posts/X/2026-12-19-prime-intellect-lanca-intellect-4-aberto-e-treinado.md) | @PrimeIntellect | X | 2026-12-19 |
 | [Capy relata 890 falhas de segurança achadas por enxame de agentes](../Posts/X/2026-12-18-capy-relata-890-falhas-de-seguranca-achadas-por.md) | @aakashgupta | X | 2026-12-18 |
 | [River AI abre código do River Pilot, harness para times de agentes](../Posts/X/2026-12-18-river-ai-abre-codigo-do-river-pilot-harness-para.md) | @river_ai_inc | X | 2026-12-18 |

@@ -151,8 +151,9 @@ Um survey é uma revisão de literatura que organiza e compara um campo, classif
 - [Awesome-Code-LLM](https://github.com/huybery/Awesome-Code-LLM): Lista curada de papers sobre LLMs para código, organizada em modelos de código, prompting de código, benchmarks e avaliação, com links para arXiv e para os repositórios correspondentes.
 - [Awesome-Parameter-Efficient-Fine-Tuning-for-Foundation-Models](https://github.com/THUDM/Awesome-Parameter-Efficient-Fine-Tuning-for-Foundation-Models): Lista curada de trabalhos de PEFT para modelos de fundação, organizada em seletivo, aditivo, prompt, reparametrização e híbrido. Acompanha o survey 'Parameter-Efficient Fine-Tuning for Foundation Models', aceito no IJCV. Traz figuras atualizadas de visão geral e tendências.
 
-## Posts (1)
+## Posts (2)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Panorama reúne 12 arquiteturas looped de outubro a dezembro](../Posts/X/2026-12-24-panorama-reune-12-arquiteturas-looped-de-outubro-a.md) | @TheTuringPost | X | 2026-12-24 |
 | [Survey de interpretabilidade mecanicista voltado para segurança](../Posts/X/2026-11-09-survey-de-interpretabilidade-mecanicista-voltado.md) | @FazlBarez | X | 2026-11-09 |

@@ -9,11 +9,12 @@ A estatística fornece os princípios para estimar incerteza, comparar resultado
 
 [Início](../README.md)
 
-## Papers (78)
+## Papers (81)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
 | [Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference](../Papers/avaliacao/2403.04132-chatbot-arena-an-open-platform-for-evaluating-llms-by-human.md) | 2024 | sistema | 1821 | #tema/avaliacao #tema/benchmark #tema/estatistica |
+| [Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators](../Papers/avaliacao/2404.04475-length-controlled-alpacaeval-a-simple-way-to-debias.md) | 2024 | metodo | 1131 | #tema/avaliacao #tema/juiz-llm #tema/estatistica #tema/vies |
 | [Humans or LLMs as the Judge? A Study on Judgement Biases](../Papers/avaliacao/2402.10669-humans-or-llms-as-the-judge-a-study-on-judgement-biases.md) | 2024 | analise | 494 | #tema/avaliacao #tema/juiz-llm #tema/vies #tema/estatistica |
 | [tinyBenchmarks: evaluating LLMs with fewer examples](../Papers/avaliacao/2402.14992-tinybenchmarks-evaluating-llms-with-fewer-examples.md) | 2024 | metodo | 440 | #tema/avaliacao #tema/benchmark #tema/estatistica #tema/custo |
 | [Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge](../Papers/avaliacao/2406.07791-judging-the-judges-a-systematic-study-of-position-bias-in.md) | 2024 | analise | 434 | #tema/avaliacao #tema/juiz-llm #tema/vies #tema/estatistica |
@@ -82,6 +83,8 @@ A estatística fornece os princípios para estimar incerteza, comparar resultado
 | [Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair](../Papers/raciocinio/2612.28808-inter-trajectory-dependence-limits-answer-coverage-in-local.md) | 2026 | analise | 0 | #tema/difusao #tema/orcamento-de-raciocinio #tema/avaliacao #tema/estatistica |
 | [Efficient Benchmarking in Production: A Study of an Evolving LLM Agent](../Papers/agentes/2609.21267-efficient-benchmarking-in-production-a-study-of-an-evolving.md) | 2026 | analise |  | #tema/avaliacao #tema/benchmark #tema/custo #tema/estatistica #tema/latencia |
 | [Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches](../Papers/codigo/2612.23351-same-issues-different-fixes-code-quality-in-llm-generated.md) | 2026 | analise | 0 | #tema/avaliacao #tema/codigo #tema/swe #tema/reparo #tema/estatistica |
+| [Holistic Evaluation of Language Models](../Papers/avaliacao/2211.09110-holistic-evaluation-of-language-models.md) | 2022 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/calibracao #tema/robustez #tema/vies #tema/estatistica |
+| [G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment](../Papers/avaliacao/2303.16634-g-eval-nlg-evaluation-using-gpt-4-with-better-human.md) | 2023 | metodo |  | #tema/avaliacao #tema/juiz-llm #tema/cot #tema/estatistica |
 | [Equivariant Sparse Autoencoders: Mechanistic Interpretability of Neural Networks on Symmetric Data](../Papers/interpretabilidade/2511.09432-equivariant-sparse-autoencoders-mechanistic.md) | 2025 | metodo | 0 | #tema/sae #tema/interpretabilidade #tema/estatistica #tema/ciencia |
 | [How to use and interpret activation patching](../Papers/interpretabilidade/2404.15255-how-to-use-and-interpret-activation-patching.md) | 2024 | metodo |  | #tema/interpretabilidade #tema/circuitos #tema/estatistica |
 | [Mitigating Forgetting in Low Rank Adaptation](../Papers/ajuste-fino-e-fusao/2512.17720-mitigating-forgetting-in-low-rank-adaptation.md) | 2025 | metodo |  | #tema/lora #tema/peft #tema/esquecimento #tema/estatistica #tema/otimizador |

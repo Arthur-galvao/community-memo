@@ -143,10 +143,16 @@ Custo, em IA, é o total de recursos computacionais e monetários necessário pa
 - [Artificial Analysis](https://artificialanalysis.ai/): Painel independente que compara modelos de IA por inteligência, velocidade e custo. Os dados e gráficos ajudam a escolher modelo e provedor conforme o caso de uso.
 - [Liger Kernel: Efficient Triton Kernels for LLM Training](https://github.com/linkedin/Liger-Kernel): Coleção de kernels Triton para treino de LLMs que aumenta a vazão em 20% e reduz a memória em 60%, com RMSNorm, RoPE, SwiGLU e CrossEntropy compatíveis com Hugging Face. Os kernels de pós-treino poupam até 80% de memória em DPO, ORPO, CPO, KTO, GRPO e variantes. Funciona com Flash Attention, FSDP e DeepSpeed.
 
-## Posts (39)
+## Posts (45)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [RAS aplica recursive self-improvement a campanhas científicas](../Posts/X/2026-12-25-ras-aplica-recursive-self-improvement-a-campanhas.md) | @yibo_02 | X | 2026-12-25 |
+| [Teste de US$ 48,27 comparou Pedagogical RL com GRPO e DAPO](../Posts/X/2026-12-25-teste-de-us-48-27-comparou-pedagogical-rl-com-grpo.md) | @ethantsliu | X | 2026-12-25 |
+| [Lab brasileiro treina embeddings abertos por cerca de US$ 4](../Posts/X/2026-12-24-lab-brasileiro-treina-embeddings-abertos-por-cerca.md) | @daayoff | X | 2026-12-24 |
+| [Magnitude 0.3.51 roda três modelos locais com quants próprios](../Posts/X/2026-12-24-magnitude-0-3-51-roda-tres-modelos-locais-com.md) | @tomgreenwald | X | 2026-12-24 |
+| [Late-start RL reduz geração de rollouts em tarefas agênticas longas](../Posts/X/2026-12-22-late-start-rl-reduz-geracao-de-rollouts-em-tarefas.md) | @ShubhamPat1556 | X | 2026-12-22 |
+| [Zero Entropy Speculative Decoding acelera decode sem mudar distribuição](../Posts/X/2026-12-22-zero-entropy-speculative-decoding-acelera-decode.md) | @TheAITimeline | X | 2026-12-22 |
 | [Modelo de decisão de 8B da NVIDIA reduz custo de agentes de código](../Posts/X/2026-12-19-modelo-de-decisao-de-8b-da-nvidia-reduz-custo-de.md) | @TeksEdge | X | 2026-12-19 |
 | [PrimeIntellect pós-treina Nemotron 3.5 Super VL para design de chips](../Posts/X/2026-12-18-primeintellect-pos-treina-nemotron-3-5-super-vl.md) | @PrimeIntellect | X | 2026-12-18 |
 | [Google lança Gemini Helium com foco em eficiência e tarefas do dia a dia](../Posts/X/2026-12-18-google-lanca-gemini-helium-com-foco-em-eficiencia-e.md) | @Google | X | 2026-12-18 |

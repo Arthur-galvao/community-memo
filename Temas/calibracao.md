@@ -5,11 +5,11 @@ tags: [tema/calibracao]
 
 Calibração é o alinhamento entre a confiança que o modelo declara e a frequência com que ele acerta. Um modelo bem calibrado permite saber quando confiar na resposta e quando abster-se ou pedir revisão humana. Modelos costumam ser confiantes demais, e ajustar isso por pós-processamento ou treino pode reduzir a utilidade se a confiança se tornar uniformemente baixa.
 
-**Temas vizinhos:** [Avaliação (evaluation)](avaliacao.md), [Estatística](estatistica.md), [Abstenção (abstention)](abstencao.md), [Alucinação (hallucination)](alucinacao.md), [Raciocínio (reasoning)](raciocinio.md), [Verificação (verification)](verificacao.md)
+**Temas vizinhos:** [Avaliação (evaluation)](avaliacao.md), [Estatística](estatistica.md), [Abstenção (abstention)](abstencao.md), [Benchmark](benchmark.md), [Alucinação (hallucination)](alucinacao.md), [Raciocínio (reasoning)](raciocinio.md)
 
 [Início](../README.md)
 
-## Papers (44)
+## Papers (46)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -57,6 +57,8 @@ Calibração é o alinhamento entre a confiança que o modelo declara e a frequ�
 | [LUCID: Statistically Grounded Self-Correction for LLM Reasoning Evaluation](../Papers/raciocinio/2611.31595-lucid-statistically-grounded-self-correction-for-llm.md) | 2026 | metodo | 0 | #tema/avaliacao #tema/juiz-llm #tema/calibracao #tema/estatistica #tema/autocorrecao |
 | [Debias-SparseGPT: Bias-Aware Pruning for Large Language Models](../Papers/quantizacao-e-compressao/2609.02496-debias-sparsegpt-bias-aware-pruning-for-large-language.md) | 2026 | metodo | 0 | #tema/poda #tema/vies #tema/esparsidade #tema/calibracao |
 | [EarlyEval: Cheaper Agent Evaluation via Early Outcome Prediction](../Papers/codigo/2609.02783-earlyeval-cheaper-agent-evaluation-via-early-outcome.md) | 2026 | metodo |  | #tema/avaliacao #tema/agentes #tema/custo #tema/calibracao |
+| [Holistic Evaluation of Language Models](../Papers/avaliacao/2211.09110-holistic-evaluation-of-language-models.md) | 2022 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/calibracao #tema/robustez #tema/vies #tema/estatistica |
+| [Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models](../Papers/avaliacao/2206.04615-beyond-the-imitation-game-quantifying-and-extrapolating-the.md) | 2022 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/escala #tema/calibracao #tema/vies |
 
 ## Recursos, repositórios e datasets (1)
 

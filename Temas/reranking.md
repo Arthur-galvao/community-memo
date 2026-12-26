@@ -37,10 +37,11 @@ Reranking é a reordenação de um conjunto de candidatos recuperados por um mod
 
 - [Sentence Transformers Documentation](https://sbert.net/): Documentação do Sentence Transformers (SBERT), módulo Python para usar e treinar modelos de embedding e reranking. O quickstart cobre Sentence Transformer, Cross Encoder, Sparse Encoder e Multi-Vector Encoder.
 
-## Posts (3)
+## Posts (4)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [RACINE lança encoders abertos de 17M e 150M para retrieval](../Posts/X/2026-12-21-racine-lanca-encoders-abertos-de-17m-e-150m-para.md) | @paulomouraj | X | 2026-12-21 |
 | [Dúvida: como aprender RAG de forma sistemática em vez de emendar técnicas soltas](../Posts/Reddit/2026-12-09-duvida-como-aprender-rag-de-forma-sistematica-em.md) | u/No-Salamander8376 | Reddit | 2026-12-09 |
 | [Pergunta por recursos de RAG avançado: busca híbrida, reranking e avaliação](../Posts/Reddit/2026-12-08-pergunta-por-recursos-de-rag-avancado-busca-hibrida.md) | u/Fluffy-Frosting8439 | Reddit | 2026-12-08 |
 | [Trilha gratuita e interativa para aprender RAG, de chunking a avaliações](../Posts/Reddit/2026-11-26-trilha-gratuita-e-interativa-para-aprender-rag-de.md) | u/FullStackFrenzy | Reddit | 2026-11-26 |

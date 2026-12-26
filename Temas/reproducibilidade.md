@@ -9,7 +9,7 @@ Reprodutibilidade é a capacidade de obter resultados semelhantes com os mesmos 
 
 [Início](../README.md)
 
-## Papers (60)
+## Papers (61)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -65,6 +65,7 @@ Reprodutibilidade é a capacidade de obter resultados semelhantes com os mesmos 
 | [MobiLlama: Towards Accurate and Lightweight Fully Transparent GPT](../Papers/modelos-pequenos-e-local/2402.16840-mobillama-towards-accurate-and-lightweight-fully.md) | 2024 | modelo |  | #tema/modelos-pequenos #tema/pesos-abertos #tema/on-device #tema/reproducibilidade |
 | [From Prompts to Contracts: Harness Engineering for Auditable Enterprise LLM Agents](../Papers/agentes/2607.08028-from-prompts-to-contracts-harness-engineering-for-auditable.md) | 2026 | metodo |  | #tema/harness #tema/agentes #tema/seguranca #tema/verificacao #tema/reproducibilidade |
 | [OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models](../Papers/codigo/2411.04905-opencoder-the-open-cookbook-for-top-tier-code-large.md) | 2024 | modelo |  | #tema/codigo #tema/pesos-abertos #tema/dados #tema/reproducibilidade #tema/relatorio-tecnico |
+| [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](../Papers/avaliacao/2612.23623-rsi-index-large-scale-evaluation-infrastructure-for.md) | 2026 | sistema | 0 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/harness #tema/reproducibilidade |
 | [Benchmark Radar: A Living Database and Search Engine for AI Benchmarks and Evaluation](../Papers/avaliacao/2609.11115-benchmark-radar-a-living-database-and-search-engine-for-ai.md) | 2026 | sistema |  | #tema/avaliacao #tema/benchmark #tema/harness #tema/reproducibilidade |
 | [Representation as a Bottleneck for Mechanistic Interpretability: The Manifestation Unit Protocol](../Papers/interpretabilidade/2607.00089-representation-as-a-bottleneck-for-mechanistic.md) | 2026 | sistema | 0 | #tema/interpretabilidade #tema/circuitos #tema/reproducibilidade |
 | [SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models](../Papers/multimodal-e-mundo/2609.02886-solarwm-open-data-and-scalable-training-for-long-horizon.md) | 2026 | sistema |  | #tema/modelo-de-mundo #tema/video #tema/pesos-abertos #tema/reproducibilidade #tema/escala #tema/dados |
@@ -74,7 +75,7 @@ Reprodutibilidade é a capacidade de obter resultados semelhantes com os mesmos 
 | [MISO-BR: An Open Corpus for Misogyny Detection in Brazilian Portuguese](../Papers/portugues-e-multilingue/2611.14036-miso-br-an-open-corpus-for-misogyny-detection-in-brazilian.md) | 2026 | dataset | 0 | #tema/portugues #tema/dados #tema/avaliacao #tema/vies #tema/reproducibilidade |
 | [Homebrewed SLMs: Autoregressive and Masked Diffusion Language Models Built at Home for Portuguese](../Papers/portugues-e-multilingue/2610.40533-homebrewed-slms-autoregressive-and-masked-diffusion.md) | 2026 | sistema | 0 | #tema/portugues #tema/modelos-pequenos #tema/difusao #tema/educacao #tema/avaliacao #tema/reproducibilidade |
 
-## Recursos, repositórios e datasets (32)
+## Recursos, repositórios e datasets (33)
 
 - [Docta-ai/docta](https://github.com/Docta-ai/docta): Ferramenta em Python de IA centrada em dados para diagnosticar e curar dados de treino de modelos de linguagem.
 - [secemp9/arxiv-complete](https://huggingface.co/datasets/secemp9/arxiv-complete): Snapshot dos metadados, histórico de versões, arquivos de submissão e documentos renderizados de 3.148.796 papers do arXiv, com caminhos, tamanhos e hashes SHA-256. O autor informa PDF para 99,47% dos papers.
@@ -102,6 +103,7 @@ Reprodutibilidade é a capacidade de obter resultados semelhantes com os mesmos 
 - [HELM: Holistic Evaluation of Language Models](https://crfm.stanford.edu/helm/): Portal de leaderboards do HELM com avaliações reproduzíveis e transparentes de modelos de fundação. Reúne placares por cenário e métrica para texto, visão, áudio, segurança e domínios específicos, como MMLU, long context e finanças.
 - [simple-evals (OpenAI)](https://github.com/openai/simple-evals): Implementações de referência da OpenAI para avaliações como MMLU, GPQA, MATH, DROP, HumanEval, MGSM, SimpleQA e HealthBench. O README avisa que o repositório não recebe novas atualizações desde julho de 2025.
 - [BIG-bench](https://github.com/google/BIG-bench): Repositório mantido como arquivo do BIG-bench (Beyond the Imitation Game), benchmark colaborativo com tarefas para medir e extrapolar capacidades de modelos de linguagem.
+- [Evaluate (Hugging Face)](https://huggingface.co/docs/evaluate/index): Documentação da biblioteca Evaluate, que descreve tipos de avaliação, escolha de métricas e integração com leaderboards e model cards do Hub. A página reúne tutoriais, guias e referência de classes para avaliar modelos de forma consistente e reproduzível.
 - [nnsight](https://github.com/ndif-team/nnsight): Pacote que permite interpretar e manipular os internos de modelos de aprendizado profundo. O repositório mantém uma interface para acessar e intervencionar em ativações sem reescrever a implementação do modelo.
 - [Captum](https://captum.ai/): Biblioteca de interpretabilidade de modelos para PyTorch. A página destaca suporte multimodal (visão, texto e mais), compatibilidade com a maioria dos modelos PyTorch e extensibilidade para implementar e comparar novos algoritmos.
 - [LAVIS: Language-Vision Intelligence Library](https://github.com/salesforce/LAVIS): Biblioteca de código aberto para modelos visão-linguagem, incluindo BLIP, BLIP-2 e InstructBLIP. O repositório aparece como arquivado, mas segue como referência de implementação.
@@ -109,10 +111,11 @@ Reprodutibilidade é a capacidade de obter resultados semelhantes com os mesmos 
 - [GigaVerbo](https://huggingface.co/datasets/TucanoBR/GigaVerbo): Grande corpus em português publicado pela TucanoBR para modelagem de linguagem, com tamanho entre 100M e 1B registros. A página o marca com as tags portuguese e language-modeling e traz DOI próprio.
 - [Open Portuguese LLM Leaderboard - resultados brutos](https://huggingface.co/datasets/eduagarcia-temp/llm_pt_leaderboard_raw_results): Repositório de resultados brutos por modelo e tarefa do Open Portuguese LLM Leaderboard. Permite auditar e reproduzir as pontuações individuais que compõem o placar.
 
-## Posts (17)
+## Posts (18)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Checagem independente desmonta claim viral de KV de 7 MB para 4M tokens](../Posts/X/2026-12-25-checagem-independente-desmonta-claim-viral-de-kv-de.md) | @iAmHenryMascot | X | 2026-12-25 |
 | [Matemáticos contestam provas Lean embaralhadas de Alpöge; MIT confirma 41 válidas](../Posts/X/2026-12-19-matematicos-contestam-provas-lean-embaralhadas-de.md) | @aeejazkhan | X | 2026-12-19 |
 | [Post no Hacker News disseca falhas em benchmarks públicos de IA](../Posts/Hacker News/2026-12-18-post-no-hacker-news-disseca-falhas-em-benchmarks.md) | @matt_d | Hacker News | 2026-12-18 |
 | [Crítica a papers que tratam LLMs como humanos](../Posts/Reddit/2026-12-17-critica-a-papers-que-tratam-llms-como-humanos.md) | u/AffectionateLife5693 | Reddit | 2026-12-17 |

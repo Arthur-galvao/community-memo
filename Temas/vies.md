@@ -5,14 +5,15 @@ tags: [tema/vies]
 
 Viés é a tendência sistemática de um modelo ou de uma medida a favorecer certos grupos, estilos ou respostas. Ele levanta questões de equidade e de validade em decisões automatizadas. Mitigar o viés em um eixo pode introduzir outro, e as métricas disponíveis só capturam o que foi definido e medido.
 
-**Temas vizinhos:** [Avaliação (evaluation)](avaliacao.md), [Multilíngue (multilingual)](multilingue.md), [Juiz LLM (LLM-as-judge)](juiz-llm.md), [Interpretabilidade](interpretabilidade.md), [Segurança (security)](seguranca.md), [Multimodal](multimodal.md)
+**Temas vizinhos:** [Avaliação (evaluation)](avaliacao.md), [Multilíngue (multilingual)](multilingue.md), [Juiz LLM (LLM-as-judge)](juiz-llm.md), [Benchmark](benchmark.md), [Interpretabilidade](interpretabilidade.md), [Estatística](estatistica.md)
 
 [Início](../README.md)
 
-## Papers (36)
+## Papers (40)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
+| [Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators](../Papers/avaliacao/2404.04475-length-controlled-alpacaeval-a-simple-way-to-debias.md) | 2024 | metodo | 1131 | #tema/avaliacao #tema/juiz-llm #tema/estatistica #tema/vies |
 | [MLLM-as-a-Judge: Assessing Multimodal LLM-as-a-Judge with Vision-Language Benchmark](../Papers/avaliacao/2402.04788-mllm-as-a-judge-assessing-multimodal-llm-as-a-judge-with.md) | 2024 | benchmark | 587 | #tema/avaliacao #tema/juiz-llm #tema/multimodal #tema/benchmark #tema/vies |
 | [Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge](../Papers/avaliacao/2410.02736-justice-or-prejudice-quantifying-biases-in-llm-as-a-judge.md) | 2024 | analise | 530 | #tema/avaliacao #tema/juiz-llm #tema/vies |
 | [Humans or LLMs as the Judge? A Study on Judgement Biases](../Papers/avaliacao/2402.10669-humans-or-llms-as-the-judge-a-study-on-judgement-biases.md) | 2024 | analise | 494 | #tema/avaliacao #tema/juiz-llm #tema/vies #tema/estatistica |
@@ -43,6 +44,9 @@ Viés é a tendência sistemática de um modelo ou de uma medida a favorecer cer
 | [The Fairness Collapse Phenomenon: Bias Amplification in Language Models Trained on Synthetic Data](../Papers/pretreino-e-dados/2608.04268-the-fairness-collapse-phenomenon-bias-amplification-in.md) | 2026 | analise | 0 | #tema/dados-sinteticos #tema/vies #tema/avaliacao #tema/alinhamento |
 | [Debias-SparseGPT: Bias-Aware Pruning for Large Language Models](../Papers/quantizacao-e-compressao/2609.02496-debias-sparsegpt-bias-aware-pruning-for-large-language.md) | 2026 | metodo | 0 | #tema/poda #tema/vies #tema/esparsidade #tema/calibracao |
 | [Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges](../Papers/memoria-rag-contexto/2612.24877-form-bias-in-information-retrieval-and-rag-preferences.md) | 2026 | survey | 0 | #tema/rag #tema/avaliacao #tema/vies #tema/embeddings |
+| [Holistic Evaluation of Language Models](../Papers/avaliacao/2211.09110-holistic-evaluation-of-language-models.md) | 2022 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/calibracao #tema/robustez #tema/vies #tema/estatistica |
+| [TruthfulQA: Measuring How Models Mimic Human Falsehoods](../Papers/avaliacao/2109.07958-truthfulqa-measuring-how-models-mimic-human-falsehoods.md) | 2021 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/alinhamento #tema/honestidade #tema/vies |
+| [Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models](../Papers/avaliacao/2206.04615-beyond-the-imitation-game-quantifying-and-extrapolating-the.md) | 2022 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/escala #tema/calibracao #tema/vies |
 | [How Language Structure Shapes Cross-Lingual Model Merging](../Papers/ajuste-fino-e-fusao/2612.27812-how-language-structure-shapes-cross-lingual-model-merging.md) | 2026 | analise | 0 | #tema/multilingue #tema/fusao #tema/traducao #tema/vies #tema/pesos |
 | [Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures](../Papers/portugues-e-multilingue/2612.17771-cultural-alignment-in-large-language-models-temporal-shifts.md) | 2026 | analise | 0 | #tema/multilingue #tema/portugues #tema/avaliacao #tema/cultura #tema/vies |
 | [MISO-BR: An Open Corpus for Misogyny Detection in Brazilian Portuguese](../Papers/portugues-e-multilingue/2611.14036-miso-br-an-open-corpus-for-misogyny-detection-in-brazilian.md) | 2026 | dataset | 0 | #tema/portugues #tema/dados #tema/avaliacao #tema/vies #tema/reproducibilidade |

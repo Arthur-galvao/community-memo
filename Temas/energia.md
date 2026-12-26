@@ -25,3 +25,9 @@ Energia, em IA, é o consumo elétrico associado ao treino e à inferência, que
 | [OPT: Open Pre-trained Transformer Language Models](../Papers/arquiteturas/2205.01068-opt-open-pre-trained-transformer-language-models.md) | 2022 | modelo |  | #tema/pesos-abertos #tema/modelos-pequenos #tema/relatorio-tecnico #tema/energia |
 | [Where Does the Energy Go? Profiling LLM Agent Inference on Blackwell GPUs](../Papers/agentes/2609.29707-where-does-the-energy-go-profiling-llm-agent-inference-on.md) | 2026 | analise |  | #tema/energia #tema/gpu #tema/cpu #tema/serving #tema/custo #tema/latencia |
 | [Inherited Weights: Measuring the Tokenization Premium and the Sovereignty Cost of Language Models for the Global South](../Papers/portugues-e-multilingue/2611.13441-inherited-weights-measuring-the-tokenization-premium-and.md) | 2026 | analise | 0 | #tema/multilingue #tema/portugues #tema/tokenizacao #tema/avaliacao #tema/custo #tema/energia |
+
+## Posts (1)
+
+| Post | Autor | Rede | Data |
+|---|---|---|---|
+| [Chip Elberta projeta 1.408 tok/s a 25W para 32 agentes](../Posts/X/2026-12-25-chip-elberta-projeta-1-408-tok-s-a-25w-para-32.md) | @crazyMLguy | X | 2026-12-25 |

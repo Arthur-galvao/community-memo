@@ -196,10 +196,19 @@ Serving é a infraestrutura que recebe requisições, executa o modelo e devolve
 - [Nemotron-Labs Cascade-3-30B-A3B (model card)](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B): Model card do Nemotron-Labs Cascade-3-30B-A3B no Hugging Face, sob licença OpenMDW 1.1 e pós-treinado a partir do NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16. O cartão lista arquitetura híbrida de 52 camadas (23 Mamba, 23 MoE e 6 de atenção), 128 especialistas roteados com 6 selecionados por token, limite de contexto de 1,048.576 tokens, benchmarks da própria NVIDIA e receita de serving com vLLM.
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm): O Ai2 detalha a portação do Molmo 3 para o vLLM, necessária para suportar as cabeças de apontamento e segmentação por atenção do modelo. O autor descreve os truques usados para passar metadados pelo pipeline e discute limitações e o efeito de lock-in da infraestrutura sobre o desenho de modelos.
 
-## Posts (26)
+## Posts (36)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [DiffuMamba-H-8B reduz pico de GPU e dobra throughput](../Posts/X/2026-12-25-diffumamba-h-8b-reduz-pico-de-gpu-e-dobra-throughput.md) | @VaibhavS_16 | X | 2026-12-25 |
+| [StrideKV busca o KV cache a cada dois passos e ganha 66% de vazão](../Posts/X/2026-12-25-stridekv-busca-o-kv-cache-a-cada-dois-passos-e.md) | @crazyMLguy | X | 2026-12-25 |
+| [MFlashKV gera até 9,2× mais rápido com RTX 5090 e NVMe](../Posts/X/2026-12-25-mflashkv-gera-ate-9-2-mais-rapido-com-rtx-5090-e.md) | @saladday | X | 2026-12-25 |
+| [Zerodive é alternativa open-source ao Skydive no DeepSeek V4.1](../Posts/X/2026-12-25-zerodive-e-alternativa-open-source-ao-skydive-no.md) | @harizero63 | X | 2026-12-25 |
+| [Qwenling usa sidecar MES-KV de 10,8 MB para contexto O(1)](../Posts/X/2026-12-24-qwenling-usa-sidecar-mes-kv-de-10-8-mb-para.md) | @mikan_919_main | X | 2026-12-24 |
+| [Magnitude 0.3.51 roda três modelos locais com quants próprios](../Posts/X/2026-12-24-magnitude-0-3-51-roda-tres-modelos-locais-com.md) | @tomgreenwald | X | 2026-12-24 |
+| [Zero Entropy Speculative Decoding acelera decode sem mudar distribuição](../Posts/X/2026-12-22-zero-entropy-speculative-decoding-acelera-decode.md) | @TheAITimeline | X | 2026-12-22 |
+| [Alocador Jenga recupera até 4,92× de vazão em H100](../Posts/X/2026-12-20-alocador-jenga-recupera-ate-4-92-de-vazao-em-h100.md) | @heman10x | X | 2026-12-20 |
+| [NeuralSplice coordena engines de inferência sem forks](../Posts/X/2026-12-20-neuralsplice-coordena-engines-de-inferencia-sem.md) | @AgentSparko | X | 2026-12-20 |
 | [HuggingPapers aponta contexto de 1M e modo de raciocínio no Cascade-3](../Posts/X/2026-12-19-huggingpapers-aponta-contexto-de-1m-e-modo-de.md) | @HuggingPapers | X | 2026-12-19 |
 | [1CatRT 2.0 é reescrito em Rust e CUDA para GPUs NVIDIA V100](../Posts/X/2026-12-18-1catrt-2-0-e-reescrito-em-rust-e-cuda-para-gpus.md) | @barryxv6 | X | 2026-12-18 |
 | [QVAC Grid diz superar SGLang e vLLM em GPUs H100 e B300](../Posts/X/2026-12-18-qvac-grid-diz-superar-sglang-e-vllm-em-gpus-h100-e.md) | @qvac | X | 2026-12-18 |
@@ -212,6 +221,7 @@ Serving é a infraestrutura que recebe requisições, executa o modelo e devolve
 | [vLLM: inferência desagregada escala o Kimi K3.1 Pro em GPUs AMD MI355X](../Posts/X/2026-12-16-vllm-inferencia-desagregada-escala-o-kimi-k3-1-pro.md) | @vllm_project | X | 2026-12-16 |
 | [Handbook gratuito de 33 páginas sobre KV cache](../Posts/X/2026-12-15-handbook-gratuito-de-33-paginas-sobre-kv-cache.md) | @SCR01111 | X | 2026-12-15 |
 | [kaiLLM quantiza ativações em 8 bits e ganha até +54% no decode com MTP](../Posts/X/2026-12-15-kaillm-quantiza-ativacoes-em-8-bits-e-ganha-ate-54.md) | @bnjmn_marie | X | 2026-12-15 |
+| [LoopMax acelera Looped Transformers em média 9,9×](../Posts/X/2026-12-15-loopmax-acelera-looped-transformers-em-media-9-9.md) | @TheAITimeline | X | 2026-12-15 |
 | [DeepSeek-V4.1-Flash-1214 disponível em pesos abertos](../Posts/X/2026-12-14-deepseek-v4-1-flash-1214-disponivel-em-pesos-abertos.md) | @deepseek_ai | X | 2026-12-14 |
 | [NVIDIA usa TensorRT LLM como rollout no NeMo RL e lidera tempo de treino GRPO](../Posts/X/2026-12-14-nvidia-usa-tensorrt-llm-como-rollout-no-nemo-rl-e.md) | @NVIDIAAIInfra | X | 2026-12-14 |
 | [loopy: engine de inferência LLM em Rust com APIs OpenAI e Anthropic](../Posts/X/2026-12-14-loopy-engine-de-inferencia-llm-em-rust-com-apis.md) | @thecsguy | X | 2026-12-14 |

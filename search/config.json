@@ -1,0 +1,37 @@
+{
+  "model": "text-embedding-3-large",
+  "api_base": "https://api.openai.com/v1",
+  "db": "community-memo.sqlite",
+  "embeddings": false,
+  "dimensions": 1024,
+  "batch_size": 32,
+  "timeout_s": 60,
+  "max_chunk_chars": 1400,
+  "chunk_overlap_chars": 160,
+  "max_file_bytes": 1500000,
+  "notes": {
+    "dimensions": "1024 is the recommended default: ~80 MB of float32 vectors for this corpus vs ~320 MB at 4096, with negligible retrieval loss for BM25+RRF hybrid search."
+  },
+  "sources": [
+    {"name": "papers", "path": "..", "include": ["Papers/**/*.md"]},
+    {"name": "posts", "path": "..", "include": ["Posts/**/*.md"]},
+    {"name": "mapas", "path": "..", "include": ["Mapas/**/*.md"]},
+    {"name": "temas", "path": "..", "include": ["Temas/**/*.md"]},
+    {"name": "briefings", "path": "..", "include": ["Briefings/**/*.md"]},
+    {"name": "skills", "path": "..", "include": ["skills/**/*.md"]},
+    {
+      "name": "root",
+      "path": "..",
+      "include": [
+        "README.md",
+        "Atualizacoes-recentes.md",
+        "Comunidade.md",
+        "Matematica-e-fisica.md",
+        "Repositorios-e-datasets.md",
+        "Modelos.md",
+        "Linha-do-tempo-HN.md"
+      ]
+    },
+    {"name": "catalogo", "path": "..", "include": ["Catalogo/**/*.md"]}
+  ]
+}

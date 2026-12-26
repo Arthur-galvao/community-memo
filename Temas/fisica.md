@@ -37,8 +37,9 @@ Física é o estudo de matéria, movimento, energia e campos por meio de modelos
 - [Idavidrein/gpqa](https://huggingface.co/datasets/Idavidrein/gpqa): Dataset de perguntas de múltipla escolha muito difíceis, escritas e validadas por especialistas em biologia, física e química. Segundo o card, especialistas acertam só 34% quando respondem perguntas de outra área, mesmo com acesso ao Google por mais de 30 minutos.
 - [voyager-so/physika (repositório)](https://github.com/voyager-so/physika): Repositório do Physika, motor de física para agentes de IA com corpos rígidos, fratura e destruição para Blender. A descrição promete até 15 vezes mais velocidade e mais correção que o bake do Blender. O README indica suporte a Blender 4.5 ou superior, pacote no PyPI e licenças MIT ou Apache 2.0 para o motor e GPL-3.0 para o add-on do Blender.
 
-## Posts (1)
+## Posts (2)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [NVIDIA abre PhysicsNeMo para simulações científicas aceleradas](../Posts/X/2026-12-20-nvidia-abre-physicsnemo-para-simulacoes-cientificas.md) | @CrazyShyyt | X | 2026-12-20 |
 | [Physika: motor de física para Blender focado em cenas geradas por agentes](../Posts/X/2026-12-16-physika-motor-de-fisica-para-blender-focado-em.md) | @ravisparikh | X | 2026-12-16 |

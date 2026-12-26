@@ -344,14 +344,29 @@ Modelos pequenos são redes compactas projetadas para rodar em dispositivos loca
 - [naklecha/caramel-2 (repositório)](https://github.com/naklecha/caramel-2): Repositório do Caramel-2, modelo de texto para fala de 1.1B parâmetros que, segundo o autor, seria o estado da arte em áudio que soa humano. O README diz que é gratuito, open source sob Apache-2.0, roda offline em Mac com Apple Silicon, tem duas vozes em inglês e pode ser baixado no Hugging Face. O projeto foi construído inteiramente na Cloudy.
 - [TucanoBR (Tucano)](https://huggingface.co/TucanoBR): Organização no Hugging Face que se descreve como desenvolvedora de modelos de fundação para línguas de baixos recursos. Reúne modelos Tucano e datasets como GigaVerbo e Tucano-SFT.
 
-## Posts (62)
+## Posts (77)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Modelo JEPA de 109M supera modelo de 72B em alinhamento visual](../Posts/X/2026-12-25-modelo-jepa-de-109m-supera-modelo-de-72b-em.md) | @simplifyinAI | X | 2026-12-25 |
+| [Choir Choir propõe modelo tiny com loops em experts e entre eles](../Posts/X/2026-12-25-choir-choir-propoe-modelo-tiny-com-loops-em-experts.md) | @puhcko | X | 2026-12-25 |
+| [Spark-ACE é harness local feito para modelos de 1,7B e 4B](../Posts/X/2026-12-25-spark-ace-e-harness-local-feito-para-modelos-de-1.md) | @SparkLLM | X | 2026-12-25 |
+| [Neutrino-2 comprime Inkling-2-Mini 11× para 4,8 GB](../Posts/X/2026-12-25-neutrino-2-comprime-inkling-2-mini-11-para-4-8-gb.md) | @paperswithcodee | X | 2026-12-25 |
+| [Modelo TTS pt-BR com menos de 1 MB roda em firmware ESP32](../Posts/X/2026-12-24-modelo-tts-pt-br-com-menos-de-1-mb-roda-em-firmware.md) | @semfence | X | 2026-12-24 |
+| [Slop Sans destila modelo de 9B em fonte que sublinha texto de IA](../Posts/X/2026-12-24-slop-sans-destila-modelo-de-9b-em-fonte-que.md) | @michael_chomsky | X | 2026-12-24 |
+| [Alpie Seed 9B combina DoRA, GRPO e quantização de 4 bits](../Posts/X/2026-12-24-alpie-seed-9b-combina-dora-grpo-e-quantizacao-de-4.md) | @169Pi_ai | X | 2026-12-24 |
+| [Neutrino-2 comprime modelo looped de 26,4B para 4,8 GB](../Posts/X/2026-12-24-neutrino-2-comprime-modelo-looped-de-26-4b-para-4-8.md) | @fermion_ai | X | 2026-12-24 |
+| [Nested-MoE evita checkpoints comprimidos por faixa de memória](../Posts/X/2026-12-24-nested-moe-evita-checkpoints-comprimidos-por-faixa.md) | @ethantsliu | X | 2026-12-24 |
+| [Magnitude 0.3.51 roda três modelos locais com quants próprios](../Posts/X/2026-12-24-magnitude-0-3-51-roda-tres-modelos-locais-com.md) | @tomgreenwald | X | 2026-12-24 |
+| [Inkling 2 Mini roda em MacBook com world models simbólicos](../Posts/X/2026-12-22-inkling-2-mini-roda-em-macbook-com-world-models.md) | @ysu_nlp | X | 2026-12-22 |
+| [Autor aposta em looped transformers como próxima mudança de infra](../Posts/X/2026-12-22-autor-aposta-em-looped-transformers-como-proxima.md) | @eray_baydemir | X | 2026-12-22 |
+| [RACINE lança encoders abertos de 17M e 150M para retrieval](../Posts/X/2026-12-21-racine-lanca-encoders-abertos-de-17m-e-150m-para.md) | @paulomouraj | X | 2026-12-21 |
 | [Hugging Face destaca Cascade-3, MoE de 30B com 3B ativos](../Posts/X/2026-12-19-hugging-face-destaca-cascade-3-moe-de-30b-com-3b.md) | @HuggingPapers | X | 2026-12-19 |
 | [HuggingPapers aponta contexto de 1M e modo de raciocínio no Cascade-3](../Posts/X/2026-12-19-huggingpapers-aponta-contexto-de-1m-e-modo-de.md) | @HuggingPapers | X | 2026-12-19 |
 | [Cascade-3 roda em BF16 em máquina de 128 GB, diz autor](../Posts/X/2026-12-19-cascade-3-roda-em-bf16-em-maquina-de-128-gb-diz.md) | @plotarmordev | X | 2026-12-19 |
 | [PR no llama.cpp melhora a qualidade de modelos GGUF de 3 bits](../Posts/X/2026-12-19-pr-no-llama-cpp-melhora-a-qualidade-de-modelos-gguf.md) | @Oluwaphilemon1 | X | 2026-12-19 |
+| [Autor detalha treino do Martelo-1 para português do Brasil](../Posts/X/2026-12-19-autor-detalha-treino-do-martelo-1-para-portugues-do.md) | @fabriciocarraro | X | 2026-12-19 |
+| [EcoHuman-1 e EcoSlop-9B disputam detecção de texto humano](../Posts/X/2026-12-19-ecohuman-1-e-ecoslop-9b-disputam-deteccao-de-texto.md) | @KarstenPalmer | X | 2026-12-19 |
 | [Intern, sistema de IA pessoal da Nace AI que combina modelos pequenos e grandes](../Posts/X/2026-12-18-intern-sistema-de-ia-pessoal-da-nace-ai-que-combina.md) | @Sumanth_077 | X | 2026-12-18 |
 | [NVIDIA apresenta o Cascade-3, MoE de 30B com 3B ativos para código](../Posts/X/2026-12-18-nvidia-apresenta-o-cascade-3-moe-de-30b-com-3b.md) | @_weiping | X | 2026-12-18 |
 | [Pesos do Nemotron-Labs Cascade-3 chegam ao Hugging Face](../Posts/X/2026-12-18-pesos-do-nemotron-labs-cascade-3-chegam-ao-hugging.md) | @aitrackerbot | X | 2026-12-18 |

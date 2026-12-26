@@ -3,7 +3,7 @@ tags: [mapa, area/seguranca-e-honestidade]
 ---
 # Segurança, alucinação e honestidade
 
-[Início](../README.md) · 159 papers · 25 posts · [catálogo com mais 522 papers](../Catalogo/seguranca-e-honestidade.md)
+[Início](../README.md) · 159 papers · 27 posts · [catálogo com mais 522 papers](../Catalogo/seguranca-e-honestidade.md)
 
 ## Panorama
 
@@ -289,12 +289,14 @@ Em honestidade, falta ligação mais direta entre mecanismos internos ([Converge
 | [Trendyol/Trendyol-Cybersecurity-Instruction-Tuning-Dataset](https://huggingface.co/datasets/Trendyol/Trendyol-Cybersecurity-Instruction-Tuning-Dataset) | Dataset de instruction tuning da equipe de segurança da Trendyol com 53.202 exemplos curados de sistema, usuário e assistente cobrindo mais de 200 domínios de cibersegurança defensiva, expandido de 21K para 53K linhas. Licença Apache-2.0. | 328 | #tema/seguranca #tema/instrucao #tema/dados |
 | [WNT3D/Ultimate-Offensive-Red-Team](https://huggingface.co/datasets/WNT3D/Ultimate-Offensive-Red-Team) | Dataset com mais de 550 mil entradas de segurança para treinar modelos em red team, pentest e segurança ofensiva. O autor diz que combina dados reais de vulnerabilidades, técnicas de exploração e frameworks operacionais para permitir operações autônomas, em mais de 15 categorias. | 317 | #tema/seguranca #tema/dados #tema/robustez |
 
-## Posts (25)
+## Posts (27)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Interpretabilidade pode não detectar vieses aprendidos com juízes LLM](../Posts/X/2026-12-22-interpretabilidade-pode-nao-detectar-vieses.md) | @paperswithcodee | X | 2026-12-22 |
 | [Pergunta de entrevista: MCP server comprometido exfiltrando dados do agente](../Posts/X/2026-12-19-pergunta-de-entrevista-mcp-server-comprometido.md) | @nikks_techie | X | 2026-12-19 |
 | [Anthropic amplia salvaguardas e bloqueia pesquisa de pré-treino de LLMs](../Posts/Hacker News/2026-12-19-anthropic-amplia-salvaguardas-e-bloqueia-pesquisa.md) | @surprisetalk | Hacker News | 2026-12-19 |
+| [EcoHuman-1 e EcoSlop-9B disputam detecção de texto humano](../Posts/X/2026-12-19-ecohuman-1-e-ecoslop-9b-disputam-deteccao-de-texto.md) | @KarstenPalmer | X | 2026-12-19 |
 | [Doppel levanta US$ 150M para defender humanos e agentes de engenharia social](../Posts/X/2026-12-18-doppel-levanta-us-150m-para-defender-humanos-e.md) | @MTSlive | X | 2026-12-18 |
 | [Juiz de qualidade que avalia explicações do modelo faz monitores falharem, sugere paper](../Posts/X/2026-12-18-juiz-de-qualidade-que-avalia-explicacoes-do-modelo.md) | @OwainEvans_UK | X | 2026-12-18 |
 | [Post alerta para risco de dar acesso sudo irrestrito a modelos locais](../Posts/Reddit/2026-12-18-post-alerta-para-risco-de-dar-acesso-sudo.md) | u/norenEnmotalen | Reddit | 2026-12-18 |

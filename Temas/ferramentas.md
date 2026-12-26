@@ -161,7 +161,7 @@ O uso de ferramentas permite que o modelo emita chamadas estruturadas a funçõe
 | [Lumen-bench: Cross-Lingual Safety Gaps and the Say-Do Problem in Tool-Calling Large Language Models](../Papers/portugues-e-multilingue/2610.15134-lumen-bench-cross-lingual-safety-gaps-and-the-say-do.md) | 2026 | benchmark | 0 | #tema/multilingue #tema/portugues #tema/seguranca #tema/agentes #tema/ferramentas #tema/avaliacao |
 | [Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages](../Papers/portugues-e-multilingue/2612.10041-bielik-11b-v3-2-multilingual-continual-pre-training-and.md) | 2026 | modelo | 0 | #tema/multilingue #tema/relatorio-tecnico #tema/instrucao #tema/agentes #tema/ferramentas #tema/avaliacao |
 
-## Recursos, repositórios e datasets (134)
+## Recursos, repositórios e datasets (135)
 
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX): Sistema autônomo de teste de penetração com IA, auto-hospedado e independente de modelo, com achados apoiados em evidências. É continuação comunitária do Autumn-27/ARTEX, em Go e licença AGPL-3.0.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta): Motor de modelagem 3D de 1,2 MB escrito em Rust puro, voltado a agentes de IA e descrito como alternativa ao Blender headless. Oferece modelagem B-rep, CLI e servidor MCP, em GPL-3.0.
@@ -289,6 +289,7 @@ O uso de ferramentas permite que o modelo emita chamadas estruturadas a funçõe
 - [Chroma Docs](https://docs.trychroma.com/): Documentação do Chroma: armazenar embeddings com metadados, buscar com vetores densos e esparsos, filtrar por metadados e recuperar sobre texto, imagens e outros formatos. Aceita modelos de embedding como OpenAI, Cohere, Hugging Face e sentence-transformers.
 - [Qdrant Documentation](https://qdrant.tech/documentation/): Documentação do Qdrant, mecanismo de busca vetorial e semântica nativo para IA, usado para extrair informação de dados não estruturados. Organiza-se em desenvolvimento, deploy, ecossistema e referência de API.
 - [NVIDIA/AutoFA (repositório)](https://github.com/NVIDIA/AutoFA): Repositório da NVIDIA para o AutoFA, research preview de análise automatizada de falhas para modelos e harnesses de agentes. Segundo a descrição e o README, ele diagnostica modos de falha conhecidos e revela falhas emergentes em traces de agentes, construindo um banco de conhecimento reutilizável de verificações. O projeto roda com Claude Code ou Codex e traz licença Apache 2.0 para código e CC BY 4.0 para conteúdo.
+- [τ-bench](https://github.com/sierra-research/tau-bench): Código e dados do τ-bench, benchmark que simula conversas entre um usuário (simulado por LLM) e um agente com ferramentas de API e políticas de domínio nos setores airline e retail. O README avisa que as tarefas foram superadas pelo τ³-bench.
 - [Hugging Face Transformers Documentation](https://huggingface.co/docs/transformers): Documentação oficial da biblioteca Transformers, com referência de classes, tarefas e exemplos para modelos de texto, visão, áudio e multimodais. Cobre versões desde a v1 até a v5.27.0.
 - [voyager-so/physika (repositório)](https://github.com/voyager-so/physika): Repositório do Physika, motor de física para agentes de IA com corpos rígidos, fratura e destruição para Blender. A descrição promete até 15 vezes mais velocidade e mais correção que o bake do Blender. O README indica suporte a Blender 4.5 ou superior, pacote no PyPI e licenças MIT ou Apache 2.0 para o motor e GPL-3.0 para o add-on do Blender.
 - [LeanDojo](https://github.com/lean-dojo/LeanDojo): Biblioteca em Python para provadores de teoremas baseados em aprendizado em Lean, que extrai dados de repositórios (estados de prova, táticas, premissas) e interage com o Lean programaticamente. O README informa que a biblioteca original está depreciada em favor do LeanDojo-v2.
@@ -298,12 +299,24 @@ O uso de ferramentas permite que o modelo emita chamadas estruturadas a funçõe
 - [torchtune](https://github.com/pytorch/torchtune): Biblioteca PyTorch para escrever, pós-treinar e experimentar com LLMs, com receitas prontas de treino. O repositório avisa que o desenvolvimento foi encerrado em 2025 e que a manutenção não está mais ativa. É licenciada em BSD 3.
 - [TRL SFTTrainer](https://huggingface.co/docs/trl/sft_trainer): P?gina de refer?ncia do SFTTrainer e do SFTConfig da biblioteca TRL, voltada ao ajuste supervisionado de LLMs. Descreve os par?metros de treino, tipos de loss, empacotamento de sequ?ncias e se??es sobre treinar adapters com PEFT e com Unsloth.
 
-## Posts (73)
+## Posts (86)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Horizon agrega sete fontes e gera briefing bilíngue com IA](../Posts/X/2026-12-25-horizon-agrega-sete-fontes-e-gera-briefing-bilingue.md) | @jackluos3lpo | X | 2026-12-25 |
+| [Zerodive é alternativa open-source ao Skydive no DeepSeek V4.1](../Posts/X/2026-12-25-zerodive-e-alternativa-open-source-ao-skydive-no.md) | @harizero63 | X | 2026-12-25 |
+| [Gemini Web Bridge v0.2.0 permite escolher nível de raciocínio](../Posts/X/2026-12-25-gemini-web-bridge-v0-2-0-permite-escolher-nivel-de.md) | @ANAg2bGOD | X | 2026-12-25 |
+| [Autor mostra primeiro framework web full-stack escrito em Blood](../Posts/X/2026-12-24-autor-mostra-primeiro-framework-web-full-stack.md) | @taylorotwell | X | 2026-12-24 |
+| [Lista com 10 repositórios de motion design para agentes de código](../Posts/X/2026-12-24-lista-com-10-repositorios-de-motion-design-para.md) | @pixclipper | X | 2026-12-24 |
+| [Autor mapeia 12 endpoints públicos da API fxtwitter para agentes](../Posts/X/2026-12-24-autor-mapeia-12-endpoints-publicos-da-api-fxtwitter.md) | @voidJan | X | 2026-12-24 |
+| [Bob 1.2 acelera modelagem em relação ao Blender](../Posts/X/2026-12-24-bob-1-2-acelera-modelagem-em-relacao-ao-blender.md) | @bndrw88 | X | 2026-12-24 |
+| [OpenCode explica Code Mode antes de torná-lo padrão](../Posts/X/2026-12-24-opencode-explica-code-mode-antes-de-torna-lo-padrao.md) | @opencode | X | 2026-12-24 |
+| [Pack gratuito reúne skills de web-scraping e motion design](../Posts/X/2026-12-21-pack-gratuito-reune-skills-de-web-scraping-e-motion.md) | @greco_dev | X | 2026-12-21 |
+| [paper-craft-skills gera slides e HTML de artigos a partir de PDF](../Posts/X/2026-12-20-paper-craft-skills-gera-slides-e-html-de-artigos-a.md) | @gshota666 | X | 2026-12-20 |
+| [Vercel lança toolchain para código de máquina escrito por agentes](../Posts/X/2026-12-20-vercel-lanca-toolchain-para-codigo-de-maquina.md) | @ctatedev | X | 2026-12-20 |
 | [HuggingPapers aponta contexto de 1M e modo de raciocínio no Cascade-3](../Posts/X/2026-12-19-huggingpapers-aponta-contexto-de-1m-e-modo-de.md) | @HuggingPapers | X | 2026-12-19 |
 | [OpenCode API passa a oferecer Kimi K3.1 Pro Fast e GLM-5.3 Fast](../Posts/X/2026-12-19-opencode-api-passa-a-oferecer-kimi-k3-1-pro-fast-e.md) | @opencode | X | 2026-12-19 |
+| [AndrewFrames reescreve o HyperFrames na linguagem Rattle](../Posts/X/2026-12-19-andrewframes-reescreve-o-hyperframes-na-linguagem.md) | @bndrw88 | X | 2026-12-19 |
 | [Nemotron 3.5 Decision é modelo aberto de 8B para decisões de agentes](../Posts/X/2026-12-18-nemotron-3-5-decision-e-modelo-aberto-de-8b-para.md) | @ryanshrout | X | 2026-12-18 |
 | [LiteLLM Enterprise chega ao OpenCode com SSO corporativo](../Posts/X/2026-12-18-litellm-enterprise-chega-ao-opencode-com-sso.md) | @LiteLLM | X | 2026-12-18 |
 | [Claude Code 2.1.353: skills via MCP e correções de arquivos](../Posts/X/2026-12-18-claude-code-2-1-353-skills-via-mcp-e-correcoes-de.md) | @alexmichael | X | 2026-12-18 |
@@ -311,6 +324,7 @@ O uso de ferramentas permite que o modelo emita chamadas estruturadas a funçõe
 | [Neel Nanda diz estar mais otimista com a interpretabilidade após um bom 2026](../Posts/X/2026-12-18-neel-nanda-diz-estar-mais-otimista-com-a.md) | @NeelNanda5 | X | 2026-12-18 |
 | [Context.dev lança CLI v2 em Go com busca e scraping no terminal](../Posts/X/2026-12-18-context-dev-lanca-cli-v2-em-go-com-busca-e-scraping.md) | @getcontextdev | X | 2026-12-18 |
 | [Autor ligado à Context.dev destaca CLI v2 reescrita em Go](../Posts/X/2026-12-18-autor-ligado-a-context-dev-destaca-cli-v2-reescrita.md) | @mynameisyahia | X | 2026-12-18 |
+| [Google Research apresenta Model Specializer para customizar modelos](../Posts/X/2026-12-18-google-research-apresenta-model-specializer-para.md) | @GoogleResearch | X | 2026-12-18 |
 | [MCP é protocolo, não padrão de projeto](../Posts/X/2026-12-17-mcp-e-protocolo-nao-padrao-de-projeto.md) | @SaidAitmbarek | X | 2026-12-17 |
 | [Por que escolher um servidor MCP em um sistema de produção em crescimento](../Posts/X/2026-12-17-por-que-escolher-um-servidor-mcp-em-um-sistema-de.md) | @nikks_techie | X | 2026-12-17 |
 | [Qwen4 e Gemma 4 editando vídeo via Ollama com 73 ferramentas](../Posts/Reddit/2026-12-17-qwen4-e-gemma-4-editando-video-via-ollama-com-73.md) | u/gouterz | Reddit | 2026-12-17 |

@@ -230,10 +230,12 @@ RAG é o padrão em que documentos relevantes são recuperados de uma base e ins
 - [Mem0 Documentation](https://docs.mem0.ai/): Documentação do Mem0, 'Build AI apps that remember': memória de longo prazo para agentes que persiste entre sessões, ferramentas e execuções. Cobre a plataforma, a versão open source, integrações e referência de API.
 - [RAGAS](https://github.com/explodinggradients/ragas): Biblioteca para avaliar e otimizar aplicações com LLMs usando métricas objetivas, baseadas em LLM ou tradicionais. Também gera conjuntos de teste e se integra a frameworks como LangChain e ferramentas de observabilidade.
 
-## Posts (23)
+## Posts (25)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [MoKV dá memória externa dinâmica sem alongar o prompt](../Posts/X/2026-12-25-mokv-da-memoria-externa-dinamica-sem-alongar-o.md) | @yorori_yoroxi | X | 2026-12-25 |
+| [RACINE lança encoders abertos de 17M e 150M para retrieval](../Posts/X/2026-12-21-racine-lanca-encoders-abertos-de-17m-e-150m-para.md) | @paulomouraj | X | 2026-12-21 |
 | [AutoRAG Agent: RAG open-source em arquivos locais e mensageiros, sem migrar dados](../Posts/Reddit/2026-12-17-autorag-agent-rag-open-source-em-arquivos-locais-e.md) | u/jeffrey-0711 | Reddit | 2026-12-17 |
 | [Thread afirma que paper prova ser impossível corrigir alucinações de IA](../Posts/X/2026-12-16-thread-afirma-que-paper-prova-ser-impossivel.md) | @CrazyShyyt | X | 2026-12-16 |
 | [Reflexão sobre memória de agentes: qualidade vira commodity e RAG de tiro único morre](../Posts/X/2026-12-14-reflexao-sobre-memoria-de-agentes-qualidade-vira.md) | @nicoloboschi | X | 2026-12-14 |

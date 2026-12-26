@@ -300,7 +300,7 @@ Segurança, em sistemas de IA, é a propriedade de não ser induzido a ações n
 - [OpenAI Safety](https://openai.com/safety/): Página de pesquisas e publicações da OpenAI sobre entender, alinhar e proteger IA cada vez mais capaz, com 62 resultados, incluindo medição de supervisão humana em pesquisa mediada por agentes e preservação da compreensão humana na era da superinteligência.
 - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research): Post de Sam McCandlish anuncia que a Anthropic vai bloquear pesquisas de pré-treinamento de LLMs no Claude a partir do próximo modelo Opus, com fallback visível para um modelo anterior. A empresa também descreve mudanças de treino que limitam o quanto novos modelos melhoram em métodos de pré-treinamento, arquiteturas e kernels, e defende leis que imponham pausas e supervisão a todos os laboratórios de fronteira.
 
-## Posts (25)
+## Posts (26)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
@@ -325,6 +325,7 @@ Segurança, em sistemas de IA, é a propriedade de não ser induzido a ações n
 | [Survey de interpretabilidade mecanicista voltado para segurança](../Posts/X/2026-11-09-survey-de-interpretabilidade-mecanicista-voltado.md) | @FazlBarez | X | 2026-11-09 |
 | [Prompt injection via cabeçalho HTTP](../Posts/X/2026-10-16-prompt-injection-via-cabecalho-http.md) | @arpit_bhayani | X | 2026-10-16 |
 | [Meta Muse: defesas contra prompt injection no nível do sistema operacional](../Posts/X/2026-09-21-meta-muse-defesas-contra-prompt-injection-no-nivel.md) | @DeepLearningAI | X | 2026-09-21 |
+| [Bend 2 usa checagem de provas para bloquear erros de IA](../Posts/X/2026-09-17-bend-2-usa-checagem-de-provas-para-bloquear-erros.md) | @VictorTaelin | X | 2026-09-17 |
 | [Anthropic diz que o Fable limita de forma silenciosa pedidos de desenvolvimento de LLMs](../Posts/Reddit/2026-06-10-anthropic-diz-que-o-fable-limita-de-forma.md) | u/AccomplishedCat4770 | Reddit | 2026-06-10 |
 | [Estudo 'Agents of Chaos' solta 6 agentes autônomos em ambiente real](../Posts/Threads/2026-05-01-estudo-agents-of-chaos-solta-6-agentes-autonomos-em.md) | @swadesh_srivastava_ | Threads | 2026-05-01 |
 | [Anthropic diz ter identificado ataques de destilação em escala industrial](../Posts/Reddit/2026-02-23-anthropic-diz-ter-identificado-ataques-de.md) | u/KvAk_AKPlaysYT | Reddit | 2026-02-23 |

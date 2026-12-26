@@ -3,7 +3,7 @@ tags: [mapa, area/avaliacao]
 ---
 # Avaliação e benchmarks
 
-[Início](../README.md) · 139 papers · 45 posts · [catálogo com mais 600 papers](../Catalogo/avaliacao.md)
+[Início](../README.md) · 166 papers · 48 posts · [catálogo com mais 600 papers](../Catalogo/avaliacao.md)
 
 ## Panorama
 
@@ -47,7 +47,19 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 - **Custo e reprodutibilidade.** O JudgeArena e o AgentCompass tentam unificar harnesses e juízes, mas a área ainda depende de infraestrutura fragmentada [JudgeArena: A Unified Framework for Reproducible LLM-Judge Evaluation](../Papers/avaliacao/2608.02620-judgearena-a-unified-framework-for-reproducible-llm-judge.md) [AgentCompass: A Unified Evaluation Infrastructure for Agent...](../Papers/avaliacao/2607.13705-agentcompass-a-unified-evaluation-infrastructure-for-agent.md).
 - **Validade ao longo do tempo.** Contaminação e mudança de distribuição fazem os placares expirarem [Position: Evaluation Scores Are Perishable Knowledge Claims](../Papers/avaliacao/2607.26191-position-evaluation-scores-are-perishable-knowledge-claims.md) [A Survey on Large Language Model Benchmarks](../Papers/avaliacao/2508.15361-a-survey-on-large-language-model-benchmarks.md), o que pede atualização contínua em vez de confiar em um número publicado uma vez.
 
-## Papers importantes (63)
+## Papers fundamentais (7)
+
+| Paper | Ano | Tipo | Citações | Temas |
+|---|---|---|---|---|
+| [Holistic Evaluation of Language Models](../Papers/avaliacao/2211.09110-holistic-evaluation-of-language-models.md) | 2022 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/calibracao #tema/robustez #tema/vies #tema/estatistica |
+| [Training Verifiers to Solve Math Word Problems](../Papers/avaliacao/2110.14168-training-verifiers-to-solve-math-word-problems.md) | 2021 | dataset |  | #tema/avaliacao #tema/matematica #tema/raciocinio #tema/verificacao #tema/benchmark |
+| [TruthfulQA: Measuring How Models Mimic Human Falsehoods](../Papers/avaliacao/2109.07958-truthfulqa-measuring-how-models-mimic-human-falsehoods.md) | 2021 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/alinhamento #tema/honestidade #tema/vies |
+| [Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models](../Papers/avaliacao/2206.04615-beyond-the-imitation-game-quantifying-and-extrapolating-the.md) | 2022 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/escala #tema/calibracao #tema/vies |
+| [HellaSwag: Can a Machine Really Finish Your Sentence?](../Papers/avaliacao/1905.07830-hellaswag-can-a-machine-really-finish-your-sentence.md) | 2019 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/dados |
+| [Measuring Mathematical Problem Solving With the MATH Dataset](../Papers/avaliacao/2103.03874-measuring-mathematical-problem-solving-with-the-math-dataset.md) | 2021 | dataset |  | #tema/avaliacao #tema/matematica #tema/raciocinio #tema/benchmark |
+| [Measuring Massive Multitask Language Understanding](../Papers/avaliacao/2009.03300-measuring-massive-multitask-language-understanding.md) | 2020 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/raciocinio #tema/dados |
+
+## Papers importantes (74)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -58,6 +70,7 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 | [Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference](../Papers/avaliacao/2403.04132-chatbot-arena-an-open-platform-for-evaluating-llms-by-human.md) | 2024 | sistema | 1821 | #tema/avaliacao #tema/benchmark #tema/estatistica |
 | [Evaluating Very Long-Term Conversational Memory of LLM Agents](../Papers/avaliacao/2402.17753-evaluating-very-long-term-conversational-memory-of-llm.md) | 2024 |  | 1309 | #tema/memoria #tema/avaliacao |
 | [RouteLLM: Learning to Route LLMs with Preference Data](../Papers/avaliacao/2406.18665-routellm-learning-to-route-llms-with-preference-data.md) | 2024 |  | 1170 | #tema/roteamento #tema/agentes |
+| [Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators](../Papers/avaliacao/2404.04475-length-controlled-alpacaeval-a-simple-way-to-debias.md) | 2024 | metodo | 1131 | #tema/avaliacao #tema/juiz-llm #tema/estatistica #tema/vies |
 | [From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge](../Papers/avaliacao/2411.16594-from-generation-to-judgment-opportunities-and-challenges-of.md) | 2024 | survey | 835 | #tema/avaliacao #tema/juiz-llm #tema/survey |
 | [LLMs Get Lost In Multi-Turn Conversation](../Papers/avaliacao/2505.06120-llms-get-lost-in-multi-turn-conversation.md) | 2025 |  | 671 | #tema/memoria #tema/avaliacao |
 | [From Crowdsourced Data to High-Quality Benchmarks: Arena-Hard and BenchBuilder Pipeline](../Papers/avaliacao/2406.11939-from-crowdsourced-data-to-high-quality-benchmarks-arena.md) | 2024 | benchmark | 620 | #tema/benchmark #tema/avaliacao #tema/dados #tema/juiz-llm |
@@ -95,9 +108,11 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 | [Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference](../Papers/avaliacao/2506.09501-understanding-and-mitigating-numerical-sources-of.md) | 2025 |  | 147 | #tema/avaliacao #tema/quantizacao |
 | [CheckEval: A reliable LLM-as-a-Judge framework for evaluating text generation using checklists](../Papers/avaliacao/2403.18771-checkeval-a-reliable-llm-as-a-judge-framework-for.md) | 2024 | metodo | 139 | #tema/avaliacao #tema/juiz-llm #tema/benchmark |
 | [A Sober Look at Progress in Language Model Reasoning: Pitfalls and Paths to Reproducibility](../Papers/avaliacao/2504.07086-a-sober-look-at-progress-in-language-model-reasoning.md) | 2025 |  | 130 | #tema/avaliacao #tema/quantizacao |
+| [Are "Solved Issues" in SWE-bench Really Solved Correctly? An Empirical Study](../Papers/avaliacao/2503.15223-are-solved-issues-in-swe-bench-really-solved-correctly-an.md) | 2025 | analise | 129 | #tema/avaliacao #tema/benchmark #tema/swe #tema/testes |
 | [Systematic Evaluation of LLM-as-a-Judge in LLM Alignment Tasks: Explainable Metrics and Diverse Prompt Templates](../Papers/avaliacao/2408.13006-systematic-evaluation-of-llm-as-a-judge-in-llm-alignment.md) | 2024 | analise | 113 | #tema/juiz-llm #tema/avaliacao #tema/estatistica #tema/reproducibilidade |
 | [Reasoning or Memorization? Unreliable Results of Reinforcement Learning Due to Data Contamination](../Papers/avaliacao/2507.10532-reasoning-or-memorization-unreliable-results-of.md) | 2025 | analise | 111 | #tema/contaminacao #tema/rl #tema/recompensa #tema/avaliacao #tema/raciocinio #tema/benchmark |
 | [MT-Eval: A Multi-Turn Capabilities Evaluation Benchmark for Large Language Models](../Papers/avaliacao/2401.16745-mt-eval-a-multi-turn-capabilities-evaluation-benchmark-for.md) | 2024 | benchmark | 111 | #tema/avaliacao #tema/benchmark #tema/dados-sinteticos |
+| [The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason](../Papers/avaliacao/2506.12286-the-swe-bench-illusion-when-state-of-the-art-llms-remember.md) | 2025 | analise | 89 | #tema/avaliacao #tema/benchmark #tema/contaminacao #tema/codigo #tema/swe |
 | [SimulatorArena: Are User Simulators Reliable Proxies for Multi-Turn Evaluation of AI Assistants?](../Papers/avaliacao/2510.05444-simulatorarena-are-user-simulators-reliable-proxies-for.md) | 2025 | benchmark | 82 | #tema/usuario-simulado #tema/avaliacao #tema/benchmark #tema/juiz-llm |
 | [On the Effectiveness of LLM-as-a-judge for Code Generation and Summarization](../Papers/avaliacao/2507.16587-on-the-effectiveness-of-llm-as-a-judge-for-code-generation.md) | 2025 | analise | 81 | #tema/avaliacao #tema/juiz-llm #tema/codigo |
 | [Mind the Sim2Real Gap in User Simulation for Agentic Tasks](../Papers/avaliacao/2603.11245-mind-the-sim2real-gap-in-user-simulation-for-agentic-tasks.md) | 2026 |  | 81 | #tema/memoria #tema/avaliacao |
@@ -113,12 +128,24 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 | [UserProxyBench: Evaluating LLM User Simulators for Agent Benchmarks and Training](../Papers/avaliacao/2609.38043-userproxybench-evaluating-llm-user-simulators-for-agent.md) | 2026 |  | 5 | #tema/memoria #tema/avaliacao |
 | [Ambig-DS: A Benchmark for Task-Framing Ambiguity in Data-Science Agents](../Papers/avaliacao/2605.09698-ambig-ds-a-benchmark-for-task-framing-ambiguity-in-data.md) | 2026 |  | 5 | #tema/roteamento #tema/agentes |
 | [Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution](../Papers/avaliacao/2610.17816-empowering-edge-agents-a-systematic-analysis-of-edge-cloud.md) | 2026 |  | 1 | #tema/roteamento #tema/agentes |
+| [Multimodal RewardBench: Holistic Evaluation of Reward Models for Vision Language Models](../Papers/avaliacao/2502.14191-multimodal-rewardbench-holistic-evaluation-of-reward-models.md) | 2025 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/juiz-llm #tema/multimodal #tema/recompensa |
+| [C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models](../Papers/avaliacao/2305.08322-c-eval-a-multi-level-multi-discipline-chinese-evaluation.md) | 2023 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/multilingue |
+| [PandaLM: An Automatic Evaluation Benchmark for LLM Instruction Tuning Optimization](../Papers/avaliacao/2306.05087-pandalm-an-automatic-evaluation-benchmark-for-llm.md) | 2023 | benchmark |  | #tema/avaliacao #tema/juiz-llm #tema/instrucao #tema/pesos-abertos |
+| [Prometheus: Inducing Fine-grained Evaluation Capability in Language Models](../Papers/avaliacao/2310.08491-prometheus-inducing-fine-grained-evaluation-capability-in.md) | 2023 | modelo |  | #tema/avaliacao #tema/juiz-llm #tema/pesos-abertos #tema/recompensa |
+| [G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment](../Papers/avaliacao/2303.16634-g-eval-nlg-evaluation-using-gpt-4-with-better-human.md) | 2023 | metodo |  | #tema/avaliacao #tema/juiz-llm #tema/cot #tema/estatistica |
+| [MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark](../Papers/avaliacao/2406.01574-mmlu-pro-a-more-robust-and-challenging-multi-task-language.md) | 2024 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/raciocinio #tema/cot |
+| [GPQA: A Graduate-Level Google-Proof Q&A Benchmark](../Papers/avaliacao/2311.12022-gpqa-a-graduate-level-google-proof-q-a-benchmark.md) | 2023 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/ciencia #tema/raciocinio |
+| [JudgeLM: Fine-tuned Large Language Models are Scalable Judges](../Papers/avaliacao/2310.17631-judgelm-fine-tuned-large-language-models-are-scalable-judges.md) | 2023 | modelo |  | #tema/avaliacao #tema/juiz-llm #tema/pesos-abertos #tema/instrucao |
 | [Qwen3 Technical Report](../Papers/avaliacao/2505.09388-qwen3-technical-report.md) | 2025 | modelo |  | #tema/pesos-abertos #tema/relatorio-tecnico #tema/moe #tema/raciocinio #tema/multilingue #tema/orcamento-de-raciocinio |
 
-## Papers recentes (70)
+## Papers recentes (79)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
+| [MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models](../Papers/avaliacao/2612.29149-mira-mint-a-german-benchmark-for-generating-and-checking.md) | 2026 | benchmark | 0 | #tema/avaliacao #tema/benchmark #tema/juiz-llm #tema/educacao #tema/multilingue |
+| [ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates](../Papers/avaliacao/2612.29148-clintrace-benchmarking-clinical-reasoning-as-evidence.md) | 2026 | benchmark | 0 | #tema/avaliacao #tema/benchmark #tema/raciocinio |
+| [RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation](../Papers/avaliacao/2612.23642-relgraph-judge-verifying-inter-claim-relations-for-long.md) | 2026 | metodo | 0 | #tema/avaliacao #tema/juiz-llm #tema/alucinacao #tema/grafo #tema/verificacao |
+| [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](../Papers/avaliacao/2612.23623-rsi-index-large-scale-evaluation-infrastructure-for.md) | 2026 | sistema | 0 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/harness #tema/reproducibilidade |
 | [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](../Papers/avaliacao/2612.22634-as1bench-evaluating-system-one-decisions-across-the-agent.md) | 2026 | benchmark | 0 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/modelos-pequenos |
 | [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](../Papers/avaliacao/2612.12838-rsi-exam-1-0-benchmarking-recursive-self-improvement.md) | 2026 | benchmark | 8 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/ciencia #tema/reproducibilidade |
 | [OpticsLab: Can LLM Agents Run Laboratory Experiments?](../Papers/avaliacao/2612.13082-opticslab-can-llm-agents-run-laboratory-experiments.md) | 2026 | benchmark | 0 | #tema/agentes #tema/ciencia #tema/avaliacao #tema/benchmark #tema/fisica #tema/ferramentas |
@@ -127,6 +154,7 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 | [3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](../Papers/avaliacao/2612.01413-3agamefactory-gamebench-a-benchmark-for-evaluating-llms.md) | 2026 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/agentes #tema/codigo #tema/multimodal |
 | [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](../Papers/avaliacao/2611.38800-aaaworld-how-far-are-we-from-generating-aaa-games-with-a.md) | 2026 | benchmark | 1 | #tema/avaliacao #tema/benchmark #tema/codigo #tema/agentes |
 | [DSArena: Evaluating LLMs as Data Science Agents through Human Preferences](../Papers/avaliacao/2611.36888-dsarena-evaluating-llms-as-data-science-agents-through.md) | 2026 | benchmark | 1 | #tema/avaliacao #tema/agentes #tema/ciencia #tema/benchmark #tema/juiz-llm #tema/estatistica |
+| [Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks](../Papers/avaliacao/2611.31839-spec-test-coverage-gap-detecting-overspecified-tests-in-swe.md) | 2026 | analise | 1 | #tema/avaliacao #tema/benchmark #tema/swe #tema/testes #tema/juiz-llm |
 | [Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges](../Papers/avaliacao/2611.33065-auditing-the-judge-human-derived-bias-discovery.md) | 2026 | metodo | 2 | #tema/avaliacao #tema/juiz-llm #tema/vies #tema/estatistica |
 | [Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation](../Papers/avaliacao/2611.26077-same-judgement-different-scores-numerical-scoring-topology.md) | 2026 | analise | 1 | #tema/avaliacao #tema/juiz-llm #tema/estatistica #tema/calibracao |
 | [On Evaluating User Simulators for Interactive Agents](../Papers/avaliacao/2611.24892-on-evaluating-user-simulators-for-interactive-agents.md) | 2026 | analise | 0 | #tema/usuario-simulado #tema/avaliacao #tema/benchmark #tema/multilingue |
@@ -140,6 +168,7 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 | [RSI Arena: Towards Recursive Self-Improvement with Human Feedback](../Papers/avaliacao/2610.33624-rsi-arena-towards-recursive-self-improvement-with-human.md) | 2026 | analise | 3 | #tema/rl #tema/recompensa #tema/avaliacao #tema/alinhamento #tema/seguranca |
 | [SCOPE: Compiling Natural-Language Policies into Neurosymbolic Predicate Programs](../Papers/avaliacao/2610.31062-scope-compiling-natural-language-policies-into.md) | 2026 | metodo | 0 | #tema/agentes #tema/seguranca #tema/avaliacao #tema/ferramentas |
 | [UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents](../Papers/avaliacao/2610.30932-userarena-benchmarking-interactive-user-simulation-for-long.md) | 2026 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/usuario-simulado #tema/agentes #tema/dados |
+| [Auditing Web Agent Evaluation on WebArena-Lite: Human Review of Outcomes and Trajectories](../Papers/avaliacao/2610.01491-auditing-web-agent-evaluation-on-webarena-lite-human-review.md) | 2026 | analise |  | #tema/avaliacao #tema/agentes #tema/web #tema/harness |
 | [Game Arena: Strategic LLM Evaluation in Competitive Environments](../Papers/avaliacao/2609.31473-game-arena-strategic-llm-evaluation-in-competitive.md) | 2026 | sistema | 2 | #tema/agentes #tema/avaliacao #tema/benchmark #tema/harness |
 | [GameLogicBench: Evaluating Coding Agents on Runtime Game Logic with Tick-Level State Assertions](../Papers/avaliacao/2609.21562-gamelogicbench-evaluating-coding-agents-on-runtime-game.md) | 2026 | benchmark | 6 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/codigo #tema/testes |
 | [ImpossibleRubrics: Stress-Testing Generated Rubrics as Reward Signals](../Papers/avaliacao/2609.16816-impossiblerubrics-stress-testing-generated-rubrics-as.md) | 2026 | benchmark | 5 | #tema/avaliacao #tema/benchmark #tema/recompensa #tema/robustez |
@@ -166,6 +195,7 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 | [Can LLM-as-a-Judge Reliably Verify Rubrics in Agentic Scenarios?](../Papers/avaliacao/2606.29920-can-llm-as-a-judge-reliably-verify-rubrics-in-agentic.md) | 2026 | benchmark | 11 | #tema/avaliacao #tema/juiz-llm #tema/benchmark #tema/agentes #tema/robustez |
 | [BabelJudge: Measuring LLM-as-a-Judge Reliability Across Languages and Agent Trajectories](../Papers/avaliacao/2606.22329-babeljudge-measuring-llm-as-a-judge-reliability-across.md) | 2026 | benchmark | 5 | #tema/juiz-llm #tema/avaliacao #tema/multilingue #tema/vies #tema/benchmark #tema/agentes |
 | [EnterpriseOps-Gym: Environments and Evaluations for Stateful Agentic Planning and Tool Use in Enterprise Settings](../Papers/avaliacao/2603.13594-enterpriseops-gym-environments-and-evaluations-for-stateful.md) | 2026 | benchmark | 28 | #tema/agentes #tema/avaliacao #tema/benchmark #tema/ferramentas #tema/planejamento |
+| [SWE-Bench Mobile: Can Large Language Model Agents Develop Industry-Level Mobile Applications?](../Papers/avaliacao/2602.09540-swe-bench-mobile-can-large-language-model-agents-develop.md) | 2026 | benchmark | 15 | #tema/avaliacao #tema/benchmark #tema/agentes #tema/codigo #tema/swe |
 | [Rethinking LLM-as-a-Judge: Representation-as-a-Judge with Small Language Models via Semantic Capacity Asymmetry](../Papers/avaliacao/2601.22588-rethinking-llm-as-a-judge-representation-as-a-judge-with.md) | 2026 | metodo | 10 | #tema/avaliacao #tema/juiz-llm #tema/probing #tema/interpretabilidade #tema/modelos-pequenos |
 | [Confidence Estimation for LLMs in Multi-turn Interactions](../Papers/avaliacao/2601.02179-confidence-estimation-for-llms-in-multi-turn-interactions.md) | 2026 | metodo | 21 | #tema/calibracao #tema/avaliacao #tema/alucinacao #tema/abstencao #tema/contexto-longo |
 | [Are We on the Right Way to Assessing LLM-as-a-Judge?](../Papers/avaliacao/2512.16041-are-we-on-the-right-way-to-assessing-llm-as-a-judge.md) | 2025 | metodo | 31 | #tema/avaliacao #tema/juiz-llm #tema/benchmark #tema/estatistica |
@@ -184,11 +214,13 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 | [J1: Incentivizing Thinking in LLM-as-a-Judge via Reinforcement Learning](../Papers/avaliacao/2505.10320-j1-incentivizing-thinking-in-llm-as-a-judge-via.md) | 2025 | metodo | 78 | #tema/avaliacao #tema/juiz-llm #tema/rl #tema/raciocinio #tema/recompensa #tema/cot |
 | [Sentient Agent as a Judge: Evaluating Higher-Order Social Cognition in Large Language Models](../Papers/avaliacao/2505.02847-sentient-agent-as-a-judge-evaluating-higher-order-social.md) | 2025 | metodo | 26 | #tema/avaliacao #tema/usuario-simulado #tema/juiz-llm #tema/alinhamento |
 | [TextArena](../Papers/avaliacao/2504.11442-textarena.md) | 2025 | benchmark | 12 | #tema/agentes #tema/avaliacao #tema/benchmark |
+| [M-Prometheus: A Suite of Open Multilingual LLM Judges](../Papers/avaliacao/2504.04953-m-prometheus-a-suite-of-open-multilingual-llm-judges.md) | 2025 | modelo | 53 | #tema/avaliacao #tema/juiz-llm #tema/multilingue #tema/traducao #tema/pesos-abertos |
 | [ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition](../Papers/avaliacao/2503.21248-researchbench-benchmarking-llms-in-scientific-discovery-via.md) | 2025 | benchmark | 83 | #tema/avaliacao #tema/benchmark #tema/ciencia #tema/contaminacao |
 | [Know You First and Be You Better: Modeling Human-Like User Simulators via Implicit Profiles](../Papers/avaliacao/2502.18968-know-you-first-and-be-you-better-modeling-human-like-user.md) | 2025 | metodo | 73 | #tema/usuario-simulado #tema/avaliacao #tema/dados-sinteticos #tema/rl |
 | [Forget What You Know about LLMs Evaluations -- LLMs are Like a Chameleon](../Papers/avaliacao/2502.07445-forget-what-you-know-about-llms-evaluations-llms-are-like-a.md) | 2025 | analise | 23 | #tema/avaliacao #tema/benchmark #tema/robustez #tema/vies |
 | [Learning to Plan & Reason for Evaluation with Thinking-LLM-as-a-Judge](../Papers/avaliacao/2501.18099-learning-to-plan-reason-for-evaluation-with-thinking-llm-as.md) | 2025 | metodo | 103 | #tema/avaliacao #tema/juiz-llm #tema/raciocinio #tema/cot #tema/recompensa #tema/dados-sinteticos |
 | [AIOpsLab: A Holistic Framework to Evaluate AI Agents for Enabling Autonomous Clouds](../Papers/avaliacao/2501.06706-aiopslab-a-holistic-framework-to-evaluate-ai-agents-for.md) | 2025 | sistema | 150 | #tema/agentes #tema/avaliacao #tema/harness #tema/ferramentas |
+| [VL-RewardBench: A Challenging Benchmark for Vision-Language Generative Reward Models](../Papers/avaliacao/2411.17451-vl-rewardbench-a-challenging-benchmark-for-vision-language.md) | 2024 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/recompensa #tema/multimodal #tema/alucinacao |
 
 ## Papers de nicho (6)
 
@@ -207,7 +239,7 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 - [Repo GitHub LiveCodeBench/LiveCodeBench](https://api.github.com/repos/LiveCodeBench/LiveCodeBench/commits) (—, último commit 2025-07-16): Projeto sem atividade desde jul/2025
 - [Dataset `QAQAQAQAQ/LiveCodeBench-Pro`](https://huggingface.co/api/datasets/QAQAQAQAQ/LiveCodeBench-Pro) (LCB Pro, lastModified 2025-10-18): Splits até `quater_2025_7_9` (jul–set/2025); repo GitHub `GavinZhengOI/LiveCodeBench-Pro` com push 2025-12-13; site livecodebenchpro.com retorna 404 (GitHub Pages)
 
-## Recursos fora do arXiv (17)
+## Recursos fora do arXiv (20)
 
 | Recurso | Tipo | Resumo | Temas |
 |---|---|---|---|
@@ -218,16 +250,19 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 | [AlpacaEval](https://github.com/tatsu-lab/alpaca_eval) | ferramenta | Avaliador automático de modelos que seguem instruções, com validação humana e um LLM como juiz. O README informa correlação de Spearman de 0,98 entre a versão 2.0 com controle de comprimento e o ChatBot Arena. | #tema/avaliacao #tema/juiz-llm #tema/benchmark |
 | [RAGAS](https://github.com/explodinggradients/ragas) | ferramenta | Biblioteca para avaliar e otimizar aplicações com LLMs usando métricas objetivas, baseadas em LLM ou tradicionais. Também gera conjuntos de teste e se integra a frameworks como LangChain e ferramentas de observabilidade. | #tema/avaliacao #tema/rag #tema/juiz-llm |
 | [Prometheus-Eval](https://github.com/prometheus-eval/prometheus-eval) | ferramenta | Projeto aberto para avaliar respostas de LLMs com os modelos Prometheus como juízes. O repositório reúne a biblioteca de avaliação e o benchmark BiGGen-Bench. | #tema/avaliacao #tema/juiz-llm #tema/benchmark |
+| [Evaluate (Hugging Face)](https://huggingface.co/docs/evaluate/index) | ferramenta | Documentação da biblioteca Evaluate, que descreve tipos de avaliação, escolha de métricas e integração com leaderboards e model cards do Hub. A página reúne tutoriais, guias e referência de classes para avaliar modelos de forma consistente e reproduzível. | #tema/avaliacao #tema/reproducibilidade |
 | [WatchYourSTEP (página do projeto e leaderboard)](https://maxileutschafft.github.io/WatchYourStep/) | leaderboard | Página do projeto WatchYourSTEP, benchmark de 20 tarefas abertas de projeto mecânico, de uma bomba hidráulica a uma transmissão planetária, com algumas montagens acima de 280 corpos. Um validador determinístico aplica 44 checagens baseadas em literatura e normas de projeto mecânico, sem solução de referência nem juiz de IA. A página traz leaderboard, tarefas, instruções de submissão e a conclusão dos autores de que os agentes modelam mecanismos que funcionam em princípio (63 a 86% em função) mas omitem regras de projeto (23 a 41%). | #tema/avaliacao #tema/benchmark #tema/agentes #tema/3d |
 | [HELM: Holistic Evaluation of Language Models](https://crfm.stanford.edu/helm/) | leaderboard | Portal de leaderboards do HELM com avaliações reproduzíveis e transparentes de modelos de fundação. Reúne placares por cenário e métrica para texto, visão, áudio, segurança e domínios específicos, como MMLU, long context e finanças. | #tema/avaliacao #tema/benchmark #tema/reproducibilidade #tema/seguranca |
 | [SWE-rebench](https://swe-rebench.com/) | leaderboard | Leaderboard de tarefas de engenharia de software com dados coletados em janelas de tempo. A tabela mostra taxa de resolução, Pass@5, custo por problema, tokens por problema e alertas de possível contaminação. | #tema/avaliacao #tema/benchmark #tema/codigo |
 | [LiveCodeBench](https://livecodebench.github.io/) | leaderboard | Benchmark que coleta continuamente problemas de concursos no LeetCode, AtCoder e Codeforces. A ideia é avaliar modelos de código em vários cenários ao longo do tempo, com problemas novos que reduzem contaminação. | #tema/avaliacao #tema/benchmark #tema/codigo #tema/contaminacao |
 | [LiveBench](https://livebench.ai/) | leaderboard | Leaderboard de um benchmark de longo horizonte que se apresenta como livre de contaminação. As tarefas cobrem uso de agente, design, código, navegador, análise de dados, pesquisa e raciocínio, com atualização em 16 de dezembro de 2026. | #tema/avaliacao #tema/benchmark #tema/contaminacao #tema/agentes |
 | [Artificial Analysis](https://artificialanalysis.ai/) | leaderboard | Painel independente que compara modelos de IA por inteligência, velocidade e custo. Os dados e gráficos ajudam a escolher modelo e provedor conforme o caso de uso. | #tema/avaliacao #tema/benchmark #tema/custo |
+| [Hallucination Leaderboard (Vectara)](https://github.com/vectara/hallucination-leaderboard) | leaderboard | Leaderboard público de alucinações calculado com o modelo de avaliação HHEM da Vectara, medindo com que frequência um LLM alucina ao resumir documentos. A tabela traz taxa de alucinação, consistência factual, taxa de resposta e tamanho médio do resumo por modelo. | #tema/avaliacao #tema/alucinacao #tema/benchmark |
 | [WatchYourStep-code (repositório do benchmark)](https://github.com/maxileutschafft/WatchYourStep-code) | repo | Repositório público com as 20 tarefas do WatchYourSTEP, o catálogo de peças, a biblioteca auxiliar fab, o harness (python -m wys.run) e o cliente de submissão. Traz também os prompts, as seis variantes de harness e as instruções de instalação com Python 3.11, uv e OpenCode; o validador roda no servidor do benchmark. | #tema/avaliacao #tema/benchmark #tema/agentes #tema/codigo #tema/reproducibilidade |
 | [NVIDIA/AutoFA (repositório)](https://github.com/NVIDIA/AutoFA) | repo | Repositório da NVIDIA para o AutoFA, research preview de análise automatizada de falhas para modelos e harnesses de agentes. Segundo a descrição e o README, ele diagnostica modos de falha conhecidos e revela falhas emergentes em traces de agentes, construindo um banco de conhecimento reutilizável de verificações. O projeto roda com Claude Code ou Codex e traz licença Apache 2.0 para código e CC BY 4.0 para conteúdo. | #tema/agentes #tema/avaliacao #tema/harness #tema/reparo #tema/ferramentas |
 | [simple-evals (OpenAI)](https://github.com/openai/simple-evals) | repo | Implementações de referência da OpenAI para avaliações como MMLU, GPQA, MATH, DROP, HumanEval, MGSM, SimpleQA e HealthBench. O README avisa que o repositório não recebe novas atualizações desde julho de 2025. | #tema/avaliacao #tema/benchmark #tema/reproducibilidade |
 | [BIG-bench](https://github.com/google/BIG-bench) | repo | Repositório mantido como arquivo do BIG-bench (Beyond the Imitation Game), benchmark colaborativo com tarefas para medir e extrapolar capacidades de modelos de linguagem. | #tema/avaliacao #tema/benchmark #tema/reproducibilidade |
+| [τ-bench](https://github.com/sierra-research/tau-bench) | repo | Código e dados do τ-bench, benchmark que simula conversas entre um usuário (simulado por LLM) e um agente com ferramentas de API e políticas de domínio nos setores airline e retail. O README avisa que as tarefas foram superadas pelo τ³-bench. | #tema/avaliacao #tema/agentes #tema/ferramentas |
 
 ## Repositórios (33)
 
@@ -302,10 +337,13 @@ Por fim, custo e padronização aparecem em várias frentes. O tinyBenchmarks mo
 | [SeerRay-Lab/TAE-Bench](https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench) | Benchmark que vai além do sucesso da tarefa: verifica se a resposta final está correta e rotula cada chamada de ferramenta conforme o grafo de evidências e as regras da tarefa. São 191 tarefas multimodais de longo horizonte com materiais reais (recibos, gráficos, documentos, planilhas, áudio, código). | 310 | #tema/benchmark #tema/avaliacao #tema/agentes #tema/ferramentas |
 | [cfahlgren1/oneshot-3d-bench](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench) | Benchmark em que 15 modelos receberam um único prompt, uma pasta vazia e o Blender 5.3 headless, devendo escrever um script que constrói o modelo, checar os próprios renders e entregar um .glb e uma página three.js. Cada sessão é publicada integralmente em cfahlgren1/oneshot-3d-bench-traces. | 310 | #tema/avaliacao #tema/benchmark #tema/3d |
 
-## Posts (45)
+## Posts (48)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Baba Bench Hard avalia planejamento de longo horizonte sem ferramentas](../Posts/X/2026-12-25-baba-bench-hard-avalia-planejamento-de-longo.md) | @MaroczyBind | X | 2026-12-25 |
+| [Checagem independente desmonta claim viral de KV de 7 MB para 4M tokens](../Posts/X/2026-12-25-checagem-independente-desmonta-claim-viral-de-kv-de.md) | @iAmHenryMascot | X | 2026-12-25 |
+| [Lab brasileiro treina embeddings abertos por cerca de US$ 4](../Posts/X/2026-12-24-lab-brasileiro-treina-embeddings-abertos-por-cerca.md) | @daayoff | X | 2026-12-24 |
 | [Tasklets: benchmark de tarefas sintéticas para arquiteturas de LM](../Posts/X/2026-12-18-tasklets-benchmark-de-tarefas-sinteticas-para.md) | @zmkzmkz | X | 2026-12-18 |
 | [Paper de Stanford: achados sobre falhas de LLMs expiram em cerca de 14,7 meses](../Posts/X/2026-12-18-paper-de-stanford-achados-sobre-falhas-de-llms.md) | @rohanpaul_ai | X | 2026-12-18 |
 | [Artificial Analysis aponta salto do Muse Glimmer 1.5 em código agêntico](../Posts/X/2026-12-18-artificial-analysis-aponta-salto-do-muse-glimmer-1.md) | @ArtificialAnlys | X | 2026-12-18 |

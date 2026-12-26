@@ -47,9 +47,10 @@ A CPU é um processador de propósito geral, com poucos núcleos poderosos, cach
 - [Tiiny-AI/PowerInfer](https://github.com/Tiiny-AI/PowerInfer): Sistema em C++ para serving de LLMs em alta velocidade na implantação local, segundo o autor. O foco é inferência em máquina própria.
 - [datawhalechina/handy-ollama](https://github.com/datawhalechina/handy-ollama): Material didático em chinês para aprender Ollama na prática, com deploy de LLMs na CPU. Cobre GGUF, LangChain, LlamaIndex, agentes e RAG.
 
-## Posts (2)
+## Posts (3)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Chip Elberta projeta 1.408 tok/s a 25W para 32 agentes](../Posts/X/2026-12-25-chip-elberta-projeta-1-408-tok-s-a-25w-para-32.md) | @crazyMLguy | X | 2026-12-25 |
 | [Asynchronous Attention reaproveita a atenção do token anterior para acelerar MoE](../Posts/X/2026-12-10-asynchronous-attention-reaproveita-a-atencao-do.md) | @SohirMaskey | X | 2026-12-10 |
 | [Como montar um LLM local: dúvida sobre hardware com orçamento quase zero](../Posts/Reddit/2026-12-01-como-montar-um-llm-local-duvida-sobre-hardware-com.md) | u/Izekun64 | Reddit | 2026-12-01 |

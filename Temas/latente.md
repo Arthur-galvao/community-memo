@@ -68,9 +68,10 @@ No raciocínio latente, o modelo realiza etapas em representações internas ou 
 | [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](../Papers/multimodal-e-mundo/2612.16918-midivla-pretraining-vision-language-action-models-with.md) | 2026 | metodo | 0 | #tema/multimodal #tema/robotica #tema/video #tema/pretreino #tema/latente #tema/dados |
 | [Efficient Inference for Large Reasoning Models: A Survey](../Papers/ajuste-fino-e-fusao/2503.23077-efficient-inference-for-large-reasoning-models-a-survey.md) | 2025 | survey |  | #tema/survey #tema/raciocinio #tema/orcamento-de-raciocinio #tema/latente #tema/fusao |
 
-## Posts (2)
+## Posts (3)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Modelo usa apenas seis tokens latentes para resolver problemas de matemática](../Posts/X/2026-12-25-modelo-usa-apenas-seis-tokens-latentes-para.md) | @0xpipimd | X | 2026-12-25 |
 | [Platonic Self-Refinement: técnica dobra recall factual usando hidden states](../Posts/X/2026-12-16-platonic-self-refinement-tecnica-dobra-recall.md) | @ludocomito | X | 2026-12-16 |
 | [StepJEPA: raciocinar no espaço latente supera cadeia de pensamento em provas](../Posts/X/2026-12-10-stepjepa-raciocinar-no-espaco-latente-supera-cadeia.md) | @ashabrawy201 | X | 2026-12-10 |

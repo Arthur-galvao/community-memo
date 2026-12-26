@@ -54,10 +54,16 @@ Um modelo de mundo é uma representação interna que prevê o efeito das açõe
 - [knightnemo/Awesome-World-Models](https://github.com/knightnemo/Awesome-World-Models): Lista curada de trabalhos sobre world modeling, pensada como recurso único para pesquisadores e praticantes. Cobre tópicos como sistemas dinâmicos, IA incorporada e modelos generativos.
 - [jsmy-CTH/why-jepa-can-fail (GitHub, provas em Lean 4)](https://github.com/jsmy-CTH/why-jepa-can-fail): Repositório do artigo Why JEPA and LeJEPA Can Fail at Every Global Optimum, de Tianhao Chen (PearsEVO), com provas em Lean 4 e verificações numéricas reproduzíveis. O README afirma que, num processo estacionário finito, a observação completa dá 99% de acurácia numa tarefa, mas cada minimizador global de dois objetivos especificados dá apenas 1%, pois prever o alvo recompensa manter o atributo mais persistente.
 
-## Posts (11)
+## Posts (17)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [A²-JEPA melhora planejamento com metas não vistas de 23,9% a 71,9%](../Posts/X/2026-12-25-a2-jepa-melhora-planejamento-com-metas-nao-vistas.md) | @Zhiwei4869 | X | 2026-12-25 |
+| [Modelo JEPA de 109M supera modelo de 72B em alinhamento visual](../Posts/X/2026-12-25-modelo-jepa-de-109m-supera-modelo-de-72b-em.md) | @simplifyinAI | X | 2026-12-25 |
+| [WorldFlow gera estado do mundo antes dos pixels em vídeo](../Posts/X/2026-12-24-worldflow-gera-estado-do-mundo-antes-dos-pixels-em.md) | @paperswithcodee | X | 2026-12-24 |
+| [Inkling 2 Mini roda em MacBook com world models simbólicos](../Posts/X/2026-12-22-inkling-2-mini-roda-em-macbook-com-world-models.md) | @ysu_nlp | X | 2026-12-22 |
+| [Autor publica 158 páginas de matemática contra JEPA como base única](../Posts/X/2026-12-22-autor-publica-158-paginas-de-matematica-contra-jepa.md) | @SteinsCTH | X | 2026-12-22 |
+| [NVIDIA abre PhysicsNeMo para simulações científicas aceleradas](../Posts/X/2026-12-20-nvidia-abre-physicsnemo-para-simulacoes-cientificas.md) | @CrazyShyyt | X | 2026-12-20 |
 | [Post relata prova de que JEPA e LeJEPA podem descartar informação](../Posts/X/2026-12-18-post-relata-prova-de-que-jepa-e-lejepa-podem.md) | @NFT_Chen | X | 2026-12-18 |
 | [Roll-JEPA: modelo aberto da Universidade de Tianjin empata com modelos robóticos grandes](../Posts/X/2026-12-16-roll-jepa-modelo-aberto-da-universidade-de-tianjin.md) | @MichaelLee009 | X | 2026-12-16 |
 | [JEPA FLASH é disponibilizado como open source](../Posts/X/2026-12-16-jepa-flash-e-disponibilizado-como-open-source.md) | @Orderishere | X | 2026-12-16 |

@@ -201,10 +201,19 @@ Contexto longo é a capacidade de receber muitos tokens em uma mesma chamada. El
 - [Introducing Context Highlights](https://www.context.dev/blog/introducing-context-highlights): Post do blog da Context.dev que apresenta o Context Highlights, que devolve trechos relevantes de uma página para uma consulta e reduz os tokens que o agente precisa processar. O texto relata que, em uma adaptação do benchmark WebCode com 250 pares de URL e pergunta, o Context Highlights obteve 76,0% de groundedness com 229 tokens em média, contra 75,6% e 286 tokens do Exa Highlights, e que no SimpleQA Verified alcançou 76,7% de acurácia com 183 tokens.
 - [GraphRAG Documentation](https://microsoft.github.io/graphrag/): Documentação do GraphRAG da Microsoft: uma abordagem estruturada e hierárquica para RAG, em contraste com a busca semântica ingênua. Cobre indexação, ajuste de prompts, consulta e configuração.
 
-## Posts (26)
+## Posts (35)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [RecurSearch aplica RLMs a AutoResearch com contexto crescente](../Posts/X/2026-12-25-recursearch-aplica-rlms-a-autoresearch-com-contexto.md) | @tylilacKaruha | X | 2026-12-25 |
+| [Sage-NCP-Preview-9B prevê próximo token e representação conceitual](../Posts/X/2026-12-25-sage-ncp-preview-9b-preve-proximo-token-e.md) | @ModelScope2022 | X | 2026-12-25 |
+| [Checagem independente desmonta claim viral de KV de 7 MB para 4M tokens](../Posts/X/2026-12-25-checagem-independente-desmonta-claim-viral-de-kv-de.md) | @iAmHenryMascot | X | 2026-12-25 |
+| [Autor relata 4,2M de tokens em memória fixa abaixo de 12 MB](../Posts/X/2026-12-25-autor-relata-4-2m-de-tokens-em-memoria-fixa-abaixo.md) | @RealAntonShur | X | 2026-12-25 |
+| [Qwenling usa sidecar MES-KV de 10,8 MB para contexto O(1)](../Posts/X/2026-12-24-qwenling-usa-sidecar-mes-kv-de-10-8-mb-para.md) | @mikan_919_main | X | 2026-12-24 |
+| [Fast Weight External Memory dá memória sem gradientes em tempo de teste](../Posts/X/2026-12-21-fast-weight-external-memory-da-memoria-sem.md) | @paperswithcodee | X | 2026-12-21 |
+| [Sequential separa estado e predição em Transformers](../Posts/X/2026-12-20-sequential-separa-estado-e-predicao-em-transformers.md) | @ryankim17920 | X | 2026-12-20 |
+| [Paper da Meta dá atenção bidireacional a LLM preservando KV cache](../Posts/X/2026-12-20-paper-da-meta-da-atencao-bidireacional-a-llm.md) | @TheAITimeline | X | 2026-12-20 |
+| [Pré-treino com brackets economiza 21B de tokens em modelo de 3B](../Posts/X/2026-12-20-pre-treino-com-brackets-economiza-21b-de-tokens-em.md) | @joelniklaus | X | 2026-12-20 |
 | [HuggingPapers aponta contexto de 1M e modo de raciocínio no Cascade-3](../Posts/X/2026-12-19-huggingpapers-aponta-contexto-de-1m-e-modo-de.md) | @HuggingPapers | X | 2026-12-19 |
 | [Pesos do Nemotron-Labs Cascade-3 chegam ao Hugging Face](../Posts/X/2026-12-18-pesos-do-nemotron-labs-cascade-3-chegam-ao-hugging.md) | @aitrackerbot | X | 2026-12-18 |
 | [Google AI detalha Gemini Helium para código e fluxos agênticos](../Posts/X/2026-12-18-google-ai-detalha-gemini-helium-para-codigo-e.md) | @GoogleAI | X | 2026-12-18 |

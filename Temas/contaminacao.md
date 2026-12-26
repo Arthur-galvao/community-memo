@@ -5,11 +5,11 @@ tags: [tema/contaminacao]
 
 Contaminação é a presença de itens de avaliação nos dados de treino, o que pode inflar os resultados. Ela coloca em dúvida se o desempenho medido reflete generalização ou memorização. Detectar e mitigar o problema é incerto e custoso, pois muitas vezes não se sabe exatamente o que entrou no corpus nem como separar dados legítimos de vazamentos sutis.
 
-**Temas vizinhos:** [Avaliação (evaluation)](avaliacao.md), [Benchmark](benchmark.md), [Agentes (agents)](agentes.md), [Multilíngue (multilingual)](multilingue.md), [Código (code generation)](codigo.md), [Dados](dados.md)
+**Temas vizinhos:** [Avaliação (evaluation)](avaliacao.md), [Benchmark](benchmark.md), [Agentes (agents)](agentes.md), [Código (code generation)](codigo.md), [Engenharia de software (SWE)](swe.md), [Multilíngue (multilingual)](multilingue.md)
 
 [Início](../README.md)
 
-## Papers (36)
+## Papers (37)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ Contaminação é a presença de itens de avaliação nos dados de treino, o que
 | [SWE-bench Goes Live!](../Papers/codigo/2505.23419-swe-bench-goes-live.md) | 2025 | benchmark | 122 | #tema/benchmark #tema/contaminacao #tema/agentes #tema/swe |
 | [Reasoning or Memorization? Unreliable Results of Reinforcement Learning Due to Data Contamination](../Papers/avaliacao/2507.10532-reasoning-or-memorization-unreliable-results-of.md) | 2025 | analise | 111 | #tema/contaminacao #tema/rl #tema/recompensa #tema/avaliacao #tema/raciocinio #tema/benchmark |
 | [MEGAVERSE: Benchmarking Large Language Models Across Languages, Modalities, Models and Tasks](../Papers/portugues-e-multilingue/2311.07463-megaverse-benchmarking-large-language-models-across.md) | 2023 | benchmark | 100 | #tema/multilingue #tema/benchmark #tema/avaliacao #tema/multimodal #tema/contaminacao |
+| [The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason](../Papers/avaliacao/2506.12286-the-swe-bench-illusion-when-state-of-the-art-llms-remember.md) | 2025 | analise | 89 | #tema/avaliacao #tema/benchmark #tema/contaminacao #tema/codigo #tema/swe |
 | [ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition](../Papers/avaliacao/2503.21248-researchbench-benchmarking-llms-in-scientific-discovery-via.md) | 2025 | benchmark | 83 | #tema/avaliacao #tema/benchmark #tema/ciencia #tema/contaminacao |
 | [FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction](../Papers/agentes/2508.11987-futurex-an-advanced-live-benchmark-for-llm-agents-in-future.md) | 2025 | benchmark | 67 | #tema/benchmark #tema/avaliacao #tema/contaminacao #tema/web #tema/agentes |
 | [Putnam-AXIOM: A Functional and Static Benchmark for Measuring Higher Level Mathematical Reasoning in LLMs](../Papers/avaliacao/2508.08292-putnam-axiom-a-functional-and-static-benchmark-for.md) | 2025 | benchmark | 64 | #tema/avaliacao #tema/benchmark #tema/matematica #tema/contaminacao |

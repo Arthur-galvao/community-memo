@@ -89,9 +89,10 @@ Autoencodificadores esparsos são modelos treinados para decompor ativações em
 - [Gemma Scope](https://huggingface.co/google/gemma-scope): Página inicial da Gemma Scope, uma suíte aberta e abrangente de sparse autoencoders para Gemma 2 9B e 2B. Os pesos ficam em repositórios separados; a página reúne links para eles, tutoriais em Colab, o relatório técnico e uma demo interativa no Neuronpedia.
 - [Mapping the mind of a large language model](https://www.anthropic.com/research/mapping-mind-language-model): Relata a identificação de milhões de conceitos representados dentro do Claude Sonnet usando dictionary learning sobre ativações de neurônios. As features encontradas incluem entidades como cidades e pessoas, elementos, campos científicos e sintaxe de programação, além de features multimodais e multilíngues.
 
-## Posts (2)
+## Posts (3)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Goodfire adiciona neurônios QK esparsos à atenção para interpretabilidade](../Posts/X/2026-12-25-goodfire-adiciona-neuronios-qk-esparsos-a-atencao.md) | @GoodfireAI | X | 2026-12-25 |
 | [Stanford publica curso de interpretabilidade mecânica com 10 aulas e 11 notebooks](../Posts/X/2026-12-17-stanford-publica-curso-de-interpretabilidade.md) | @himanshustwts | X | 2026-12-17 |
 | [ICA compete com SAEs em interpretabilidade mecânica](../Posts/X/2026-10-21-ica-compete-com-saes-em-interpretabilidade-mecanica.md) | @furongh | X | 2026-10-21 |

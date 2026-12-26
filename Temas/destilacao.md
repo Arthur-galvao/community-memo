@@ -151,8 +151,12 @@ Na destilação, um modelo menor é treinado para imitar as saídas, os raciocí
 - [LIMO: Less Is More for Reasoning](https://github.com/GAIR-NLP/LIMO): Projeto que mostra desempenho de raciocínio com pouquíssimos exemplos de treino. O repositório disponibiliza o dataset e o modelo LIMO.
 - [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm): A Hugging Face descreve o SmolSwarm, uma receita aberta de autodestilação que ajusta o Qwen3.5-9B com trajetórias de colaboração do próprio modelo em equipes de quatro agentes. Segundo o post, quatro agentes treinados igualam ou superam dezesseis agentes do modelo base em matemática com cerca de 4.8 vezes menos tokens, e o material inclui modelo, dados e código.
 
-## Posts (1)
+## Posts (5)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Alinhamento geral de chat melhora 14B em 9,2 pontos em código](../Posts/X/2026-12-25-alinhamento-geral-de-chat-melhora-14b-em-9-2-pontos.md) | @che_shr_cat | X | 2026-12-25 |
+| [Método supera SFT e GRPO quando o modelo falha em todos os rollouts](../Posts/X/2026-12-25-metodo-supera-sft-e-grpo-quando-o-modelo-falha-em.md) | @ShubhamPat1556 | X | 2026-12-25 |
+| [Dataset aberto reúne 10.051 traces verificadas para small models](../Posts/X/2026-12-25-dataset-aberto-reune-10-051-traces-verificadas-para.md) | @NFT_Chen | X | 2026-12-25 |
+| [Slop Sans destila modelo de 9B em fonte que sublinha texto de IA](../Posts/X/2026-12-24-slop-sans-destila-modelo-de-9b-em-fonte-que.md) | @michael_chomsky | X | 2026-12-24 |
 | [Anthropic diz ter identificado ataques de destilação em escala industrial](../Posts/Reddit/2026-02-23-anthropic-diz-ter-identificado-ataques-de.md) | u/KvAk_AKPlaysYT | Reddit | 2026-02-23 |

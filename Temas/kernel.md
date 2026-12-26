@@ -114,10 +114,12 @@ Kernels de GPU são funções de baixo nível escritas para executar operações
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm): O Ai2 detalha a portação do Molmo 3 para o vLLM, necessária para suportar as cabeças de apontamento e segmentação por atenção do modelo. O autor descreve os truques usados para passar metadados pelo pipeline e discute limitações e o efeito de lock-in da infraestrutura sobre o desenho de modelos.
 - [Liger Kernel: Efficient Triton Kernels for LLM Training](https://github.com/linkedin/Liger-Kernel): Coleção de kernels Triton para treino de LLMs que aumenta a vazão em 20% e reduz a memória em 60%, com RMSNorm, RoPE, SwiGLU e CrossEntropy compatíveis com Hugging Face. Os kernels de pós-treino poupam até 80% de memória em DPO, ORPO, CPO, KTO, GRPO e variantes. Funciona com Flash Attention, FSDP e DeepSpeed.
 
-## Posts (10)
+## Posts (12)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Quantização com grade espiral girada supera NF4 e INT4](../Posts/X/2026-12-25-quantizacao-com-grade-espiral-girada-supera-nf4-e.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [Razão áurea reduz erro de KV cache em 1.073× em 7B](../Posts/X/2026-12-25-razao-aurea-reduz-erro-de-kv-cache-em-1-073-em-7b.md) | @unifiedenergy11 | X | 2026-12-25 |
 | [Kernels CUDA próprios levam modelo de 95B a 108 tok/s em uma RTX 3090](../Posts/X/2026-12-18-kernels-cuda-proprios-levam-modelo-de-95b-a-108-tok.md) | @superalesha | X | 2026-12-18 |
 | [Ocak: motor em Rust com Vulkan roda Qwen4-35B 2x mais rápido que llama.cpp](../Posts/X/2026-12-18-ocak-motor-em-rust-com-vulkan-roda-qwen4-35b-2x.md) | @crazyMLguy | X | 2026-12-18 |
 | [1CatRT 2.0 é reescrito em Rust e CUDA para GPUs NVIDIA V100](../Posts/X/2026-12-18-1catrt-2-0-e-reescrito-em-rust-e-cuda-para-gpus.md) | @barryxv6 | X | 2026-12-18 |

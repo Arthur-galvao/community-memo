@@ -52,10 +52,12 @@ Privacidade, em sistemas de IA, é a garantia de que dados pessoais não sejam e
 - [allenai/WildChat-1M](https://huggingface.co/datasets/allenai/WildChat-1M): Coleção de 1 milhão de conversas entre usuários e o ChatGPT, com dados demográficos como estado, país, IPs com hash e headers de requisição. Licença ODC-BY, conteúdo multilíngue.
 - [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT): Produto open source em Python para agentes de dados controlados, com bancos de dados, RAG e modelos como GPT, DeepSeek e Vicuna. Os tópicos destacam segurança e privacidade.
 
-## Posts (3)
+## Posts (5)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [MoKV dá memória externa dinâmica sem alongar o prompt](../Posts/X/2026-12-25-mokv-da-memoria-externa-dinamica-sem-alongar-o.md) | @yorori_yoroxi | X | 2026-12-25 |
+| [Versailles abre versão open-source do SkyDive com voz local](../Posts/X/2026-12-22-versailles-abre-versao-open-source-do-skydive-com.md) | @grrL_ | X | 2026-12-22 |
 | [KDnuggets: modelos pequenos servem para dados que não podem sair e baixa latência](../Posts/X/2026-12-14-kdnuggets-modelos-pequenos-servem-para-dados-que.md) | @kdnuggets | X | 2026-12-14 |
 | [Vitalik: Qwen 3.8 Flash impressiona e llama.cpp melhora rápido](../Posts/X/2026-09-17-vitalik-qwen-3-8-flash-impressiona-e-llama-cpp.md) | @VitalikButerin | X | 2026-09-17 |
 | [Usuário migra memórias do ChatGPT para o DeepSeek e diz que não renova o Plus](../Posts/Threads/2025-01-27-usuario-migra-memorias-do-chatgpt-para-o-deepseek-e.md) | @foteinit | Threads | 2025-01-27 |

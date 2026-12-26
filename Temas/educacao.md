@@ -9,13 +9,14 @@ Educação, no contexto de IA, estuda tanto o uso de sistemas para ensinar, aval
 
 [Início](../README.md)
 
-## Papers (5)
+## Papers (6)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
 | [Mechanistic Interpretability Needs Philosophy](../Papers/interpretabilidade/2506.18852-mechanistic-interpretability-needs-philosophy.md) | 2025 | posicao | 12 | #tema/interpretabilidade #tema/teoria #tema/educacao |
 | [Cognitive Episodes in LLM Reasoning Traces Enable Interpretable Human Item Difficulty Prediction](../Papers/modelos-pequenos-e-local/2606.28186-cognitive-episodes-in-llm-reasoning-traces-enable.md) | 2026 | metodo | 4 | #tema/raciocinio #tema/avaliacao #tema/cot #tema/interpretabilidade #tema/educacao |
 | [OmniEdu: Open Foundation Models for Learning and Teaching](../Papers/pos-treino-e-rl/2609.23088-omniedu-open-foundation-models-for-learning-and-teaching.md) | 2026 | modelo | 0 | #tema/educacao #tema/instrucao #tema/rl #tema/recompensa |
+| [MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models](../Papers/avaliacao/2612.29149-mira-mint-a-german-benchmark-for-generating-and-checking.md) | 2026 | benchmark | 0 | #tema/avaliacao #tema/benchmark #tema/juiz-llm #tema/educacao #tema/multilingue |
 | [PatchLens: Adapting Mechanistic Interpretability Techniques for Non-Expert Audiences](../Papers/interpretabilidade/2611.28487-patchlens-adapting-mechanistic-interpretability-techniques.md) | 2026 | sistema |  | #tema/interpretabilidade #tema/educacao |
 | [Homebrewed SLMs: Autoregressive and Masked Diffusion Language Models Built at Home for Portuguese](../Papers/portugues-e-multilingue/2610.40533-homebrewed-slms-autoregressive-and-masked-diffusion.md) | 2026 | sistema | 0 | #tema/portugues #tema/modelos-pequenos #tema/difusao #tema/educacao #tema/avaliacao #tema/reproducibilidade |
 
@@ -77,10 +78,12 @@ Educação, no contexto de IA, estuda tanto o uso de sistemas para ensinar, aval
 - [enem_challenge](https://huggingface.co/datasets/eduagarcia/enem_challenge): Conjunto de questões do ENEM em formato de múltipla escolha, usado como tarefa do Open Portuguese LLM Leaderboard. A página indica formato parquet, modalidade texto e tamanho entre 1K e 10K exemplos.
 - [BLUEX (Portuguese Benchmark Datasets)](https://github.com/portuguese-benchmark-datasets/bluex): Repositório do BLUEX, benchmark de compreensão de leitura montado com exames de vestibular da USP e da UNICAMP. É usado como tarefa no Open Portuguese LLM Leaderboard.
 
-## Posts (23)
+## Posts (25)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [paper-craft-skills gera slides e HTML de artigos a partir de PDF](../Posts/X/2026-12-20-paper-craft-skills-gera-slides-e-html-de-artigos-a.md) | @gshota666 | X | 2026-12-20 |
+| [Autor detalha treino do Martelo-1 para português do Brasil](../Posts/X/2026-12-19-autor-detalha-treino-do-martelo-1-para-portugues-do.md) | @fabriciocarraro | X | 2026-12-19 |
 | [Crítica a papers que tratam LLMs como humanos](../Posts/Reddit/2026-12-17-critica-a-papers-que-tratam-llms-como-humanos.md) | u/AffectionateLife5693 | Reddit | 2026-12-17 |
 | [Stanford publica curso de interpretabilidade mecânica com 10 aulas e 11 notebooks](../Posts/X/2026-12-17-stanford-publica-curso-de-interpretabilidade.md) | @himanshustwts | X | 2026-12-17 |
 | [Definição curta: LLM aprende padrões em texto e fine-tuning adiciona treino](../Posts/Threads/2026-12-16-definicao-curta-llm-aprende-padroes-em-texto-e-fine.md) | @harpercarrollai | Threads | 2026-12-16 |

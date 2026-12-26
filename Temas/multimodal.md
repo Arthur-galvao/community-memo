@@ -9,7 +9,7 @@ Modelos multimodais processam e às vezes geram mais de uma modalidade, como tex
 
 [Início](../README.md)
 
-## Papers (357)
+## Papers (359)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -306,6 +306,8 @@ Modelos multimodais processam e às vezes geram mais de uma modalidade, como tex
 | [Document Retrieval-Aware Chunking (D-RAC): Universal Retrieval-Aware Ingestion of Enterprise Documents via PDF Normalization and Multimodal Markdown Conversion](../Papers/memoria-rag-contexto/2609.24220-document-retrieval-aware-chunking-d-rac-universal-retrieval.md) | 2026 | sistema |  | #tema/rag #tema/multimodal #tema/custo |
 | [World Embedding Benchmark](../Papers/memoria-rag-contexto/2610.03632-world-embedding-benchmark.md) | 2026 | benchmark | 0 | #tema/embeddings #tema/video #tema/multimodal #tema/benchmark #tema/visao #tema/avaliacao |
 | [Omni-modal Compression can be Surprisingly Simple](../Papers/memoria-rag-contexto/2611.39519-omni-modal-compression-can-be-surprisingly-simple.md) | 2026 | metodo | 0 | #tema/multimodal #tema/compressao-de-contexto #tema/video #tema/audio |
+| [Multimodal RewardBench: Holistic Evaluation of Reward Models for Vision Language Models](../Papers/avaliacao/2502.14191-multimodal-rewardbench-holistic-evaluation-of-reward-models.md) | 2025 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/juiz-llm #tema/multimodal #tema/recompensa |
+| [VL-RewardBench: A Challenging Benchmark for Vision-Language Generative Reward Models](../Papers/avaliacao/2411.17451-vl-rewardbench-a-challenging-benchmark-for-vision-language.md) | 2024 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/recompensa #tema/multimodal #tema/alucinacao |
 | [3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](../Papers/avaliacao/2612.01413-3agamefactory-gamebench-a-benchmark-for-evaluating-llms.md) | 2026 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/agentes #tema/codigo #tema/multimodal |
 | [A Mechanistic Interpretability Study of an Astronomy Foundation Model](../Papers/interpretabilidade/2611.15653-a-mechanistic-interpretability-study-of-an-astronomy.md) | 2026 | analise | 0 | #tema/interpretabilidade #tema/multimodal #tema/ciencia #tema/probing #tema/circuitos |
 | [Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching](../Papers/interpretabilidade/2612.16273-linguistic-and-orientation-anchoring-diagnosing-vlm.md) | 2026 | analise | 0 | #tema/multimodal #tema/visao #tema/interpretabilidade #tema/probing #tema/robustez |
@@ -473,10 +475,18 @@ Modelos multimodais processam e às vezes geram mais de uma modalidade, como tex
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm): O Ai2 detalha a portação do Molmo 3 para o vLLM, necessária para suportar as cabeças de apontamento e segmentação por atenção do modelo. O autor descreve os truques usados para passar metadados pelo pipeline e discute limitações e o efeito de lock-in da infraestrutura sobre o desenho de modelos.
 - [Awesome-Parameter-Efficient-Fine-Tuning-for-Foundation-Models](https://github.com/THUDM/Awesome-Parameter-Efficient-Fine-Tuning-for-Foundation-Models): Lista curada de trabalhos de PEFT para modelos de fundação, organizada em seletivo, aditivo, prompt, reparametrização e híbrido. Acompanha o survey 'Parameter-Efficient Fine-Tuning for Foundation Models', aceito no IJCV. Traz figuras atualizadas de visão geral e tendências.
 
-## Posts (34)
+## Posts (42)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [MMView melhora aprendizado multimodal tabular em 80 datasets](../Posts/X/2026-12-25-mmview-melhora-aprendizado-multimodal-tabular-em-80.md) | @predict_addict | X | 2026-12-25 |
+| [LeT escala Transformers de 0,16B a 7B prevendo embeddings](../Posts/X/2026-12-24-let-escala-transformers-de-0-16b-a-7b-prevendo.md) | @SihanXuOfficial | X | 2026-12-24 |
+| [Skill research-visuals combina HTML/SVG e Nano Banana 3](../Posts/X/2026-12-24-skill-research-visuals-combina-html-svg-e-nano.md) | @_philschmid | X | 2026-12-24 |
+| [WorldFlow gera estado do mundo antes dos pixels em vídeo](../Posts/X/2026-12-24-worldflow-gera-estado-do-mundo-antes-dos-pixels-em.md) | @paperswithcodee | X | 2026-12-24 |
+| [Looped CNNs superam Looped ViTs com o mesmo número de parâmetros](../Posts/X/2026-12-24-looped-cnns-superam-looped-vits-com-o-mesmo-numero.md) | @askalphaxiv | X | 2026-12-24 |
+| [Stress test do Plato’s Key mostra direção forte sem transferir respostas](../Posts/X/2026-12-22-stress-test-do-platos-key-mostra-direcao-forte-sem.md) | @latentone_ | X | 2026-12-22 |
+| [Paper explica por que RL ajuda modelos de imagem mesmo com dados perfeitos](../Posts/X/2026-12-22-paper-explica-por-que-rl-ajuda-modelos-de-imagem.md) | @nicolasvelezb | X | 2026-12-22 |
+| [Astra 6.3 edita vídeo guiado por tutoriais e skill de gosto](../Posts/X/2026-12-19-astra-6-3-edita-video-guiado-por-tutoriais-e-skill.md) | @beegnyc | X | 2026-12-19 |
 | [PrimeIntellect pós-treina Nemotron 3.5 Super VL para design de chips](../Posts/X/2026-12-18-primeintellect-pos-treina-nemotron-3-5-super-vl.md) | @PrimeIntellect | X | 2026-12-18 |
 | [OpenAI lança GPT-Live-1.2 com vídeo full-duplex e 15 novas vozes](../Posts/X/2026-12-18-openai-lanca-gpt-live-1-2-com-video-full-duplex-e.md) | @OpenAI | X | 2026-12-18 |
 | [OCR Arena 2.0 compara 16 modelos de OCR nos seus próprios documentos com juiz-LLM](../Posts/X/2026-12-18-ocr-arena-2-0-compara-16-modelos-de-ocr-nos-seus.md) | @kushalbyatnal | X | 2026-12-18 |

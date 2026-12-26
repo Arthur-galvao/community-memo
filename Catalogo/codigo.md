@@ -16,9 +16,11 @@ Mais 600 papers do arXiv sobre a área, só com título e link: **sem resumo e s
 | 2026-12-15 | [Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](https://arxiv.org/abs/2612.23859) | Chenghao Sun |
 | 2026-12-14 | [Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling](https://arxiv.org/abs/2612.22000) | Xiaotang Shang |
 | 2026-12-14 | [KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents](https://arxiv.org/abs/2612.22802) | Wenhui Sun |
+| 2026-12-14 | [From Tasks to Projects: Long-Horizon Software Engineering Agents](https://arxiv.org/abs/2612.21569) | Yanlin Li |
 | 2026-12-10 | [Reliability Must Be A Protocol-Level Requirement of the Agentic Web](https://arxiv.org/abs/2612.16953) | Vishesh Narayan |
 | 2026-12-08 | [What Makes an Agent Skill Effective?](https://arxiv.org/abs/2612.12725) | Md Juhaer Adittya Pasha |
 | 2026-12-05 | [XFLT: Exploring Techniques for Generating Cross Lingual Factually Grounded Long Text](https://arxiv.org/abs/2612.08513) | Bhavyajeet Singh |
+| 2026-12-05 | [Short Branching: Revealing Early Resolvability in Software Engineering Agents](https://arxiv.org/abs/2612.08921) | Minjae Gwon |
 | 2026-12-04 | [GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](https://arxiv.org/abs/2612.07307) | Peiyang Liu |
 | 2026-12-03 | [Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization](https://arxiv.org/abs/2612.05192) | Chaohang Wen |
 | 2026-12-02 | [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](https://arxiv.org/abs/2612.03336) | Conghao Xiong |
@@ -38,7 +40,6 @@ Mais 600 papers do arXiv sobre a área, só com título e link: **sem resumo e s
 | 2026-11-26 | [IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation](https://arxiv.org/abs/2611.36487) | Amy Xin |
 | 2026-11-25 | [When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL](https://arxiv.org/abs/2611.34777) | Haowen Hou |
 | 2026-11-25 | [Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents](https://arxiv.org/abs/2611.34756) | Haowen Hou |
-| 2026-11-24 | [Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks](https://arxiv.org/abs/2611.31839) | Avi Aggarwal |
 | 2026-11-23 | [AgentBouncer: Defending Software Engineering Agents via Dynamic System-Call Mediation](https://arxiv.org/abs/2611.30621) | Pascal Joos |
 | 2026-11-23 | [Improving Repair Agents with Cause-Chain Diagnoses](https://arxiv.org/abs/2611.30574) | Marius Smytzek |
 | 2026-11-23 | [VeriWorld: A Verifiable Visual SWE-Bench for Spatial Reasoning in 3D Environments](https://arxiv.org/abs/2611.30226) | Yan Zheng |
@@ -207,6 +208,7 @@ Mais 600 papers do arXiv sobre a área, só com título e link: **sem resumo e s
 | 2026-05-08 | [VeriContest: A Competitive-Programming Benchmark for Verifiable Code Generation](https://arxiv.org/abs/2605.08553) | Zichen Xie |
 | 2026-05-08 | [LARGER: Lexically Anchored Repository Graph Exploration and Retrieval](https://arxiv.org/abs/2605.16352) | Yuntong Hu |
 | 2026-05-04 | [LLM-Assisted Repository-Level Generation with Structured Spec-Driven Engineering](https://arxiv.org/abs/2605.02455) | Shuzhao Feng |
+| 2026-05-04 | [The Conversations Beneath the Code: Triadic Data for Long-Horizon Software Engineering Agents](https://arxiv.org/abs/2605.02244) | Yelin Kim |
 | 2026-05-01 | [Exploring Pass-Rate Reward in Reinforcement Learning for Code Generation](https://arxiv.org/abs/2605.02944) | Xin-Ye Li |
 | 2026-05-01 | [Improving LLM Code Generation via Requirement-Aware Curriculum Reinforcement Learning](https://arxiv.org/abs/2605.00433) | Shouyu Yin |
 | 2026-04-29 | [ClassEval-Pro: A Cross-Domain Benchmark for Class-Level Code Generation](https://arxiv.org/abs/2604.26923) | Yeheng Chen |
@@ -270,7 +272,6 @@ Mais 600 papers do arXiv sobre a área, só com título e link: **sem resumo e s
 | 2026-02-12 | [Do Not Treat Code as Natural Language: Implications for Repository-Level Code Generation and Beyond](https://arxiv.org/abs/2602.11671) | Minh Le-Anh |
 | 2026-02-11 | [SWE-MiniSandbox: Container-Free Reinforcement Learning for Building Software Engineering Agents](https://arxiv.org/abs/2602.11210) | Danlong Yuan |
 | 2026-02-11 | [Fine-Tuning GPT-5 for GPU Kernel Generation](https://arxiv.org/abs/2602.11000) | Ali Tehrani |
-| 2026-02-10 | [SWE-Bench Mobile: Can Large Language Model Agents Develop Industry-Level Mobile Applications?](https://arxiv.org/abs/2602.09540) | Muxin Tian |
 | 2026-02-10 | [Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning](https://arxiv.org/abs/2602.10090) | Zhaoyang Wang |
 | 2026-02-09 | [ArkEval: Benchmarking and Evaluating Automated CodeRepair for ArkTS](https://arxiv.org/abs/2602.08866) | Bang Xie |
 | 2026-02-07 | [Pull Requests as a Training Signal for Repo-Level Code Editing](https://arxiv.org/abs/2602.07457) | Qinglin Zhu |
@@ -414,7 +415,6 @@ Mais 600 papers do arXiv sobre a área, só com título e link: **sem resumo e s
 | 2025-06-17 | [Unified Software Engineering Agent as AI Software Engineer](https://arxiv.org/abs/2506.14683) | Leonhard Applis |
 | 2025-06-16 | [Empirical Evaluation of Large Language Models in Automated Program Repair](https://arxiv.org/abs/2506.13186) | Jiajun Sun |
 | 2025-06-15 | [MCTS-Refined CoT: High-Quality Fine-Tuning Data for LLM-Based Repository Issue Resolution](https://arxiv.org/abs/2506.12728) | Yibo Wang |
-| 2025-06-14 | [The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason](https://arxiv.org/abs/2506.12286) | Shanchao Liang |
 | 2025-06-14 | [Why AI Agents Still Need You: Findings from Developer-Agent Collaborations in the Wild](https://arxiv.org/abs/2506.12347) | Aayush Kumar |
 | 2025-06-13 | [Agent-RLVR: Training Software Engineering Agents via Guidance and Environment Rewards](https://arxiv.org/abs/2506.11425) | Jeff Da |
 | 2025-06-13 | [SWE-Bench-CL: Continual Learning for Coding Agents](https://arxiv.org/abs/2507.00014) | Thomas Joshi |

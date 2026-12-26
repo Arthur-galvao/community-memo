@@ -143,10 +143,15 @@ No Mixture of Experts, cada camada de alimentação é dividida em vários espec
 - [Mistral 5. Nano and Flash](https://mistral.ai/news/mistral-5/): Blog de lançamento da preview da família Mistral 5, os NemoChonks, com o Nano de 95B parâmetros totais e 7B ativos e o Flash de 422B totais e 24B ativos, pré-treinados com a NVIDIA. O texto traz benchmarks, preços por milhão de tokens e a licença Mistral Ecosystem Open-Weight, uma versão modificada da MIT.
 - [Mistral 5 Flash Preview (model card)](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview): Model card do Mistral 5 Flash Preview, modelo MoE com 422.1B parâmetros totais e 24.1B ativos, contexto de 1M tokens, entrada de texto e imagem e licença Mistral 5 Ecosystem Open-Weight. O cartão descreve a arquitetura com 92 subcamadas, 512 especialistas roteados (top-10) e atenção linear híbrida GDP, além de orientações de uso do fork vLLM da Mistral.
 
-## Posts (21)
+## Posts (26)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Choir Choir propõe modelo tiny com loops em experts e entre eles](../Posts/X/2026-12-25-choir-choir-propoe-modelo-tiny-com-loops-em-experts.md) | @puhcko | X | 2026-12-25 |
+| [Panorama reúne 12 arquiteturas looped de outubro a dezembro](../Posts/X/2026-12-24-panorama-reune-12-arquiteturas-looped-de-outubro-a.md) | @TheTuringPost | X | 2026-12-24 |
+| [Prime Intellect publica relatório técnico do INTELLECT-4](../Posts/X/2026-12-24-prime-intellect-publica-relatorio-tecnico-do.md) | @PrimeIntellect | X | 2026-12-24 |
+| [Nested-MoE evita checkpoints comprimidos por faixa de memória](../Posts/X/2026-12-24-nested-moe-evita-checkpoints-comprimidos-por-faixa.md) | @ethantsliu | X | 2026-12-24 |
+| [Vocabulário menor melhora eficiência de MoEs](../Posts/X/2026-12-21-vocabulario-menor-melhora-eficiencia-de-moes.md) | @ChengLuo_lc | X | 2026-12-21 |
 | [Hugging Face destaca Cascade-3, MoE de 30B com 3B ativos](../Posts/X/2026-12-19-hugging-face-destaca-cascade-3-moe-de-30b-com-3b.md) | @HuggingPapers | X | 2026-12-19 |
 | [Cascade-3 roda em BF16 em máquina de 128 GB, diz autor](../Posts/X/2026-12-19-cascade-3-roda-em-bf16-em-maquina-de-128-gb-diz.md) | @plotarmordev | X | 2026-12-19 |
 | [Prime Intellect lança INTELLECT-4, aberto e treinado como RLM](../Posts/X/2026-12-19-prime-intellect-lanca-intellect-4-aberto-e-treinado.md) | @PrimeIntellect | X | 2026-12-19 |

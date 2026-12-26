@@ -44,3 +44,9 @@ Aprendizado contínuo é o treino sequencial em tarefas ou dados que chegam ao l
 - [Human-Agent-Society/reef](https://github.com/Human-Agent-Society/reef): Infraestrutura em Python para agentes que se aprimoram continuamente, com licença Apache-2.0. Os tópicos incluem aprendizado contínuo, inferência, treino de LLM e reinforcement learning.
 - [aiming-lab/MetaClaw](https://github.com/aiming-lab/MetaClaw): Projeto em Python e MIT em que o agente aprende e evolui apenas conversando, segundo o autor. Os tópicos incluem aprendizado contínuo, LoRA, meta-aprendizado, aprendizado online e reinforcement learning.
 - [pjlab-sys4nlp/llama-moe](https://github.com/pjlab-sys4nlp/llama-moe): Projeto em Python que constrói modelos Mixture-of-Experts a partir do LLaMA com pré-treinamento contínuo, publicado na EMNLP 2024. Licença Apache-2.0.
+
+## Posts (1)
+
+| Post | Autor | Rede | Data |
+|---|---|---|---|
+| [Inkling 2 Mini roda em MacBook com world models simbólicos](../Posts/X/2026-12-22-inkling-2-mini-roda-em-macbook-com-world-models.md) | @ysu_nlp | X | 2026-12-22 |

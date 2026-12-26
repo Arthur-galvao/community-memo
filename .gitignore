@@ -2,3 +2,11 @@
 .obsidian/cache
 .DS_Store
 Thumbs.db
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite.lock
+__pycache__/
+*.pyc
+.pytest_cache/
+search/community-memo.sqlite*

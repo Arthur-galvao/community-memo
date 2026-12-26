@@ -75,9 +75,11 @@ Voz, em IA, é a fala humana tratada como entrada ou saída em reconhecimento, s
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts): Pesquisa da NVIDIA mostra que instruir o Nemotron 3.5 Transcribe em árabe, em vez de inglês, reduziu a taxa de erro de palavras no conjunto SADA em 11.28 pontos percentuais. O post atribui a maior parte do ganho à mudança de sistema de escrita e recomenda testar o idioma da instrução em cada implantação.
 - [naklecha/caramel-2 (repositório)](https://github.com/naklecha/caramel-2): Repositório do Caramel-2, modelo de texto para fala de 1.1B parâmetros que, segundo o autor, seria o estado da arte em áudio que soa humano. O README diz que é gratuito, open source sob Apache-2.0, roda offline em Mac com Apple Silicon, tem duas vozes em inglês e pode ser baixado no Hugging Face. O projeto foi construído inteiramente na Cloudy.
 
-## Posts (2)
+## Posts (4)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Modelo TTS pt-BR com menos de 1 MB roda em firmware ESP32](../Posts/X/2026-12-24-modelo-tts-pt-br-com-menos-de-1-mb-roda-em-firmware.md) | @semfence | X | 2026-12-24 |
+| [Versailles abre versão open-source do SkyDive com voz local](../Posts/X/2026-12-22-versailles-abre-versao-open-source-do-skydive-com.md) | @grrL_ | X | 2026-12-22 |
 | [OpenAI lança GPT-Live-1.2 com vídeo full-duplex e 15 novas vozes](../Posts/X/2026-12-18-openai-lanca-gpt-live-1-2-com-video-full-duplex-e.md) | @OpenAI | X | 2026-12-18 |
 | [Caramel-2: modelo de voz aberto que roda localmente em um MacBook](../Posts/X/2026-12-16-caramel-2-modelo-de-voz-aberto-que-roda-localmente.md) | @naklecha | X | 2026-12-16 |

@@ -230,10 +230,15 @@ Visão computacional é a área que extrai informação de imagens e vídeos por
 - [LLaVA Project Page](https://llava-vl.github.io/): Página oficial do projeto LLaVA, com demos, publicações e links para checkpoints e dados de instrução visual. Funciona como porta de entrada centralizada para os modelos e recursos da família.
 - [Hugging Face Transformers Documentation](https://huggingface.co/docs/transformers): Documentação oficial da biblioteca Transformers, com referência de classes, tarefas e exemplos para modelos de texto, visão, áudio e multimodais. Cobre versões desde a v1 até a v5.27.0.
 
-## Posts (5)
+## Posts (10)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Modelo JEPA de 109M supera modelo de 72B em alinhamento visual](../Posts/X/2026-12-25-modelo-jepa-de-109m-supera-modelo-de-72b-em.md) | @simplifyinAI | X | 2026-12-25 |
+| [MMView melhora aprendizado multimodal tabular em 80 datasets](../Posts/X/2026-12-25-mmview-melhora-aprendizado-multimodal-tabular-em-80.md) | @predict_addict | X | 2026-12-25 |
+| [Skill research-visuals combina HTML/SVG e Nano Banana 3](../Posts/X/2026-12-24-skill-research-visuals-combina-html-svg-e-nano.md) | @_philschmid | X | 2026-12-24 |
+| [Looped CNNs superam Looped ViTs com o mesmo número de parâmetros](../Posts/X/2026-12-24-looped-cnns-superam-looped-vits-com-o-mesmo-numero.md) | @askalphaxiv | X | 2026-12-24 |
+| [Memor usa Scene Memory compacta (1/16 do KV cache) e decoders flexíveis](../Posts/X/2026-12-22-memor-usa-scene-memory-compacta-1-16-do-kv-cache-e.md) | @YuchenZhan54250 | X | 2026-12-22 |
 | [Churro Document Studio: GUI desktop open source para reconhecer manuscritos históricos](../Posts/Reddit/2026-12-13-churro-document-studio-gui-desktop-open-source-para.md) | u/DanielVeres | Reddit | 2026-12-13 |
 | [Casual Exo2Ego gera vídeo em primeira pessoa a partir de um clipe em terceira pessoa](../Posts/Reddit/2026-12-11-casual-exo2ego-gera-video-em-primeira-pessoa-a.md) | u/MLShih | Reddit | 2026-12-11 |
 | [Qwen4-Max em preview: 1M de contexto, visão e vídeo, só no Token Plan](../Posts/Threads/2026-11-11-qwen4-max-em-preview-1m-de-contexto-visao-e-video.md) | @beemm_off | Threads | 2026-11-11 |

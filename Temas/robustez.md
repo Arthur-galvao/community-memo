@@ -9,7 +9,7 @@ Robustez é a capacidade de manter o desempenho quando muda o formato, o domíni
 
 [Início](../README.md)
 
-## Papers (66)
+## Papers (67)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@ Robustez é a capacidade de manter o desempenho quando muda o formato, o domíni
 | [SIFT: Robust Meta-Faithfulness Verification of Chain-of-Thought Reasoning Under Distribution Shift](../Papers/raciocinio/2610.04594-sift-robust-meta-faithfulness-verification-of-chain-of.md) | 2026 | analise | 0 | #tema/avaliacao #tema/cot #tema/robustez #tema/calibracao #tema/abstencao #tema/estatistica |
 | [When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization](../Papers/quantizacao-e-compressao/2610.11226-when-lower-reconstruction-loss-hurts-distributionally.md) | 2026 | metodo | 0 | #tema/quantizacao #tema/baixa-precisao #tema/robustez |
 | [Divide and Poison: Dispersed RAG Poisoning Evades Similarity-Based Defenses](../Papers/memoria-rag-contexto/2612.19745-divide-and-poison-dispersed-rag-poisoning-evades-similarity.md) | 2026 | metodo | 0 | #tema/rag #tema/seguranca #tema/prompt-injection #tema/robustez #tema/rl |
+| [Holistic Evaluation of Language Models](../Papers/avaliacao/2211.09110-holistic-evaluation-of-language-models.md) | 2022 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/calibracao #tema/robustez #tema/vies #tema/estatistica |
 | [Certified Mechanistic Interpretability: Lifting Single-Input Findings to Bounded Neighbourhoods](../Papers/interpretabilidade/2609.26112-certified-mechanistic-interpretability-lifting-single-input.md) | 2026 | metodo | 0 | #tema/interpretabilidade #tema/atencao #tema/teoria #tema/robustez |
 | [Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching](../Papers/interpretabilidade/2612.16273-linguistic-and-orientation-anchoring-diagnosing-vlm.md) | 2026 | analise | 0 | #tema/multimodal #tema/visao #tema/interpretabilidade #tema/probing #tema/robustez |
 | [Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks](../Papers/seguranca-e-honestidade/2404.02151-jailbreaking-leading-safety-aligned-llms-with-simple.md) | 2024 | metodo |  | #tema/seguranca #tema/alinhamento #tema/robustez #tema/avaliacao |

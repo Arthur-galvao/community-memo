@@ -9,7 +9,7 @@ Grafos são estruturas de entidades e relações usadas para representar conheci
 
 [Início](../README.md)
 
-## Papers (44)
+## Papers (45)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Grafos são estruturas de entidades e relações usadas para representar conheci
 | [HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models](../Papers/memoria-rag-contexto/2405.14831-hipporag-neurobiologically-inspired-long-term-memory-for.md) | 2024 | metodo |  | #tema/rag #tema/memoria #tema/grafo |
 | [AGE: Adaptive-masking for Graph Embedding in Graph Retrieval-Augmented Generation](../Papers/memoria-rag-contexto/2607.00052-age-adaptive-masking-for-graph-embedding-in-graph-retrieval.md) | 2026 | metodo | 0 | #tema/grafo #tema/embeddings #tema/rag |
 | [BM25 Wins at Scale: A Scaling Study of Retrieval-Augmented Generation Paradigms](../Papers/memoria-rag-contexto/2607.26497-bm25-wins-at-scale-a-scaling-study-of-retrieval-augmented.md) | 2026 | analise |  | #tema/rag #tema/busca #tema/avaliacao #tema/escala #tema/embeddings #tema/grafo |
+| [RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation](../Papers/avaliacao/2612.23642-relgraph-judge-verifying-inter-claim-relations-for-long.md) | 2026 | metodo | 0 | #tema/avaliacao #tema/juiz-llm #tema/alucinacao #tema/grafo #tema/verificacao |
 | [MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning](../Papers/interpretabilidade/2602.21442-minar-mechanistic-interpretability-for-neural-algorithmic.md) | 2026 | metodo | 0 | #tema/interpretabilidade #tema/circuitos #tema/grafo #tema/ferramentas |
 | [MathAtlas: A Benchmark for Autoformalization in the Wild](../Papers/matematica-e-ciencia/2605.14061-mathatlas-a-benchmark-for-autoformalization-in-the-wild.md) | 2026 | benchmark |  | #tema/benchmark #tema/matematica #tema/prova-formal #tema/dados #tema/grafo |
 | [Lean Graph Search for Formal Theorem Proving](../Papers/matematica-e-ciencia/2610.22339-lean-graph-search-for-formal-theorem-proving.md) | 2026 | metodo |  | #tema/rag #tema/grafo #tema/prova-formal #tema/lean #tema/busca |
@@ -79,10 +80,11 @@ Grafos são estruturas de entidades e relações usadas para representar conheci
 - [microsoft/graphrag](https://github.com/microsoft/graphrag): Sistema modular de Retrieval-Augmented Generation baseado em grafos, que usa um grafo de conhecimento junto com LLMs para recuperar contexto.
 - [GraphRAG Documentation](https://microsoft.github.io/graphrag/): Documentação do GraphRAG da Microsoft: uma abordagem estruturada e hierárquica para RAG, em contraste com a busca semântica ingênua. Cobre indexação, ajuste de prompts, consulta e configuração.
 
-## Posts (6)
+## Posts (7)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Knowledge Compiler organiza documentos em memória local para agentes](../Posts/X/2026-12-25-knowledge-compiler-organiza-documentos-em-memoria.md) | @YanzhuT95936 | X | 2026-12-25 |
 | [GraphRAG que lê documentos como páginas renderizadas, open source](../Posts/Reddit/2026-12-02-graphrag-que-le-documentos-como-paginas.md) | u/Similar-Can5214 | Reddit | 2026-12-02 |
 | [Agentic GraphRAG: framework open source de grafo 3D para contexto e memória de agentes](../Posts/Reddit/2026-11-19-agentic-graphrag-framework-open-source-de-grafo-3d.md) | u/Aggressive-Judge-448 | Reddit | 2026-11-19 |
 | [Diferença entre RAG, Agentic RAG e Graph RAG](../Posts/Threads/2026-11-12-diferenca-entre-rag-agentic-rag-e-graph-rag.md) | @shiva.bytes | Threads | 2026-11-12 |

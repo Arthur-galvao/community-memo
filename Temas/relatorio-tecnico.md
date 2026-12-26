@@ -77,8 +77,13 @@ Um relatório técnico descreve arquitetura, dados, treino e avaliação de um s
 - [datamllab/LoopTitan](https://github.com/datamllab/LoopTitan): Infraestrutura aberta de pesquisa para mixture-of-experts com camadas repetidas (looped), com cada estudo e execução registrados como issue e commits públicos. O relatório técnico da fase 1 pergunta o que a revisita de parâmetros traz para um MoE; em Python e licença MIT.
 - [deepseek-ai/DeepSeek-V2](https://github.com/deepseek-ai/DeepSeek-V2): Repositório do DeepSeek-V2, descrito pelo autor como um modelo de linguagem Mixture-of-Experts forte, econômico e eficiente. Licença MIT.
 
-## Posts (1)
+## Posts (6)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [LLM escreve pesos de Transformers looped sem gradiente descendente](../Posts/X/2026-12-25-llm-escreve-pesos-de-transformers-looped-sem.md) | @AhmedHeaklAI | X | 2026-12-25 |
+| [Prime Intellect publica relatório técnico do INTELLECT-4](../Posts/X/2026-12-24-prime-intellect-publica-relatorio-tecnico-do.md) | @PrimeIntellect | X | 2026-12-24 |
+| [Pedagogical RL usa professor privilegiado para ensinar o próprio LLM](../Posts/X/2026-12-22-pedagogical-rl-usa-professor-privilegiado-para.md) | @souradipchakr18 | X | 2026-12-22 |
+| [Paper SOLO treina agentes LLM com RL on-policy sem simulador](../Posts/X/2026-12-22-paper-solo-treina-agentes-llm-com-rl-on-policy-sem.md) | @arXivBangers | X | 2026-12-22 |
 | [Membro da equipe detalha treino do Nemotron-Cascade 3 e promete relatório](../Posts/X/2026-12-19-membro-da-equipe-detalha-treino-do-nemotron-cascade.md) | @wbx_life | X | 2026-12-19 |
+| [Autor detalha treino do Martelo-1 para português do Brasil](../Posts/X/2026-12-19-autor-detalha-treino-do-martelo-1-para-portugues-do.md) | @fabriciocarraro | X | 2026-12-19 |

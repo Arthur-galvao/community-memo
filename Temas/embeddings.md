@@ -109,10 +109,15 @@ Embeddings são representações vetoriais densas de textos, imagens ou outros i
 - [The Platonic Manifold (Coherence Lattice)](https://coherence.greenloom.org/labs/the-platonic-manifold/): Página do experimento Platonic Manifold, de Michael Sharpe (Project 89), que usa osciladores acoplados em CPU e texto em inglês para recuperar parte da geometria de significado sem treinar rede neural. A página relata que, após alinhar 8,000 pares conhecidos, 1,791 de 2,000 tokens de teste encontraram seu par no mapa do GPT-2 na primeira tentativa.
 - [BERTimbau Base (bert-base-portuguese-cased)](https://huggingface.co/neuralmind/bert-base-portuguese-cased): BERT pré-treinado para português brasileiro que alcança bom desempenho em NER, similaridade textual e reconhecimento de implicação. Está disponível nos tamanhos Base e Large e é um dos encoders clássicos da área.
 
-## Posts (9)
+## Posts (14)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Knowledge Compiler organiza documentos em memória local para agentes](../Posts/X/2026-12-25-knowledge-compiler-organiza-documentos-em-memoria.md) | @YanzhuT95936 | X | 2026-12-25 |
+| [LeT escala Transformers de 0,16B a 7B prevendo embeddings](../Posts/X/2026-12-24-let-escala-transformers-de-0-16b-a-7b-prevendo.md) | @SihanXuOfficial | X | 2026-12-24 |
+| [Lab brasileiro treina embeddings abertos por cerca de US$ 4](../Posts/X/2026-12-24-lab-brasileiro-treina-embeddings-abertos-por-cerca.md) | @daayoff | X | 2026-12-24 |
+| [RACINE lança encoders abertos de 17M e 150M para retrieval](../Posts/X/2026-12-21-racine-lanca-encoders-abertos-de-17m-e-150m-para.md) | @paulomouraj | X | 2026-12-21 |
+| [Vocabulário menor melhora eficiência de MoEs](../Posts/X/2026-12-21-vocabulario-menor-melhora-eficiencia-de-moes.md) | @ChengLuo_lc | X | 2026-12-21 |
 | [The Platonic Manifold: física recupera o mapa de significado dos LLMs](../Posts/X/2026-12-18-the-platonic-manifold-fisica-recupera-o-mapa-de.md) | @whyarethis | X | 2026-12-18 |
 | [Dez combinações de LLM com embeddings, RAG, MCP, evals e observabilidade](../Posts/Threads/2026-12-10-dez-combinacoes-de-llm-com-embeddings-rag-mcp-evals.md) | @beatxai | Threads | 2026-12-10 |
 | [Dúvida: como aprender RAG de forma sistemática em vez de emendar técnicas soltas](../Posts/Reddit/2026-12-09-duvida-como-aprender-rag-de-forma-sistematica-em.md) | u/No-Salamander8376 | Reddit | 2026-12-09 |

@@ -5,11 +5,11 @@ tags: [tema/honestidade]
 
 Honestidade, em IA, é a propriedade de expressar o que o modelo de fato sustenta, incluindo suas incertezas, em vez de fabricar respostas para agradar. Ela sustenta a confiança que o usuário deposita no texto. Modelos treinados para parecer úteis e decididos podem sacrificar precisão, e explicitar a incerteza às vezes piora a experiência percebida sem que isso signifique desonestidade.
 
-**Temas vizinhos:** [Interpretabilidade](interpretabilidade.md), [Avaliação (evaluation)](avaliacao.md), [Segurança (security)](seguranca.md), [Cadeia de raciocínio (chain of thought, CoT)](cot.md), [Raciocínio (reasoning)](raciocinio.md), [Alinhamento (alignment)](alinhamento.md)
+**Temas vizinhos:** [Interpretabilidade](interpretabilidade.md), [Avaliação (evaluation)](avaliacao.md), [Segurança (security)](seguranca.md), [Cadeia de raciocínio (chain of thought, CoT)](cot.md), [Alinhamento (alignment)](alinhamento.md), [Raciocínio (reasoning)](raciocinio.md)
 
 [Início](../README.md)
 
-## Papers (23)
+## Papers (24)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -35,12 +35,14 @@ Honestidade, em IA, é a propriedade de expressar o que o modelo de fato sustent
 | [Abstention is not Refusal, But It Affects Safety of Large Language Models](../Papers/seguranca-e-honestidade/2611.35741-abstention-is-not-refusal-but-it-affects-safety-of-large.md) | 2026 | analise | 1 | #tema/abstencao #tema/honestidade #tema/seguranca #tema/steering #tema/interpretabilidade |
 | [Verbalising Model's Computation for Chain-of-Thought Faithfulness Detection](../Papers/raciocinio/2610.23275-verbalising-model-s-computation-for-chain-of-thought.md) | 2026 | metodo | 0 | #tema/cot #tema/interpretabilidade #tema/avaliacao #tema/probing #tema/honestidade |
 | [Cited but Not Consulted: A Counterfactual Audit of Legal Chain-of-Thought Faithfulness](../Papers/raciocinio/2610.12361-cited-but-not-consulted-a-counterfactual-audit-of-legal.md) | 2026 | analise | 0 | #tema/cot #tema/raciocinio #tema/honestidade #tema/monitoramento #tema/prompt-injection |
+| [TruthfulQA: Measuring How Models Mimic Human Falsehoods](../Papers/avaliacao/2109.07958-truthfulqa-measuring-how-models-mimic-human-falsehoods.md) | 2021 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/alinhamento #tema/honestidade #tema/vies |
 | [MechELK: A Mechanistic Interpretability Framework for Eliciting Latent Knowledge in Large Language Models](../Papers/interpretabilidade/2605.28825-mechelk-a-mechanistic-interpretability-framework-for.md) | 2026 | metodo | 0 | #tema/interpretabilidade #tema/sae #tema/probing #tema/honestidade #tema/seguranca |
 
-## Posts (6)
+## Posts (7)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [EcoHuman-1 e EcoSlop-9B disputam detecção de texto humano](../Posts/X/2026-12-19-ecohuman-1-e-ecoslop-9b-disputam-deteccao-de-texto.md) | @KarstenPalmer | X | 2026-12-19 |
 | [Juiz de qualidade que avalia explicações do modelo faz monitores falharem, sugere paper](../Posts/X/2026-12-18-juiz-de-qualidade-que-avalia-explicacoes-do-modelo.md) | @OwainEvans_UK | X | 2026-12-18 |
 | [Pedido de exemplos: papers aceitos em conferências de topo gerados por IA](../Posts/Reddit/2026-12-14-pedido-de-exemplos-papers-aceitos-em-conferencias.md) | u/strammerrammer | Reddit | 2026-12-14 |
 | [Anthropic nega sabotagem secreta do Claude, mas admite ter escondido limites do modelo](../Posts/Reddit/2026-11-28-anthropic-nega-sabotagem-secreta-do-claude-mas.md) | u/ross2000 | Reddit | 2026-11-28 |

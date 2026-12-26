@@ -3,7 +3,7 @@ tags: [mapa, area/pretreino-e-dados]
 ---
 # Pré-treino, dados e escala
 
-[Início](../README.md) · 153 papers · 9 posts · [catálogo com mais 45 papers](../Catalogo/pretreino-e-dados.md)
+[Início](../README.md) · 153 papers · 16 posts · [catálogo com mais 45 papers](../Catalogo/pretreino-e-dados.md)
 
 ## Panorama
 
@@ -330,10 +330,17 @@ A interação entre mistura de dados e otimizador quase não é tratada, exceto 
 | [NousResearch/Hermes-3-Dataset](https://huggingface.co/datasets/NousResearch/Hermes-3-Dataset) | Dataset de texto em formato JSON, com licença Apache-2.0, publicado pela Nous Research. A entrada não traz descrição do conteúdo. | 315 | #tema/dados #tema/instrucao |
 | [laion/OIG](https://huggingface.co/datasets/laion/OIG) | Open Instruction Generalist Dataset, uma tentativa da LAION de criar um grande dataset de instruções de qualidade média, junto de um menor e mais alto nível (OIG-small-chip2). Os dados vêm em JSONL com campo text contendo pares humano/bot. Licença Apache-2.0. | 312 | #tema/instrucao #tema/dados |
 
-## Posts (9)
+## Posts (16)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [H-Net lê bytes crus e aprende onde cortar sem tokenizer](../Posts/X/2026-12-25-h-net-le-bytes-crus-e-aprende-onde-cortar-sem.md) | @GaoDalie_AI | X | 2026-12-25 |
+| [Dataset aberto reúne 10.051 traces verificadas para small models](../Posts/X/2026-12-25-dataset-aberto-reune-10-051-traces-verificadas-para.md) | @NFT_Chen | X | 2026-12-25 |
+| [Prime Intellect publica relatório técnico do INTELLECT-4](../Posts/X/2026-12-24-prime-intellect-publica-relatorio-tecnico-do.md) | @PrimeIntellect | X | 2026-12-24 |
+| [Resposta associa compressão ótima de tokens ao escalonamento de compute](../Posts/X/2026-12-21-resposta-associa-compressao-otima-de-tokens-ao.md) | @aliteracy | X | 2026-12-21 |
+| [Pré-treino com brackets economiza 21B de tokens em modelo de 3B](../Posts/X/2026-12-20-pre-treino-com-brackets-economiza-21b-de-tokens-em.md) | @joelniklaus | X | 2026-12-20 |
+| [Estudo da Meta sugere modelo de 1,28B em bytes superando tokens](../Posts/X/2026-12-19-estudo-da-meta-sugere-modelo-de-1-28b-em-bytes.md) | @CrazyShyyt | X | 2026-12-19 |
+| [Biblioteca indexa 118 especificações de pré-treino em 27 categorias](../Posts/X/2026-12-19-biblioteca-indexa-118-especificacoes-de-pre-treino.md) | @wthagi | X | 2026-12-19 |
 | [Livro do time de pós-treino da Hugging Face cobre o pipeline de treinar um LLM](../Posts/Reddit/2026-12-15-livro-do-time-de-pos-treino-da-hugging-face-cobre-o.md) | u/lewtun | Reddit | 2026-12-15 |
 | [SWE-PreTrain: modelo de 22,8M treinado só em traces de agentes](../Posts/X/2026-12-07-swe-pretrain-modelo-de-22-8m-treinado-so-em-traces.md) | @wenhaocha1 | X | 2026-12-07 |
 | [Stepzero: laboratório local de treino de LLMs com lições interativas](../Posts/Reddit/2026-12-05-stepzero-laboratorio-local-de-treino-de-llms-com.md) | u/Objective-Pair8231 | Reddit | 2026-12-05 |

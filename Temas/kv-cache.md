@@ -177,10 +177,26 @@ O KV cache guarda as chaves e os valores já calculados em cada camada de atenç
 - [LLM Compressor](https://github.com/vllm-project/llm-compressor): Conjunto de algoritmos de quantização e transformações para pesos, ativações, KV cache e atenção. A página destaca novos podadores de especialistas (HOPE, AIMER e RAZOR) e suporte ampliado a quantização de camadas de predição multi-token.
 - [ZeroGrep (site oficial)](https://yigitkucuk.com/zerogrep/): Página oficial do ZeroGrep, que se apresenta como servidor MCP open-source que congela repositório, dependências e histórico do git em um prefixo byte-estável e anexa edições como diffs, com 99.99% de acerto de cache. A página lista 16 ferramentas MCP, instalação via uvx com SUBQ_API_KEY e resultados como 90.0% High F0.5 no GitHub ReviewBench, 87.4% de F1 micro no VulnBench 2.0 e 45.8% menos tokens em 13 tarefas exaustivas no A/B com Claude Opus 5.5.
 
-## Posts (22)
+## Posts (38)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [DiffuMamba-H-8B reduz pico de GPU e dobra throughput](../Posts/X/2026-12-25-diffumamba-h-8b-reduz-pico-de-gpu-e-dobra-throughput.md) | @VaibhavS_16 | X | 2026-12-25 |
+| [MoKV dá memória externa dinâmica sem alongar o prompt](../Posts/X/2026-12-25-mokv-da-memoria-externa-dinamica-sem-alongar-o.md) | @yorori_yoroxi | X | 2026-12-25 |
+| [StrideKV busca o KV cache a cada dois passos e ganha 66% de vazão](../Posts/X/2026-12-25-stridekv-busca-o-kv-cache-a-cada-dois-passos-e.md) | @crazyMLguy | X | 2026-12-25 |
+| [Checagem independente desmonta claim viral de KV de 7 MB para 4M tokens](../Posts/X/2026-12-25-checagem-independente-desmonta-claim-viral-de-kv-de.md) | @iAmHenryMascot | X | 2026-12-25 |
+| [MFlashKV gera até 9,2× mais rápido com RTX 5090 e NVMe](../Posts/X/2026-12-25-mflashkv-gera-ate-9-2-mais-rapido-com-rtx-5090-e.md) | @saladday | X | 2026-12-25 |
+| [Proteger a camada KV de maior erro não é a melhor escolha](../Posts/X/2026-12-25-proteger-a-camada-kv-de-maior-erro-nao-e-a-melhor.md) | @i_mranjan | X | 2026-12-25 |
+| [Razão áurea reduz erro de KV cache em 1.073× em 7B](../Posts/X/2026-12-25-razao-aurea-reduz-erro-de-kv-cache-em-1-073-em-7b.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [Autor relata 4,2M de tokens em memória fixa abaixo de 12 MB](../Posts/X/2026-12-25-autor-relata-4-2m-de-tokens-em-memoria-fixa-abaixo.md) | @RealAntonShur | X | 2026-12-25 |
+| [Neutrino-2 comprime Inkling-2-Mini 11× para 4,8 GB](../Posts/X/2026-12-25-neutrino-2-comprime-inkling-2-mini-11-para-4-8-gb.md) | @paperswithcodee | X | 2026-12-25 |
+| [Qwenling usa sidecar MES-KV de 10,8 MB para contexto O(1)](../Posts/X/2026-12-24-qwenling-usa-sidecar-mes-kv-de-10-8-mb-para.md) | @mikan_919_main | X | 2026-12-24 |
+| [Neutrino-2 comprime modelo looped de 26,4B para 4,8 GB](../Posts/X/2026-12-24-neutrino-2-comprime-modelo-looped-de-26-4b-para-4-8.md) | @fermion_ai | X | 2026-12-24 |
+| [Memor usa Scene Memory compacta (1/16 do KV cache) e decoders flexíveis](../Posts/X/2026-12-22-memor-usa-scene-memory-compacta-1-16-do-kv-cache-e.md) | @YuchenZhan54250 | X | 2026-12-22 |
+| [Paper da Meta dá atenção bidireacional a LLM preservando KV cache](../Posts/X/2026-12-20-paper-da-meta-da-atencao-bidireacional-a-llm.md) | @TheAITimeline | X | 2026-12-20 |
+| [Alocador Jenga recupera até 4,92× de vazão em H100](../Posts/X/2026-12-20-alocador-jenga-recupera-ate-4-92-de-vazao-em-h100.md) | @heman10x | X | 2026-12-20 |
+| [NeuralSplice coordena engines de inferência sem forks](../Posts/X/2026-12-20-neuralsplice-coordena-engines-de-inferencia-sem.md) | @AgentSparko | X | 2026-12-20 |
+| [Manter últimos 128 tokens em BF16 reduz perda do KV em 2 bits](../Posts/X/2026-12-20-manter-ultimos-128-tokens-em-bf16-reduz-perda-do-kv.md) | @KurodaTech | X | 2026-12-20 |
 | [Diferença entre LLMs autorregressivos e LLMs de difusão](../Posts/X/2026-12-18-diferenca-entre-llms-autorregressivos-e-llms-de.md) | @akshay_pachaar | X | 2026-12-18 |
 | [QVAC Grid diz superar SGLang e vLLM em GPUs H100 e B300](../Posts/X/2026-12-18-qvac-grid-diz-superar-sglang-e-vllm-em-gpus-h100-e.md) | @qvac | X | 2026-12-18 |
 | [OXIL: autor relata modelo de 95B a 61 tok/s em MacBook de 2021](../Posts/X/2026-12-18-oxil-autor-relata-modelo-de-95b-a-61-tok-s-em.md) | @zach0028_ | X | 2026-12-18 |

@@ -129,10 +129,15 @@ Teoria, em aprendizado de máquina, é o conjunto de modelos formais que explica
 - [jsmy-CTH/why-jepa-can-fail (GitHub, provas em Lean 4)](https://github.com/jsmy-CTH/why-jepa-can-fail): Repositório do artigo Why JEPA and LeJEPA Can Fail at Every Global Optimum, de Tianhao Chen (PearsEVO), com provas em Lean 4 e verificações numéricas reproduzíveis. O README afirma que, num processo estacionário finito, a observação completa dá 99% de acurácia numa tarefa, mas cada minimizador global de dois objetivos especificados dá apenas 1%, pois prever o alvo recompensa manter o atributo mais persistente.
 - [Mathematics for Machine Learning](https://mml-book.github.io/): Página companheira do livro Mathematics for Machine Learning, publicado pela Cambridge University Press. Reúne a matemática necessária para aprendizado de máquina, com o livro disponível também no GitHub.
 
-## Posts (12)
+## Posts (17)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Gated and Higher-Rank Delta Learning generaliza atualizações residuais](../Posts/X/2026-12-25-gated-and-higher-rank-delta-learning-generaliza.md) | @yifanzhang_ | X | 2026-12-25 |
+| [Polyphase Looped Language Models treina loops com mais estabilidade](../Posts/X/2026-12-25-polyphase-looped-language-models-treina-loops-com.md) | @zekunwang28 | X | 2026-12-25 |
+| [Quantização com grade espiral girada supera NF4 e INT4](../Posts/X/2026-12-25-quantizacao-com-grade-espiral-girada-supera-nf4-e.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [Autor publica 158 páginas de matemática contra JEPA como base única](../Posts/X/2026-12-22-autor-publica-158-paginas-de-matematica-contra-jepa.md) | @SteinsCTH | X | 2026-12-22 |
+| [Resposta associa compressão ótima de tokens ao escalonamento de compute](../Posts/X/2026-12-21-resposta-associa-compressao-otima-de-tokens-ao.md) | @aliteracy | X | 2026-12-21 |
 | [Percy Liang: amostrar de um LLM é o mesmo que gerar de forma determinística](../Posts/X/2026-12-18-percy-liang-amostrar-de-um-llm-e-o-mesmo-que-gerar.md) | @percyliang | X | 2026-12-18 |
 | [Paper prova em Lean 4 que JEPA e LeJEPA colapsam para 1% de acurácia em todo ótimo global](../Posts/X/2026-12-18-paper-prova-em-lean-4-que-jepa-e-lejepa-colapsam.md) | @superalesha | X | 2026-12-18 |
 | [The Platonic Manifold: física recupera o mapa de significado dos LLMs](../Posts/X/2026-12-18-the-platonic-manifold-fisica-recupera-o-mapa-de.md) | @whyarethis | X | 2026-12-18 |

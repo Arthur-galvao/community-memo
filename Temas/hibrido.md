@@ -45,10 +45,14 @@ Uma arquitetura híbrida alterna camadas recorrentes ou de espaço de estados co
 - [FutureMLS-Lab/FlashStates (repositório)](https://github.com/FutureMLS-Lab/FlashStates): Repositório do FlashStates, projeto para desbloquear gestão flexível de estados híbridos em inferência de LLMs para agentes, sob licença Apache 2.0. A descrição e o README associam o código a atenção linear, Mamba, CUDA e modelos como GLM, Kimi e Qwen, e apontam para o site flashstates.ai e para o paper na alphaXiv.
 - [Nemotron-Labs Cascade-3-30B-A3B (model card)](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B): Model card do Nemotron-Labs Cascade-3-30B-A3B no Hugging Face, sob licença OpenMDW 1.1 e pós-treinado a partir do NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16. O cartão lista arquitetura híbrida de 52 camadas (23 Mamba, 23 MoE e 6 de atenção), 128 especialistas roteados com 6 selecionados por token, limite de contexto de 1,048.576 tokens, benchmarks da própria NVIDIA e receita de serving com vLLM.
 
-## Posts (3)
+## Posts (7)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [DiffuMamba-H-8B reduz pico de GPU e dobra throughput](../Posts/X/2026-12-25-diffumamba-h-8b-reduz-pico-de-gpu-e-dobra-throughput.md) | @VaibhavS_16 | X | 2026-12-25 |
+| [Meta compara expansões do residual stream e propõe ESC](../Posts/X/2026-12-24-meta-compara-expansoes-do-residual-stream-e-propoe.md) | @paperswithcodee | X | 2026-12-24 |
+| [Autor aposta em looped transformers como próxima mudança de infra](../Posts/X/2026-12-22-autor-aposta-em-looped-transformers-como-proxima.md) | @eray_baydemir | X | 2026-12-22 |
+| [NemoSand transplanta Engram ao Mistral 5 Nano sem novo treino](../Posts/X/2026-12-21-nemosand-transplanta-engram-ao-mistral-5-nano-sem.md) | @rna4219 | X | 2026-12-21 |
 | [Liquid AI apresenta ParaTTT para acelerar modelos recorrentes](../Posts/X/2026-12-18-liquid-ai-apresenta-parattt-para-acelerar-modelos.md) | @liquidai | X | 2026-12-18 |
 | [Elie Bakouch disseca arquitetura do Mistral 5: atenção híbrida e MoE](../Posts/X/2026-12-17-elie-bakouch-disseca-arquitetura-do-mistral-5.md) | @eliebakouch | X | 2026-12-17 |
 | [OpenNeon: projeto aberto tenta reproduzir a arquitetura do Gemini 4 Neon](../Posts/X/2026-12-16-openneon-projeto-aberto-tenta-reproduzir-a.md) | @KyeGomezB | X | 2026-12-16 |

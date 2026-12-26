@@ -141,10 +141,15 @@ A GPU é um acelerador com muitos núcleos simples e memória de alta largura de
 - [Transformers documentation: Quantization overview](https://huggingface.co/docs/transformers/main/en/quantization/overview): Visão geral da quantização no Transformers: pesos e às vezes ativações guardados em menos bits para reduzir memória. A página descreve mais de 20 métodos integrados via from_pretrained() e a diferença entre quantizar ao carregar e carregar um checkpoint já quantizado.
 - [Liger Kernel: Efficient Triton Kernels for LLM Training](https://github.com/linkedin/Liger-Kernel): Coleção de kernels Triton para treino de LLMs que aumenta a vazão em 20% e reduz a memória em 60%, com RMSNorm, RoPE, SwiGLU e CrossEntropy compatíveis com Hugging Face. Os kernels de pós-treino poupam até 80% de memória em DPO, ORPO, CPO, KTO, GRPO e variantes. Funciona com Flash Attention, FSDP e DeepSpeed.
 
-## Posts (28)
+## Posts (34)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Chip Elberta projeta 1.408 tok/s a 25W para 32 agentes](../Posts/X/2026-12-25-chip-elberta-projeta-1-408-tok-s-a-25w-para-32.md) | @crazyMLguy | X | 2026-12-25 |
+| [MFlashKV gera até 9,2× mais rápido com RTX 5090 e NVMe](../Posts/X/2026-12-25-mflashkv-gera-ate-9-2-mais-rapido-com-rtx-5090-e.md) | @saladday | X | 2026-12-25 |
+| [Razão áurea reduz erro de KV cache em 1.073× em 7B](../Posts/X/2026-12-25-razao-aurea-reduz-erro-de-kv-cache-em-1-073-em-7b.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [NVIDIA abre PhysicsNeMo para simulações científicas aceleradas](../Posts/X/2026-12-20-nvidia-abre-physicsnemo-para-simulacoes-cientificas.md) | @CrazyShyyt | X | 2026-12-20 |
+| [Alocador Jenga recupera até 4,92× de vazão em H100](../Posts/X/2026-12-20-alocador-jenga-recupera-ate-4-92-de-vazao-em-h100.md) | @heman10x | X | 2026-12-20 |
 | [llama.cpp integra MTP do Mistral 5 Nano e Flash ao GGUF principal](../Posts/X/2026-12-19-llama-cpp-integra-mtp-do-mistral-5-nano-e-flash-ao.md) | @plotarmordev | X | 2026-12-19 |
 | [Muse Glimmer 1.5: teste local em Mac mini M5 Pro mostra contexto de 1M](../Posts/X/2026-12-19-muse-glimmer-1-5-teste-local-em-mac-mini-m5-pro.md) | @pratikg | X | 2026-12-19 |
 | [Kernels CUDA próprios levam modelo de 95B a 108 tok/s em uma RTX 3090](../Posts/X/2026-12-18-kernels-cuda-proprios-levam-modelo-de-95b-a-108-tok.md) | @superalesha | X | 2026-12-18 |
@@ -173,3 +178,4 @@ A GPU é um acelerador com muitos núcleos simples e memória de alta largura de
 | [PhiloLM: modelo de 112M treinado do zero só com textos de filosofia](../Posts/Reddit/2026-11-21-philolm-modelo-de-112m-treinado-do-zero-so-com.md) | u/antcroca159 | Reddit | 2026-11-21 |
 | [Thread apresenta cinco inference engines usados para servir LLMs](../Posts/X/2026-11-02-thread-apresenta-cinco-inference-engines-usados.md) | @goyalshaliniuk | X | 2026-11-02 |
 | [uzu roda Qwen3.5 9B a 92 tok/s no M5, 4x acima do llama.cpp](../Posts/X/2026-10-27-uzu-roda-qwen3-5-9b-a-92-tok-s-no-m5-4x-acima-do.md) | @_avichawla | X | 2026-10-27 |
+| [Bend 2 usa checagem de provas para bloquear erros de IA](../Posts/X/2026-09-17-bend-2-usa-checagem-de-provas-para-bloquear-erros.md) | @VictorTaelin | X | 2026-09-17 |

@@ -5,11 +5,11 @@ tags: [tema/alucinacao]
 
 Alucinação é a geração de conteúdo plausível, mas falso ou sem sustentação na evidência disponível. O modelo preenche lacunas com texto coerente em vez de admitir que não sabe. Penalizar toda incerteza reduz respostas úteis, enquanto incentivar cobertura demais aumenta as invenções, o que exige verificação e mecanismos de abstenção.
 
-**Temas vizinhos:** [Avaliação (evaluation)](avaliacao.md), [Multimodal](multimodal.md), [Abstenção (abstention)](abstencao.md), [Visão computacional (vision)](visao.md), [Calibração](calibracao.md), [Dados](dados.md)
+**Temas vizinhos:** [Avaliação (evaluation)](avaliacao.md), [Multimodal](multimodal.md), [Abstenção (abstention)](abstencao.md), [Visão computacional (vision)](visao.md), [Benchmark](benchmark.md), [Calibração](calibracao.md)
 
 [Início](../README.md)
 
-## Papers (45)
+## Papers (47)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -49,6 +49,8 @@ Alucinação é a geração de conteúdo plausível, mas falso ou sem sustentaç
 | [Confidently Wrong, Silently So: Auditing Undetectable Failures of a Deployed On-Device Language Model](../Papers/modelos-pequenos-e-local/2608.23663-confidently-wrong-silently-so-auditing-undetectable.md) | 2026 | analise | 1 | #tema/calibracao #tema/on-device #tema/alucinacao #tema/seguranca #tema/avaliacao #tema/abstencao |
 | [From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation](../Papers/memoria-rag-contexto/2612.07324-from-rags-to-rich-responses-enhancing-llm-reliability.md) | 2026 | analise | 1 | #tema/rag #tema/avaliacao #tema/alucinacao #tema/reproducibilidade |
 | [Gorilla: Large Language Model Connected with Massive APIs](../Papers/agentes/2305.15334-gorilla-large-language-model-connected-with-massive-apis.md) | 2023 | modelo |  | #tema/ferramentas #tema/agentes #tema/rag #tema/alucinacao |
+| [RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation](../Papers/avaliacao/2612.23642-relgraph-judge-verifying-inter-claim-relations-for-long.md) | 2026 | metodo | 0 | #tema/avaliacao #tema/juiz-llm #tema/alucinacao #tema/grafo #tema/verificacao |
+| [VL-RewardBench: A Challenging Benchmark for Vision-Language Generative Reward Models](../Papers/avaliacao/2411.17451-vl-rewardbench-a-challenging-benchmark-for-vision-language.md) | 2024 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/recompensa #tema/multimodal #tema/alucinacao |
 | [Beyond Transcription: Mechanistic Interpretability in ASR](../Papers/interpretabilidade/2508.15882-beyond-transcription-mechanistic-interpretability-in-asr.md) | 2025 | analise |  | #tema/interpretabilidade #tema/audio #tema/voz #tema/probing #tema/alucinacao |
 | [RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models](../Papers/seguranca-e-honestidade/2401.00396-ragtruth-a-hallucination-corpus-for-developing-trustworthy.md) | 2023 | dataset |  | #tema/alucinacao #tema/rag #tema/avaliacao #tema/dados #tema/benchmark |
 | [Hallucination is Inevitable: An Innate Limitation of Large Language Models](../Papers/seguranca-e-honestidade/2401.11817-hallucination-is-inevitable-an-innate-limitation-of-large.md) | 2024 | teoria |  | #tema/alucinacao #tema/teoria #tema/seguranca |
@@ -59,14 +61,16 @@ Alucinação é a geração de conteúdo plausível, mas falso ou sem sustentaç
 | [Will It Still Be True Tomorrow? Multilingual Evergreen Question Classification to Improve Trustworthy QA](../Papers/portugues-e-multilingue/2505.21115-will-it-still-be-true-tomorrow-multilingual-evergreen.md) | 2025 | dataset |  | #tema/avaliacao #tema/alucinacao #tema/multilingue #tema/benchmark #tema/dados |
 | [When Models Lie, We Learn: Multilingual Span-Level Hallucination Detection with PsiloQA](../Papers/portugues-e-multilingue/2510.04849-when-models-lie-we-learn-multilingual-span-level.md) | 2025 | dataset |  | #tema/alucinacao #tema/multilingue #tema/avaliacao #tema/dados #tema/benchmark |
 
-## Recursos, repositórios e datasets (1)
+## Recursos, repositórios e datasets (2)
 
 - [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2): A IBM atualiza o Granite Switch 4.1.2 com um adaptador Decision retreinado que sobe a pontuação no Jev Decision Index de 53.8 para 67.6 no modelo de 30B e de 48.2 para 64.4 no de 8B. O post também apresenta funções de agente, como clarificação de consulta e detecção de alucinação, expostas como servidor MCP para uso por modelos fechados.
+- [Hallucination Leaderboard (Vectara)](https://github.com/vectara/hallucination-leaderboard): Leaderboard público de alucinações calculado com o modelo de avaliação HHEM da Vectara, medindo com que frequência um LLM alucina ao resumir documentos. A tabela traz taxa de alucinação, consistência factual, taxa de resposta e tamanho médio do resumo por modelo.
 
-## Posts (5)
+## Posts (6)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Checagem independente desmonta claim viral de KV de 7 MB para 4M tokens](../Posts/X/2026-12-25-checagem-independente-desmonta-claim-viral-de-kv-de.md) | @iAmHenryMascot | X | 2026-12-25 |
 | [Thread afirma que paper prova ser impossível corrigir alucinações de IA](../Posts/X/2026-12-16-thread-afirma-que-paper-prova-ser-impossivel.md) | @CrazyShyyt | X | 2026-12-16 |
 | [Explicação: por que LLMs alucinam, com um caso do Claude atribuindo paper errado](../Posts/X/2026-12-12-explicacao-por-que-llms-alucinam-com-um-caso-do.md) | @bamitav | X | 2026-12-12 |
 | [arXiv anuncia banimento de 1 ano por erros de LLM não verificados](../Posts/Reddit/2026-05-15-arxiv-anuncia-banimento-de-1-ano-por-erros-de-llm.md) | u/Nunki08 | Reddit | 2026-05-15 |

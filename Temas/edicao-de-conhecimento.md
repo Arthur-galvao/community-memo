@@ -21,3 +21,9 @@ Edição de conhecimento é a alteração pontual de fatos armazenados nos pesos
 | [Scaling Laws for Hypernetwork-Based Knowledge Injection in Large Language Models](../Papers/pretreino-e-dados/2607.19604-scaling-laws-for-hypernetwork-based-knowledge-injection-in.md) | 2026 | metodo | 3 | #tema/edicao-de-conhecimento #tema/lora #tema/peft #tema/escala |
 | [Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs](../Papers/interpretabilidade/2611.35253-understanding-sparse-autoencoder-dictionary-size-for.md) | 2026 | analise | 0 | #tema/sae #tema/esquecimento #tema/interpretabilidade #tema/avaliacao #tema/edicao-de-conhecimento |
 | [Knowledge Circuits for Knowledge Manipulation in Large Language Models](../Papers/interpretabilidade/2612.09775-knowledge-circuits-for-knowledge-manipulation-in-large.md) | 2026 | metodo | 0 | #tema/edicao-de-conhecimento #tema/circuitos #tema/interpretabilidade #tema/continual |
+
+## Posts (1)
+
+| Post | Autor | Rede | Data |
+|---|---|---|---|
+| [Sondas causais revelam dois mecanismos por trás do mesmo ganho](../Posts/X/2026-12-20-sondas-causais-revelam-dois-mecanismos-por-tras-do.md) | @gurtej__gill_ | X | 2026-12-20 |

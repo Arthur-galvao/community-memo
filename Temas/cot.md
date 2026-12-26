@@ -9,7 +9,7 @@ A cadeia de raciocínio pede ao modelo que explicite passos intermediários ante
 
 [Início](../README.md)
 
-## Papers (192)
+## Papers (194)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -200,6 +200,8 @@ A cadeia de raciocínio pede ao modelo que explicite passos intermediários ante
 | [Novelty-based Tree-of-Thought Search for LLM Reasoning and Planning](../Papers/agentes/2605.06040-novelty-based-tree-of-thought-search-for-llm-reasoning-and.md) | 2026 | metodo |  | #tema/raciocinio #tema/busca #tema/cot #tema/orcamento-de-raciocinio |
 | [PAL: Program-aided Language Models](../Papers/agentes/2211.10435-pal-program-aided-language-models.md) | 2022 | metodo |  | #tema/raciocinio #tema/cot #tema/codigo #tema/matematica |
 | [RAFT: Adapting Language Model to Domain Specific RAG](../Papers/memoria-rag-contexto/2403.10131-raft-adapting-language-model-to-domain-specific-rag.md) | 2024 | metodo |  | #tema/rag #tema/cot #tema/instrucao |
+| [G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment](../Papers/avaliacao/2303.16634-g-eval-nlg-evaluation-using-gpt-4-with-better-human.md) | 2023 | metodo |  | #tema/avaliacao #tema/juiz-llm #tema/cot #tema/estatistica |
+| [MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark](../Papers/avaliacao/2406.01574-mmlu-pro-a-more-robust-and-challenging-multi-task-language.md) | 2024 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/raciocinio #tema/cot |
 | [MA-LoT: Model-Collaboration Lean-based Long Chain-of-Thought Reasoning enhances Formal Theorem Proving](../Papers/matematica-e-ciencia/2503.03205-ma-lot-model-collaboration-lean-based-long-chain-of-thought.md) | 2025 | metodo |  | #tema/cot #tema/raciocinio #tema/prova-formal #tema/lean #tema/autocorrecao |
 | [Reasoning Vectors: Transferring Chain-of-Thought Capabilities via Task Arithmetic](../Papers/ajuste-fino-e-fusao/2509.01363-reasoning-vectors-transferring-chain-of-thought.md) | 2025 | metodo |  | #tema/raciocinio #tema/fusao #tema/grpo #tema/rl #tema/cot |
 | [Does CoT-Pass@k Really Check the CoT? A Multilingual Mathematical Audit](../Papers/portugues-e-multilingue/2609.32622-does-cot-pass-k-really-check-the-cot-a-multilingual.md) | 2026 | analise | 0 | #tema/avaliacao #tema/juiz-llm #tema/raciocinio #tema/cot #tema/multilingue #tema/matematica |
@@ -234,10 +236,11 @@ A cadeia de raciocínio pede ao modelo que explicite passos intermediários ante
 - [project-numina/NuminaMath-CoT](https://huggingface.co/datasets/project-numina/NuminaMath-CoT): Dataset com aproximadamente 860 mil problemas de matemática, cada solução formatada como chain of thought. As fontes vão de exercícios do ensino médio chinês a olimpíadas dos EUA e internacionais, coletadas de PDFs de provas e fóruns e processadas com OCR e segmentação.
 - [Chain-of-Thought Hub](https://github.com/FranxYao/chain-of-thought-hub): Conjunto de avaliações da capacidade de raciocínio de LLMs em benchmarks como GSM8K, MATH e BIG-Bench Hard, com o objetivo de comparar modelos maiores e menores.
 
-## Posts (5)
+## Posts (6)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Modelo usa apenas seis tokens latentes para resolver problemas de matemática](../Posts/X/2026-12-25-modelo-usa-apenas-seis-tokens-latentes-para.md) | @0xpipimd | X | 2026-12-25 |
 | [Discussão: Transformers não têm recorrência de memória latente entre camadas](../Posts/Reddit/2026-12-16-discussao-transformers-nao-tem-recorrencia-de.md) | u/Typical-Scene-5794 | Reddit | 2026-12-16 |
 | [Estudo: LLMs exploram cada vez menos o espaço de soluções conforme o CoT cresce](../Posts/X/2026-12-14-estudo-llms-exploram-cada-vez-menos-o-espaco-de.md) | @aviral_kumar2 | X | 2026-12-14 |
 | [Dá para paralelizar a geração de raciocínio de forma controlada pelo LLM?](../Posts/X/2026-12-09-da-para-paralelizar-a-geracao-de-raciocinio-de.md) | @krismicinski | X | 2026-12-09 |

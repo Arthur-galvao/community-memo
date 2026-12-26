@@ -111,10 +111,14 @@ Na decodificação especulativa, um modelo menor propõe vários tokens e o mode
 - [DFly2-QSA para Qwen4-35B-A3B (model card)](https://huggingface.co/aktor-lab/DFly2-QSA-Qwen4-35B-A3B-FITQ-6bpw): Model card do DFly2-QSA, rascunho especulativo block-parallel de 381,72M de parâmetros e zero KV histórico para Qwen4-35B-A3B, treinado do zero em uma NVIDIA B200. A página informa sustentar 3,6211 tokens aceitos por bloco em contexto de 128K e traz os pesos em FITQ de 6,00 bpw sob licença Apache 2.0.
 - [itsthecsguy/loopy (repositório)](https://github.com/itsthecsguy/loopy): Repositório do loopy, motor de inferência LLM self-hosted escrito em Rust, CUDA e Metal. O README diz que ele roda modelos GGUF localmente em Macs Apple Silicon ou máquinas Linux com GPU NVIDIA, com chat em terminal ou navegador e API compatível com clientes OpenAI e Anthropic. O projeto é licenciado sob MIT ou Apache 2.0.
 
-## Posts (17)
+## Posts (22)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Chip Elberta projeta 1.408 tok/s a 25W para 32 agentes](../Posts/X/2026-12-25-chip-elberta-projeta-1-408-tok-s-a-25w-para-32.md) | @crazyMLguy | X | 2026-12-25 |
+| [FloMoT usa difusão contínua sem verificação autorregressiva](../Posts/X/2026-12-25-flomot-usa-difusao-continua-sem-verificacao.md) | @xxxdemo9 | X | 2026-12-25 |
+| [Paper sobre Loop Transformer combina loops paralelos e decodificação especulativa](../Posts/X/2026-12-24-paper-sobre-loop-transformer-combina-loops.md) | @rosinality | X | 2026-12-24 |
+| [Zero Entropy Speculative Decoding acelera decode sem mudar distribuição](../Posts/X/2026-12-22-zero-entropy-speculative-decoding-acelera-decode.md) | @TheAITimeline | X | 2026-12-22 |
 | [llama.cpp integra MTP do Mistral 5 Nano e Flash ao GGUF principal](../Posts/X/2026-12-19-llama-cpp-integra-mtp-do-mistral-5-nano-e-flash-ao.md) | @plotarmordev | X | 2026-12-19 |
 | [Muse Glimmer 1.5: teste local em Mac mini M5 Pro mostra contexto de 1M](../Posts/X/2026-12-19-muse-glimmer-1-5-teste-local-em-mac-mini-m5-pro.md) | @pratikg | X | 2026-12-19 |
 | [Percy Liang: amostrar de um LLM é o mesmo que gerar de forma determinística](../Posts/X/2026-12-18-percy-liang-amostrar-de-um-llm-e-o-mesmo-que-gerar.md) | @percyliang | X | 2026-12-18 |
@@ -124,6 +128,7 @@ Na decodificação especulativa, um modelo menor propõe vários tokens e o mode
 | [Decodificação especulativa do Qwen4 pode cortar o desempenho em duas RTX 3060](../Posts/X/2026-12-16-decodificacao-especulativa-do-qwen4-pode-cortar-o.md) | @Oluwaphilemon1 | X | 2026-12-16 |
 | [Usando o próprio modelo como drafter com LoRA](../Posts/X/2026-12-15-usando-o-proprio-modelo-como-drafter-com-lora.md) | @PavloMolchanov | X | 2026-12-15 |
 | [GGUF de draft model Qwen3.8-27B-Kapitsa para decodificação especulativa no llama.cpp](../Posts/X/2026-12-15-gguf-de-draft-model-qwen3-8-27b-kapitsa-para.md) | @HuggingModels | X | 2026-12-15 |
+| [LoopMax acelera Looped Transformers em média 9,9×](../Posts/X/2026-12-15-loopmax-acelera-looped-transformers-em-media-9-9.md) | @TheAITimeline | X | 2026-12-15 |
 | [oMLX corta em cerca de 80% a latência de verify e chega a 426 tok/s em Mac](../Posts/X/2026-12-14-omlx-corta-em-cerca-de-80-a-latencia-de-verify-e.md) | @bebuu_ai | X | 2026-12-14 |
 | [loopy: engine de inferência LLM em Rust com APIs OpenAI e Anthropic](../Posts/X/2026-12-14-loopy-engine-de-inferencia-llm-em-rust-com-apis.md) | @thecsguy | X | 2026-12-14 |
 | [Explicação: como a decodificação especulativa acelera a geração de LLMs](../Posts/X/2026-12-13-explicacao-como-a-decodificacao-especulativa.md) | @amitiitbhu | X | 2026-12-13 |

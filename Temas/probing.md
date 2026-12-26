@@ -53,9 +53,11 @@ Sondagem é o treino de classificadores simples sobre representações internas 
 
 - [jacksonjp0311-gif/cortex-artificial-cognition](https://github.com/jacksonjp0311-gif/cortex-artificial-cognition): Bancada local em 3D e harness interativo de interpretabilidade mecanicista para o Qwen4-35B-A3B. Inclui logit lens exato em GGUF, ablação causal de 4 canais e telemetria por camada em streaming SSE.
 
-## Posts (2)
+## Posts (4)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Atenção linear do Qwen3.5 já teria neurônios interpretáveis](../Posts/X/2026-12-24-atencao-linear-do-qwen3-5-ja-teria-neuronios.md) | @treetowntree | X | 2026-12-24 |
+| [Sondas causais revelam dois mecanismos por trás do mesmo ganho](../Posts/X/2026-12-20-sondas-causais-revelam-dois-mecanismos-por-tras-do.md) | @gurtej__gill_ | X | 2026-12-20 |
 | [Platonic Self-Refinement: técnica dobra recall factual usando hidden states](../Posts/X/2026-12-16-platonic-self-refinement-tecnica-dobra-recall.md) | @ludocomito | X | 2026-12-16 |
 | [Princípios para interpretabilidade voltada à descoberta](../Posts/X/2026-12-12-principios-para-interpretabilidade-voltada-a.md) | @ChenhaoTan | X | 2026-12-12 |

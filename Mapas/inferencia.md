@@ -3,7 +3,7 @@ tags: [mapa, area/inferencia]
 ---
 # Inferência e serving
 
-[Início](../README.md) · 158 papers · 70 posts · [catálogo com mais 600 papers](../Catalogo/inferencia.md)
+[Início](../README.md) · 158 papers · 78 posts · [catálogo com mais 600 papers](../Catalogo/inferencia.md)
 
 ## Panorama
 
@@ -281,10 +281,17 @@ A coleção reúne muitos métodos, mas boa parte dos resultados vem de benchmar
 | [aws-samples/sagemaker-custom-project-templates](https://github.com/aws-samples/sagemaker-custom-project-templates) | Repositório em Python sob MIT-0 com orientação sobre SageMaker AI Projects, que ajudam organizações a padronizar ambientes de desenvolvimento e pipelines de CI/CD para cientistas de dados e engenheiros de MLOps. | 241 | MIT-0 | #tema/harness #tema/ferramentas #tema/reproducibilidade |
 | [davide-troiani/moeshift](https://github.com/davide-troiani/moeshift) | Inferência de mistura de especialistas com eficiência de memória e alto desempenho em Apple Silicon. Em C++, licença MIT. | 198 | MIT | #tema/moe #tema/on-device #tema/esparsidade |
 
-## Posts (70)
+## Posts (78)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [StrideKV busca o KV cache a cada dois passos e ganha 66% de vazão](../Posts/X/2026-12-25-stridekv-busca-o-kv-cache-a-cada-dois-passos-e.md) | @crazyMLguy | X | 2026-12-25 |
+| [Chip Elberta projeta 1.408 tok/s a 25W para 32 agentes](../Posts/X/2026-12-25-chip-elberta-projeta-1-408-tok-s-a-25w-para-32.md) | @crazyMLguy | X | 2026-12-25 |
+| [MFlashKV gera até 9,2× mais rápido com RTX 5090 e NVMe](../Posts/X/2026-12-25-mflashkv-gera-ate-9-2-mais-rapido-com-rtx-5090-e.md) | @saladday | X | 2026-12-25 |
+| [Zero Entropy Speculative Decoding acelera decode sem mudar distribuição](../Posts/X/2026-12-22-zero-entropy-speculative-decoding-acelera-decode.md) | @TheAITimeline | X | 2026-12-22 |
+| [Alocador Jenga recupera até 4,92× de vazão em H100](../Posts/X/2026-12-20-alocador-jenga-recupera-ate-4-92-de-vazao-em-h100.md) | @heman10x | X | 2026-12-20 |
+| [NeuralSplice coordena engines de inferência sem forks](../Posts/X/2026-12-20-neuralsplice-coordena-engines-de-inferencia-sem.md) | @AgentSparko | X | 2026-12-20 |
+| [Manter últimos 128 tokens em BF16 reduz perda do KV em 2 bits](../Posts/X/2026-12-20-manter-ultimos-128-tokens-em-bf16-reduz-perda-do-kv.md) | @KurodaTech | X | 2026-12-20 |
 | [llama.cpp integra MTP do Mistral 5 Nano e Flash ao GGUF principal](../Posts/X/2026-12-19-llama-cpp-integra-mtp-do-mistral-5-nano-e-flash-ao.md) | @plotarmordev | X | 2026-12-19 |
 | [Muse Glimmer 1.5: teste local em Mac mini M5 Pro mostra contexto de 1M](../Posts/X/2026-12-19-muse-glimmer-1-5-teste-local-em-mac-mini-m5-pro.md) | @pratikg | X | 2026-12-19 |
 | [Percy Liang: amostrar de um LLM é o mesmo que gerar de forma determinística](../Posts/X/2026-12-18-percy-liang-amostrar-de-um-llm-e-o-mesmo-que-gerar.md) | @percyliang | X | 2026-12-18 |
@@ -312,6 +319,7 @@ A coleção reúne muitos métodos, mas boa parte dos resultados vem de benchmar
 | [Handbook gratuito de 33 páginas sobre KV cache](../Posts/X/2026-12-15-handbook-gratuito-de-33-paginas-sobre-kv-cache.md) | @SCR01111 | X | 2026-12-15 |
 | [Usando o próprio modelo como drafter com LoRA](../Posts/X/2026-12-15-usando-o-proprio-modelo-como-drafter-com-lora.md) | @PavloMolchanov | X | 2026-12-15 |
 | [GGUF de draft model Qwen3.8-27B-Kapitsa para decodificação especulativa no llama.cpp](../Posts/X/2026-12-15-gguf-de-draft-model-qwen3-8-27b-kapitsa-para.md) | @HuggingModels | X | 2026-12-15 |
+| [LoopMax acelera Looped Transformers em média 9,9×](../Posts/X/2026-12-15-loopmax-acelera-looped-transformers-em-media-9-9.md) | @TheAITimeline | X | 2026-12-15 |
 | [oMLX corta em cerca de 80% a latência de verify e chega a 426 tok/s em Mac](../Posts/X/2026-12-14-omlx-corta-em-cerca-de-80-a-latencia-de-verify-e.md) | @bebuu_ai | X | 2026-12-14 |
 | [loopy: engine de inferência LLM em Rust com APIs OpenAI e Anthropic](../Posts/X/2026-12-14-loopy-engine-de-inferencia-llm-em-rust-com-apis.md) | @thecsguy | X | 2026-12-14 |
 | [Explicação: como a decodificação especulativa acelera a geração de LLMs](../Posts/X/2026-12-13-explicacao-como-a-decodificacao-especulativa.md) | @amitiitbhu | X | 2026-12-13 |

@@ -3,7 +3,7 @@ tags: [mapa, area/pos-treino-e-rl]
 ---
 # Pós-treino, RL e alinhamento
 
-[Início](../README.md) · 182 papers · 25 posts · [catálogo com mais 600 papers](../Catalogo/pos-treino-e-rl.md)
+[Início](../README.md) · 182 papers · 31 posts · [catálogo com mais 600 papers](../Catalogo/pos-treino-e-rl.md)
 
 ## Panorama
 
@@ -333,10 +333,16 @@ A avaliação é outro ponto fraco. Muitos ganhos são medidos em benchmarks que
 | [ServiceNow-AI/R1-Distill-SFT](https://huggingface.co/datasets/ServiceNow-AI/R1-Distill-SFT) | Dataset da SLAM lab (ServiceNow) que abre os dados do processo por estágios para apoiar a reprodução aberta do R1, inspirado no Open-R1. Licença CC-BY-NC-SA 4.0. | 324 | #tema/destilacao #tema/raciocinio #tema/dados #tema/instrucao |
 | [mlabonne/orpo-dpo-mix-40k](https://huggingface.co/datasets/mlabonne/orpo-dpo-mix-40k) | Mistura de datasets de preferência em inglês de alta qualidade, montada para treino com ORPO ou DPO, combinando fontes como Capybara-Preferences, distilabel-intel-orca-dpo-pairs e ultrafeedback-binarized-preferences-cleaned. Licença Apache-2.0. | 310 | #tema/dpo #tema/rlhf #tema/dados #tema/alinhamento |
 
-## Posts (25)
+## Posts (31)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Método supera SFT e GRPO quando o modelo falha em todos os rollouts](../Posts/X/2026-12-25-metodo-supera-sft-e-grpo-quando-o-modelo-falha-em.md) | @ShubhamPat1556 | X | 2026-12-25 |
+| [Teste de US$ 48,27 comparou Pedagogical RL com GRPO e DAPO](../Posts/X/2026-12-25-teste-de-us-48-27-comparou-pedagogical-rl-com-grpo.md) | @ethantsliu | X | 2026-12-25 |
+| [Nesterov Policy Optimization estabiliza RL assíncrono sem esquecimento](../Posts/X/2026-12-25-nesterov-policy-optimization-estabiliza-rl.md) | @paperswithcodee | X | 2026-12-25 |
+| [Pedagogical RL usa professor privilegiado para ensinar o próprio LLM](../Posts/X/2026-12-22-pedagogical-rl-usa-professor-privilegiado-para.md) | @souradipchakr18 | X | 2026-12-22 |
+| [Late-start RL reduz geração de rollouts em tarefas agênticas longas](../Posts/X/2026-12-22-late-start-rl-reduz-geracao-de-rollouts-em-tarefas.md) | @ShubhamPat1556 | X | 2026-12-22 |
+| [Paper explica por que RL ajuda modelos de imagem mesmo com dados perfeitos](../Posts/X/2026-12-22-paper-explica-por-que-rl-ajuda-modelos-de-imagem.md) | @nicolasvelezb | X | 2026-12-22 |
 | [Membro da equipe detalha treino do Nemotron-Cascade 3 e promete relatório](../Posts/X/2026-12-19-membro-da-equipe-detalha-treino-do-nemotron-cascade.md) | @wbx_life | X | 2026-12-19 |
 | [Prime Intellect lança INTELLECT-4, pós-treinado do DeepSeek V4 Flash Base](../Posts/X/2026-12-19-prime-intellect-lanca-intellect-4-pos-treinado-do.md) | @samsja19 | X | 2026-12-19 |
 | [Prime Intellect detalha INTELLECT-4: 5M rollouts em 9.5 dias de RL](../Posts/X/2026-12-19-prime-intellect-detalha-intellect-4-5m-rollouts-em.md) | @PrimeIntellect | X | 2026-12-19 |

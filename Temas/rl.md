@@ -307,10 +307,21 @@ O aprendizado por reforço estuda agentes que escolhem ações para maximizar re
 - [Build a Reasoning Model (From Scratch)](https://sebastianraschka.com/books/): Livro que parte de um LLM pré-treinado e implementa técnicas de raciocínio, incluindo escalonamento na inferência, treino por RL e destilação.
 - [TRL (Transformers Reinforcement Learning)](https://huggingface.co/docs/trl): Biblioteca completa para treinar modelos de linguagem com SFT, GRPO, DPO, modelagem de recompensa e outros métodos. Inclui o AsyncGRPOTrainer estável, que desacopla geração e treino com um servidor vLLM. Documenta integrações com PEFT, DeepSpeed, Unsloth e vLLM.
 
-## Posts (35)
+## Posts (46)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Método supera SFT e GRPO quando o modelo falha em todos os rollouts](../Posts/X/2026-12-25-metodo-supera-sft-e-grpo-quando-o-modelo-falha-em.md) | @ShubhamPat1556 | X | 2026-12-25 |
+| [Teste de US$ 48,27 comparou Pedagogical RL com GRPO e DAPO](../Posts/X/2026-12-25-teste-de-us-48-27-comparou-pedagogical-rl-com-grpo.md) | @ethantsliu | X | 2026-12-25 |
+| [Nesterov Policy Optimization estabiliza RL assíncrono sem esquecimento](../Posts/X/2026-12-25-nesterov-policy-optimization-estabiliza-rl.md) | @paperswithcodee | X | 2026-12-25 |
+| [Prime Intellect publica relatório técnico do INTELLECT-4](../Posts/X/2026-12-24-prime-intellect-publica-relatorio-tecnico-do.md) | @PrimeIntellect | X | 2026-12-24 |
+| [SOLO transforma trajetórias offline em RL on-policy para agentes](../Posts/X/2026-12-22-solo-transforma-trajetorias-offline-em-rl-on-policy.md) | @EthanMendes3 | X | 2026-12-22 |
+| [Pedagogical RL usa professor privilegiado para ensinar o próprio LLM](../Posts/X/2026-12-22-pedagogical-rl-usa-professor-privilegiado-para.md) | @souradipchakr18 | X | 2026-12-22 |
+| [Paper SOLO treina agentes LLM com RL on-policy sem simulador](../Posts/X/2026-12-22-paper-solo-treina-agentes-llm-com-rl-on-policy-sem.md) | @arXivBangers | X | 2026-12-22 |
+| [Late-start RL reduz geração de rollouts em tarefas agênticas longas](../Posts/X/2026-12-22-late-start-rl-reduz-geracao-de-rollouts-em-tarefas.md) | @ShubhamPat1556 | X | 2026-12-22 |
+| [Interpretabilidade pode não detectar vieses aprendidos com juízes LLM](../Posts/X/2026-12-22-interpretabilidade-pode-nao-detectar-vieses.md) | @paperswithcodee | X | 2026-12-22 |
+| [Paper explica por que RL ajuda modelos de imagem mesmo com dados perfeitos](../Posts/X/2026-12-22-paper-explica-por-que-rl-ajuda-modelos-de-imagem.md) | @nicolasvelezb | X | 2026-12-22 |
+| [Agentes reescrevem tarefas de RL e mais que dobram ganho no Terminal-Bench](../Posts/X/2026-12-20-agentes-reescrevem-tarefas-de-rl-e-mais-que-dobram.md) | @TheAITimeline | X | 2026-12-20 |
 | [Membro da equipe detalha treino do Nemotron-Cascade 3 e promete relatório](../Posts/X/2026-12-19-membro-da-equipe-detalha-treino-do-nemotron-cascade.md) | @wbx_life | X | 2026-12-19 |
 | [Prime Intellect lança INTELLECT-4, pós-treinado do DeepSeek V4 Flash Base](../Posts/X/2026-12-19-prime-intellect-lanca-intellect-4-pos-treinado-do.md) | @samsja19 | X | 2026-12-19 |
 | [Prime Intellect detalha INTELLECT-4: 5M rollouts em 9.5 dias de RL](../Posts/X/2026-12-19-prime-intellect-detalha-intellect-4-5m-rollouts-em.md) | @PrimeIntellect | X | 2026-12-19 |

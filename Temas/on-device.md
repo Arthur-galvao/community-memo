@@ -142,10 +142,17 @@ A execução on-device acontece localmente, no celular, no notebook ou em um dis
 - [Introducing Dexter-1 0.8B (blog da Steelman Labs)](https://steelmanlabs.com/blog/dexter-1-08b): Post da Steelman Labs que lança o Dexter-1 0.8B, modelo de visão-linguagem-ação com pesos abertos para uso de computador. O texto o descreve como um córtex visual-motor para agentes: recebe uma instrução curta, vê a tela como vídeo e executa ações de mouse ao lado de um LLM planejador. O lançamento inclui código cliente, servidor e interface MCP, plugins para Claude Code, Codex e Pi e pesos no Hugging Face.
 - [naklecha/caramel-2 (repositório)](https://github.com/naklecha/caramel-2): Repositório do Caramel-2, modelo de texto para fala de 1.1B parâmetros que, segundo o autor, seria o estado da arte em áudio que soa humano. O README diz que é gratuito, open source sob Apache-2.0, roda offline em Mac com Apple Silicon, tem duas vozes em inglês e pode ser baixado no Hugging Face. O projeto foi construído inteiramente na Cloudy.
 
-## Posts (65)
+## Posts (72)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Chip Elberta projeta 1.408 tok/s a 25W para 32 agentes](../Posts/X/2026-12-25-chip-elberta-projeta-1-408-tok-s-a-25w-para-32.md) | @crazyMLguy | X | 2026-12-25 |
+| [Spark-ACE é harness local feito para modelos de 1,7B e 4B](../Posts/X/2026-12-25-spark-ace-e-harness-local-feito-para-modelos-de-1.md) | @SparkLLM | X | 2026-12-25 |
+| [Neutrino-2 comprime Inkling-2-Mini 11× para 4,8 GB](../Posts/X/2026-12-25-neutrino-2-comprime-inkling-2-mini-11-para-4-8-gb.md) | @paperswithcodee | X | 2026-12-25 |
+| [Modelo TTS pt-BR com menos de 1 MB roda em firmware ESP32](../Posts/X/2026-12-24-modelo-tts-pt-br-com-menos-de-1-mb-roda-em-firmware.md) | @semfence | X | 2026-12-24 |
+| [Neutrino-2 comprime modelo looped de 26,4B para 4,8 GB](../Posts/X/2026-12-24-neutrino-2-comprime-modelo-looped-de-26-4b-para-4-8.md) | @fermion_ai | X | 2026-12-24 |
+| [Magnitude 0.3.51 roda três modelos locais com quants próprios](../Posts/X/2026-12-24-magnitude-0-3-51-roda-tres-modelos-locais-com.md) | @tomgreenwald | X | 2026-12-24 |
+| [Inkling 2 Mini roda em MacBook com world models simbólicos](../Posts/X/2026-12-22-inkling-2-mini-roda-em-macbook-com-world-models.md) | @ysu_nlp | X | 2026-12-22 |
 | [Muse Glimmer 1.5: teste local em Mac mini M5 Pro mostra contexto de 1M](../Posts/X/2026-12-19-muse-glimmer-1-5-teste-local-em-mac-mini-m5-pro.md) | @pratikg | X | 2026-12-19 |
 | [Kernels CUDA próprios levam modelo de 95B a 108 tok/s em uma RTX 3090](../Posts/X/2026-12-18-kernels-cuda-proprios-levam-modelo-de-95b-a-108-tok.md) | @superalesha | X | 2026-12-18 |
 | [Ocak: motor em Rust com Vulkan roda Qwen4-35B 2x mais rápido que llama.cpp](../Posts/X/2026-12-18-ocak-motor-em-rust-com-vulkan-roda-qwen4-35b-2x.md) | @crazyMLguy | X | 2026-12-18 |

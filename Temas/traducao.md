@@ -5,11 +5,11 @@ tags: [tema/traducao]
 
 Tradução é a regeneração de um texto em outro idioma preservando sentido, registro e terminologia. Em IA, ela é tanto uma aplicação prática quanto uma tarefa rigorosa de avaliação. Há uma tensão entre fluência natural e fidelidade ao original, com perdas possíveis em nuance, nomes próprios, formatação e conhecimento cultural implícito.
 
-**Temas vizinhos:** [Multilíngue (multilingual)](multilingue.md), [Avaliação (evaluation)](avaliacao.md), [Dados](dados.md), [Pesos abertos (open weights)](pesos-abertos.md), [Português](portugues.md), [Tokenização](tokenizacao.md)
+**Temas vizinhos:** [Multilíngue (multilingual)](multilingue.md), [Avaliação (evaluation)](avaliacao.md), [Pesos abertos (open weights)](pesos-abertos.md), [Dados](dados.md), [Português](portugues.md), [Tokenização](tokenizacao.md)
 
 [Início](../README.md)
 
-## Papers (19)
+## Papers (20)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Tradução é a regeneração de um texto em outro idioma preservando sentido, r
 | [Investigating the Translation Performance of a Large Multilingual Language Model: the Case of BLOOM](../Papers/portugues-e-multilingue/2303.01911-investigating-the-translation-performance-of-a-large.md) | 2023 | analise | 113 | #tema/multilingue #tema/traducao #tema/avaliacao |
 | [Trans-Tokenization and Cross-lingual Vocabulary Transfers: Language Adaptation of LLMs for Low-Resource NLP](../Papers/portugues-e-multilingue/2408.04303-trans-tokenization-and-cross-lingual-vocabulary-transfers.md) | 2024 | metodo | 67 | #tema/tokenizacao #tema/multilingue #tema/traducao #tema/embeddings |
 | [From Machine Translation to Code-Switching: Generating High-Quality Code-Switched Text](../Papers/pretreino-e-dados/2107.06483-from-machine-translation-to-code-switching-generating-high.md) | 2021 | metodo | 56 | #tema/dados-sinteticos #tema/traducao #tema/multilingue #tema/dados |
+| [M-Prometheus: A Suite of Open Multilingual LLM Judges](../Papers/avaliacao/2504.04953-m-prometheus-a-suite-of-open-multilingual-llm-judges.md) | 2025 | modelo | 53 | #tema/avaliacao #tema/juiz-llm #tema/multilingue #tema/traducao #tema/pesos-abertos |
 | [EuroLLM-9B: Technical Report](../Papers/portugues-e-multilingue/2506.04079-eurollm-9b-technical-report.md) | 2025 | modelo | 25 | #tema/multilingue #tema/relatorio-tecnico #tema/dados-sinteticos #tema/traducao #tema/pesos-abertos |
 | [Unlocking Parameter-Efficient Fine-Tuning for Low-Resource Language Translation](../Papers/ajuste-fino-e-fusao/2404.04212-unlocking-parameter-efficient-fine-tuning-for-low-resource.md) | 2024 | benchmark | 20 | #tema/peft #tema/traducao #tema/multilingue #tema/avaliacao |
 | [Current state of LLMs for Arabic dialectal machine translation](../Papers/avaliacao/2611.02271-current-state-of-llms-for-arabic-dialectal-machine.md) | 2026 | analise | 7 | #tema/avaliacao #tema/traducao #tema/multilingue #tema/benchmark #tema/juiz-llm |

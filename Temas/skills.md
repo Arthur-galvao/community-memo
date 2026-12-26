@@ -75,10 +75,18 @@ Skills são pacotes de instruções, exemplos e scripts carregados sob demanda p
 - [Leonxlnx/cinetic (repositório)](https://github.com/Leonxlnx/cinetic): Repositório do Cinetic, skill de design de movimento e filmes de lançamento a partir de código para agentes como Claude Code e Codex. O README da versão 3 descreve o Cinetic Studio, que ajuda o agente a escrever o roteiro, animar a arte, cortar ao ritmo da música e conferir a exportação, entregando o filme e o código editável. O projeto é MIT e inclui plugins para Codex e Claude Code além da skill portátil.
 - [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/): Guia da Anthropic que desloca as boas práticas do Claude Code do prompt para a configuração: limpar o CLAUDE.md com /doctor prompt-audit, usar o modo automático com regras de permissão e deny rules, rodar comandos em sandbox e apoiar-se em hooks, CI e revisão por um agente novo. O texto cita um estudo com 1.053 testadores em que o modo automático bloqueou 89% dos comandos perigosos contra cerca de 14% das pessoas.
 
-## Posts (21)
+## Posts (29)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Lista com 10 repositórios de motion design para agentes de código](../Posts/X/2026-12-24-lista-com-10-repositorios-de-motion-design-para.md) | @pixclipper | X | 2026-12-24 |
+| [Skill research-visuals combina HTML/SVG e Nano Banana 3](../Posts/X/2026-12-24-skill-research-visuals-combina-html-svg-e-nano.md) | @_philschmid | X | 2026-12-24 |
+| [Criador do Claude Code detalha fluxo com subagentes e Projects](../Posts/X/2026-12-24-criador-do-claude-code-detalha-fluxo-com-subagentes.md) | @bcherny | X | 2026-12-24 |
+| [Pack gratuito reúne skills de web-scraping e motion design](../Posts/X/2026-12-21-pack-gratuito-reune-skills-de-web-scraping-e-motion.md) | @greco_dev | X | 2026-12-21 |
+| [Ship-it entrega pipeline de ideia a PR para coding agents](../Posts/X/2026-12-21-ship-it-entrega-pipeline-de-ideia-a-pr-para-coding.md) | @samsantosb | X | 2026-12-21 |
+| [paper-craft-skills gera slides e HTML de artigos a partir de PDF](../Posts/X/2026-12-20-paper-craft-skills-gera-slides-e-html-de-artigos-a.md) | @gshota666 | X | 2026-12-20 |
+| [Astra 6.3 edita vídeo guiado por tutoriais e skill de gosto](../Posts/X/2026-12-19-astra-6-3-edita-video-guiado-por-tutoriais-e-skill.md) | @beegnyc | X | 2026-12-19 |
+| [AndrewFrames reescreve o HyperFrames na linguagem Rattle](../Posts/X/2026-12-19-andrewframes-reescreve-o-hyperframes-na-linguagem.md) | @bndrw88 | X | 2026-12-19 |
 | [Skills via MCP ficam disponíveis em geral no Claude Code v2.1.353](../Posts/X/2026-12-18-skills-via-mcp-ficam-disponiveis-em-geral-no-claude.md) | @dani_avila7 | X | 2026-12-18 |
 | [Claude Code 2.1.353: skills via MCP e correções de arquivos](../Posts/X/2026-12-18-claude-code-2-1-353-skills-via-mcp-e-correcoes-de.md) | @alexmichael | X | 2026-12-18 |
 | [Anthropic atualiza boas práticas do Claude Code e recomenda limpar o CLAUDE.md](../Posts/X/2026-12-18-anthropic-atualiza-boas-praticas-do-claude-code-e.md) | @towards_AI | X | 2026-12-18 |

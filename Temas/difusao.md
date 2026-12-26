@@ -125,10 +125,14 @@ Modelos de difusão aprendem a desfazer um processo gradual de ruído e geram am
 - [poloclub/diffusiondb](https://huggingface.co/datasets/poloclub/diffusiondb): Primeiro dataset em larga escala de prompts de texto para imagem, com 2 milhões de imagens geradas pelo Stable Diffusion a partir de prompts e hiperparâmetros de usuários reais. Serve a pesquisas sobre a relação entre prompts e modelos generativos, detecção de deepfakes e interação humano-IA.
 - [Stability AI Generative Models](https://github.com/Stability-AI/generative-models): Repositório da Stability AI com modelos generativos de imagem e vídeo, incluindo a base do Stable Video Diffusion e do SDXL. Oferece código de treino e inferência para difusão latente em escala.
 
-## Posts (11)
+## Posts (15)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [DiffuMamba-H-8B reduz pico de GPU e dobra throughput](../Posts/X/2026-12-25-diffumamba-h-8b-reduz-pico-de-gpu-e-dobra-throughput.md) | @VaibhavS_16 | X | 2026-12-25 |
+| [FloMoT usa difusão contínua sem verificação autorregressiva](../Posts/X/2026-12-25-flomot-usa-difusao-continua-sem-verificacao.md) | @xxxdemo9 | X | 2026-12-25 |
+| [WorldFlow gera estado do mundo antes dos pixels em vídeo](../Posts/X/2026-12-24-worldflow-gera-estado-do-mundo-antes-dos-pixels-em.md) | @paperswithcodee | X | 2026-12-24 |
+| [Paper explica por que RL ajuda modelos de imagem mesmo com dados perfeitos](../Posts/X/2026-12-22-paper-explica-por-que-rl-ajuda-modelos-de-imagem.md) | @nicolasvelezb | X | 2026-12-22 |
 | [Diferença entre LLMs autorregressivos e LLMs de difusão](../Posts/X/2026-12-18-diferenca-entre-llms-autorregressivos-e-llms-de.md) | @akshay_pachaar | X | 2026-12-18 |
 | [Cabeça CRF de 100 mil parâmetros acelera modelos de difusão congelados](../Posts/Reddit/2026-12-18-cabeca-crf-de-100-mil-parametros-acelera-modelos-de.md) | u/ndyyy | Reddit | 2026-12-18 |
 | [Showcase de fine-tune do Juggernaut Moss turbo com fluxo simples para o Moss Image](../Posts/Reddit/2026-12-15-showcase-de-fine-tune-do-juggernaut-moss-turbo-com.md) | u/COMPLOGICGADH | Reddit | 2026-12-15 |

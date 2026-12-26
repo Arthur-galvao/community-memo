@@ -94,10 +94,12 @@ Uma prova formal é uma derivação de uma afirmação a partir de axiomas e reg
 - [Goedel-Prover](https://github.com/Goedel-LM/Goedel-Prover): LLM de código aberto para geração de provas formais em matemática, treinado com formalizadores de enunciados e provadores iterativos sobre dados do Numina. Segundo o README, alcança 57,6% no miniF2F (Pass@32) e resolve sete problemas do PutnamBench (Pass@512).
 - [DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2): Modelo de linguagem aberto para prova formal de teoremas em Lean 4, com dados de cold start coletados por um pipeline recursivo de prova baseado no DeepSeek-V3. O treino combina raciocínio informal e formal em um único modelo.
 
-## Posts (13)
+## Posts (16)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Autor publica 158 páginas de matemática contra JEPA como base única](../Posts/X/2026-12-22-autor-publica-158-paginas-de-matematica-contra-jepa.md) | @SteinsCTH | X | 2026-12-22 |
+| [ZeroChrome reescreve Remotion em Rattle e cai para 337 KB](../Posts/X/2026-12-20-zerochrome-reescreve-remotion-em-rattle-e-cai-para.md) | @Av1dlive | X | 2026-12-20 |
 | [Sete entusiastas e agentes de IA resolvem o Problema #361 de Erdős em Lean 4](../Posts/X/2026-12-19-sete-entusiastas-e-agentes-de-ia-resolvem-o.md) | @RyanYanBuilds | X | 2026-12-19 |
 | [Matemáticos contestam provas Lean embaralhadas de Alpöge; MIT confirma 41 válidas](../Posts/X/2026-12-19-matematicos-contestam-provas-lean-embaralhadas-de.md) | @aeejazkhan | X | 2026-12-19 |
 | [Anthropic divulga Rattle, linguagem de programação verificável, em preview](../Posts/X/2026-12-18-anthropic-divulga-rattle-linguagem-de-programacao.md) | @deedydas | X | 2026-12-18 |
@@ -110,4 +112,5 @@ Uma prova formal é uma derivação de uma afirmação a partir de axiomas e reg
 | [TCSExam: modelos provam teoremas em Lean mas resolvem 0 de 30 conjecturas](../Posts/X/2026-11-08-tcsexam-modelos-provam-teoremas-em-lean-mas.md) | @rohanpaul_ai | X | 2026-11-08 |
 | [Solução de Navier-Stokes da OpenAI não bate com a verificação em Lean](../Posts/X/2026-10-08-solucao-de-navier-stokes-da-openai-nao-bate-com-a.md) | @ValerioCapraro | X | 2026-10-08 |
 | [Paper sobre aprender a descobrir matemática interessante com IA](../Posts/X/2026-09-25-paper-sobre-aprender-a-descobrir-matematica.md) | @KempeLab | X | 2026-09-25 |
+| [Bend 2 usa checagem de provas para bloquear erros de IA](../Posts/X/2026-09-17-bend-2-usa-checagem-de-provas-para-bloquear-erros.md) | @VictorTaelin | X | 2026-09-17 |
 | [Thread defende que a prova do Navier-Stokes da OpenAI é resultado matemático marcante](../Posts/X/2026-09-10-thread-defende-que-a-prova-do-navier-stokes-da.md) | @ChrisGPT | X | 2026-09-10 |

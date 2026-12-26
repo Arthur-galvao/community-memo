@@ -71,10 +71,16 @@ Pesos são os parâmetros numéricos que definem a função aprendida por uma re
 - [OpenMOSS/Llamascopium](https://github.com/OpenMOSS/Llamascopium): Framework em Python para treinar, analisar e visualizar sparse autoencoders e outros métodos de interpretabilidade, incluindo rastreamento de circuitos. Focado em interpretabilidade mecanística de modelos de linguagem.
 - [TransformerLensOrg/TransformerLens](https://github.com/TransformerLensOrg/TransformerLens): Biblioteca em Python, com licença MIT, para interpretabilidade mecanística de modelos de linguagem no estilo GPT.
 
-## Posts (7)
+## Posts (13)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Quantização com grade espiral girada supera NF4 e INT4](../Posts/X/2026-12-25-quantizacao-com-grade-espiral-girada-supera-nf4-e.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [LLM escreve pesos de Transformers looped sem gradiente descendente](../Posts/X/2026-12-25-llm-escreve-pesos-de-transformers-looped-sem.md) | @AhmedHeaklAI | X | 2026-12-25 |
+| [Stress test do Plato’s Key mostra direção forte sem transferir respostas](../Posts/X/2026-12-22-stress-test-do-platos-key-mostra-direcao-forte-sem.md) | @latentone_ | X | 2026-12-22 |
+| [Plato’s Key gera novas linhas de pesquisa entre LLMs](../Posts/X/2026-12-21-platos-key-gera-novas-linhas-de-pesquisa-entre-llms.md) | @viviencheng__ | X | 2026-12-21 |
+| [Fast Weight External Memory dá memória sem gradientes em tempo de teste](../Posts/X/2026-12-21-fast-weight-external-memory-da-memoria-sem.md) | @paperswithcodee | X | 2026-12-21 |
+| [Sondas causais revelam dois mecanismos por trás do mesmo ganho](../Posts/X/2026-12-20-sondas-causais-revelam-dois-mecanismos-por-tras-do.md) | @gurtej__gill_ | X | 2026-12-20 |
 | [Weight Space Labs apresenta Theta, modelo de fundação de redes neurais](../Posts/X/2026-12-18-weight-space-labs-apresenta-theta-modelo-de.md) | @WeightSpaceLabs | X | 2026-12-18 |
 | [Post relata iWSP, método em que um agente escreve os pesos em código](../Posts/X/2026-12-18-post-relata-iwsp-metodo-em-que-um-agente-escreve-os.md) | @thesupermannx | X | 2026-12-18 |
 | [Scaler 1: LoRA rank-32 para programar no espaço de pesos do Inkling-2-Mini](../Posts/X/2026-12-14-scaler-1-lora-rank-32-para-programar-no-espaco-de.md) | @HassamAbdulGani | X | 2026-12-14 |

@@ -3,7 +3,7 @@ tags: [mapa, area/quantizacao-e-compressao]
 ---
 # Quantização, poda e destilação
 
-[Início](../README.md) · 152 papers · 15 posts · [catálogo com mais 248 papers](../Catalogo/quantizacao-e-compressao.md)
+[Início](../README.md) · 152 papers · 21 posts · [catálogo com mais 248 papers](../Catalogo/quantizacao-e-compressao.md)
 
 ## Panorama
 
@@ -251,10 +251,16 @@ No KV cache, [High-accuracy Low-Bit KV-Cache Quantization via Local Distribution
 | [hyperionaidev/smolmaxxing](https://github.com/hyperionaidev/smolmaxxing) | Versão customizada do llama.cpp em C voltada a rodar diferentes LLMs nos menores dispositivos possíveis, com foco em AI de borda, quantização e modelos on-device. Licença MIT. | 1.3k | MIT | #tema/quantizacao #tema/on-device #tema/modelos-pequenos #tema/cpu |
 | [Zefan-Cai/R-KV](https://github.com/Zefan-Cai/R-KV) | Implementação do artigo R-KV, aceito na NeurIPS 2025, que comprime o KV cache de modelos de raciocínio levando em conta a redundância dos tokens. Escrito em Python. | 1.2k | Apache-2.0 | #tema/kv-cache #tema/compressao-de-contexto #tema/raciocinio #tema/serving |
 
-## Posts (15)
+## Posts (21)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Quantização com grade espiral girada supera NF4 e INT4](../Posts/X/2026-12-25-quantizacao-com-grade-espiral-girada-supera-nf4-e.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [Razão áurea reduz erro de KV cache em 1.073× em 7B](../Posts/X/2026-12-25-razao-aurea-reduz-erro-de-kv-cache-em-1-073-em-7b.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [Slop Sans destila modelo de 9B em fonte que sublinha texto de IA](../Posts/X/2026-12-24-slop-sans-destila-modelo-de-9b-em-fonte-que.md) | @michael_chomsky | X | 2026-12-24 |
+| [Alpie Seed 9B combina DoRA, GRPO e quantização de 4 bits](../Posts/X/2026-12-24-alpie-seed-9b-combina-dora-grpo-e-quantizacao-de-4.md) | @169Pi_ai | X | 2026-12-24 |
+| [Neutrino-2 comprime modelo looped de 26,4B para 4,8 GB](../Posts/X/2026-12-24-neutrino-2-comprime-modelo-looped-de-26-4b-para-4-8.md) | @fermion_ai | X | 2026-12-24 |
+| [Nested-MoE evita checkpoints comprimidos por faixa de memória](../Posts/X/2026-12-24-nested-moe-evita-checkpoints-comprimidos-por-faixa.md) | @ethantsliu | X | 2026-12-24 |
 | [PR no llama.cpp melhora a qualidade de modelos GGUF de 3 bits](../Posts/X/2026-12-19-pr-no-llama-cpp-melhora-a-qualidade-de-modelos-gguf.md) | @Oluwaphilemon1 | X | 2026-12-19 |
 | [Quantizações GGUF do DeepSeek V4.1 Flash exigem cerca de 200 GB](../Posts/X/2026-12-18-quantizacoes-gguf-do-deepseek-v4-1-flash-exigem.md) | @bnjmn_marie | X | 2026-12-18 |
 | [Cohere adiciona quantização MXFP8 online ao vLLM](../Posts/X/2026-12-18-cohere-adiciona-quantizacao-mxfp8-online-ao-vllm.md) | @cohere | X | 2026-12-18 |

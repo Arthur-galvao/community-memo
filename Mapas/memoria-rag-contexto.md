@@ -3,7 +3,7 @@ tags: [mapa, area/memoria-rag-contexto]
 ---
 # Memória, RAG e contexto longo
 
-[Início](../README.md) · 160 papers · 54 posts · [catálogo com mais 600 papers](../Catalogo/memoria-rag-contexto.md)
+[Início](../README.md) · 160 papers · 61 posts · [catálogo com mais 600 papers](../Catalogo/memoria-rag-contexto.md)
 
 ## Panorama
 
@@ -301,10 +301,17 @@ Segurança de memória é recente. Os ataques em [MemoryGraft: Persistent Compro
 | [benmaster82/Kwipu](https://github.com/benmaster82/Kwipu) | Engine local de Graph RAG para perguntar sobre notas em Markdown, feita para vaults do Obsidian e para pastas de arquivos Markdown. Extrai triplas entidade-relação de wikilinks e frontmatter YAML e faz busca híbrida (vetor, BM25 e temporal). É multilíngue, roda no Ollama e não usa nuvem. Em Python, licença MIT. | 616 | MIT | #tema/rag #tema/grafo #tema/embeddings #tema/multilingue #tema/on-device |
 | [oleksiijko/pmb](https://github.com/oleksiijko/pmb) | Memória persistente local-first em Python sob Apache-2.0 para agentes de programação como Claude Code, Cursor e Codex via MCP. Decisões, lições e fatos ficam num único arquivo SQLite no disco, offline e multilíngue. | 300 | Apache-2.0 | #tema/memoria #tema/mcp #tema/agentes #tema/embeddings #tema/multilingue |
 
-## Posts (54)
+## Posts (61)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [MoKV dá memória externa dinâmica sem alongar o prompt](../Posts/X/2026-12-25-mokv-da-memoria-externa-dinamica-sem-alongar-o.md) | @yorori_yoroxi | X | 2026-12-25 |
+| [Knowledge Compiler organiza documentos em memória local para agentes](../Posts/X/2026-12-25-knowledge-compiler-organiza-documentos-em-memoria.md) | @YanzhuT95936 | X | 2026-12-25 |
+| [Proteger a camada KV de maior erro não é a melhor escolha](../Posts/X/2026-12-25-proteger-a-camada-kv-de-maior-erro-nao-e-a-melhor.md) | @i_mranjan | X | 2026-12-25 |
+| [Autor relata 4,2M de tokens em memória fixa abaixo de 12 MB](../Posts/X/2026-12-25-autor-relata-4-2m-de-tokens-em-memoria-fixa-abaixo.md) | @RealAntonShur | X | 2026-12-25 |
+| [Qwenling usa sidecar MES-KV de 10,8 MB para contexto O(1)](../Posts/X/2026-12-24-qwenling-usa-sidecar-mes-kv-de-10-8-mb-para.md) | @mikan_919_main | X | 2026-12-24 |
+| [RACINE lança encoders abertos de 17M e 150M para retrieval](../Posts/X/2026-12-21-racine-lanca-encoders-abertos-de-17m-e-150m-para.md) | @paulomouraj | X | 2026-12-21 |
+| [Fast Weight External Memory dá memória sem gradientes em tempo de teste](../Posts/X/2026-12-21-fast-weight-external-memory-da-memoria-sem.md) | @paperswithcodee | X | 2026-12-21 |
 | [AutoRAG Agent: RAG open-source em arquivos locais e mensageiros, sem migrar dados](../Posts/Reddit/2026-12-17-autorag-agent-rag-open-source-em-arquivos-locais-e.md) | u/jeffrey-0711 | Reddit | 2026-12-17 |
 | [Platonic Self-Refinement: técnica dobra recall factual usando hidden states](../Posts/X/2026-12-16-platonic-self-refinement-tecnica-dobra-recall.md) | @ludocomito | X | 2026-12-16 |
 | [Memória de agente e analytics de traces no mesmo problema](../Posts/X/2026-12-15-memoria-de-agente-e-analytics-de-traces-no-mesmo.md) | @bradwmorris | X | 2026-12-15 |

@@ -5,16 +5,17 @@ tags: [tema/juiz-llm]
 
 O juiz LLM usa um modelo para avaliar as respostas de outro, seguindo uma rubrica ou julgando preferências. Ele viabiliza avaliação subjetiva em escala que humanos não conseguiriam cobrir. O método sofre com vieses de posição, verbosidade e preferência pelo próprio estilo, além de ser sensível ao formato do prompt, o que exige calibração contra julgamentos humanos.
 
-**Temas vizinhos:** [Avaliação (evaluation)](avaliacao.md), [Benchmark](benchmark.md), [Recompensa (reward)](recompensa.md), [Agentes (agents)](agentes.md), [Estatística](estatistica.md), [Aprendizado por reforço (RL)](rl.md)
+**Temas vizinhos:** [Avaliação (evaluation)](avaliacao.md), [Benchmark](benchmark.md), [Recompensa (reward)](recompensa.md), [Estatística](estatistica.md), [Agentes (agents)](agentes.md), [Viés (bias)](vies.md)
 
 [Início](../README.md)
 
-## Papers (91)
+## Papers (101)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
 | [A Survey on LLM-as-a-Judge](../Papers/avaliacao/2411.15594-a-survey-on-llm-as-a-judge.md) | 2024 | survey | 2181 | #tema/juiz-llm #tema/avaliacao #tema/survey #tema/benchmark |
 | [Ragas: Automated Evaluation of Retrieval Augmented Generation](../Papers/memoria-rag-contexto/2309.15217-ragas-automated-evaluation-of-retrieval-augmented-generation.md) | 2023 | metodo | 1626 | #tema/rag #tema/avaliacao #tema/juiz-llm |
+| [Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators](../Papers/avaliacao/2404.04475-length-controlled-alpacaeval-a-simple-way-to-debias.md) | 2024 | metodo | 1131 | #tema/avaliacao #tema/juiz-llm #tema/estatistica #tema/vies |
 | [Self-Rewarding Language Models](../Papers/pos-treino-e-rl/2401.10020-self-rewarding-language-models.md) | 2024 | metodo | 868 | #tema/recompensa #tema/juiz-llm #tema/dpo #tema/self-play #tema/alinhamento |
 | [From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge](../Papers/avaliacao/2411.16594-from-generation-to-judgment-opportunities-and-challenges-of.md) | 2024 | survey | 835 | #tema/avaliacao #tema/juiz-llm #tema/survey |
 | [From Crowdsourced Data to High-Quality Benchmarks: Arena-Hard and BenchBuilder Pipeline](../Papers/avaliacao/2406.11939-from-crowdsourced-data-to-high-quality-benchmarks-arena.md) | 2024 | benchmark | 620 | #tema/benchmark #tema/avaliacao #tema/dados #tema/juiz-llm |
@@ -53,6 +54,7 @@ O juiz LLM usa um modelo para avaliar as respostas de outro, seguindo uma rubric
 | [RubricHub: A Comprehensive and Highly Discriminative Rubric Dataset via Automated Coarse-to-Fine Generation](../Papers/pos-treino-e-rl/2601.08430-rubrichub-a-comprehensive-and-highly-discriminative-rubric.md) | 2026 | dataset | 63 | #tema/recompensa #tema/rl #tema/dados-sinteticos #tema/avaliacao #tema/juiz-llm |
 | [CapArena: Benchmarking and Analyzing Detailed Image Captioning in the LLM Era](../Papers/multimodal-e-mundo/2503.12329-caparena-benchmarking-and-analyzing-detailed-image.md) | 2025 | benchmark | 62 | #tema/multimodal #tema/visao #tema/avaliacao #tema/benchmark #tema/juiz-llm #tema/dados |
 | [ArtifactsBench: Bridging the Visual-Interactive Gap in LLM Code Generation Evaluation](../Papers/avaliacao/2507.04952-artifactsbench-bridging-the-visual-interactive-gap-in-llm.md) | 2025 | benchmark | 55 | #tema/avaliacao #tema/benchmark #tema/codigo #tema/multimodal #tema/juiz-llm |
+| [M-Prometheus: A Suite of Open Multilingual LLM Judges](../Papers/avaliacao/2504.04953-m-prometheus-a-suite-of-open-multilingual-llm-judges.md) | 2025 | modelo | 53 | #tema/avaliacao #tema/juiz-llm #tema/multilingue #tema/traducao #tema/pesos-abertos |
 | [Process-based Self-Rewarding Language Models](../Papers/pos-treino-e-rl/2503.03746-process-based-self-rewarding-language-models.md) | 2025 | metodo | 37 | #tema/raciocinio #tema/matematica #tema/recompensa #tema/juiz-llm #tema/dpo |
 | [Agentic Rubrics as Contextual Verifiers for SWE Agents](../Papers/codigo/2601.04171-agentic-rubrics-as-contextual-verifiers-for-swe-agents.md) | 2026 | metodo | 37 | #tema/agentes #tema/verificacao #tema/swe #tema/avaliacao #tema/juiz-llm #tema/recompensa |
 | [TrustJudge: Inconsistencies of LLM-as-a-Judge and How to Alleviate Them](../Papers/avaliacao/2509.21117-trustjudge-inconsistencies-of-llm-as-a-judge-and-how-to.md) | 2025 | metodo | 36 | #tema/avaliacao #tema/juiz-llm #tema/estatistica #tema/calibracao |
@@ -91,6 +93,7 @@ O juiz LLM usa um modelo para avaliar as respostas de outro, seguindo uma rubric
 | [Benchmarking LLM Judges for Mobile Agent Evaluation](../Papers/avaliacao/2608.11434-benchmarking-llm-judges-for-mobile-agent-evaluation.md) | 2026 | benchmark | 2 | #tema/avaliacao #tema/juiz-llm #tema/agentes #tema/benchmark #tema/uso-de-computador |
 | [Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges](../Papers/avaliacao/2611.33065-auditing-the-judge-human-derived-bias-discovery.md) | 2026 | metodo | 2 | #tema/avaliacao #tema/juiz-llm #tema/vies #tema/estatistica |
 | [M-GATE: Multilingual Grammar, Accuracy in Translation, and Efficiency Benchmark for Large Language Models](../Papers/portugues-e-multilingue/2608.03803-m-gate-multilingual-grammar-accuracy-in-translation-and.md) | 2026 | benchmark | 2 | #tema/multilingue #tema/benchmark #tema/avaliacao #tema/traducao #tema/tokenizacao #tema/juiz-llm |
+| [Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks](../Papers/avaliacao/2611.31839-spec-test-coverage-gap-detecting-overspecified-tests-in-swe.md) | 2026 | analise | 1 | #tema/avaliacao #tema/benchmark #tema/swe #tema/testes #tema/juiz-llm |
 | [DSArena: Evaluating LLMs as Data Science Agents through Human Preferences](../Papers/avaliacao/2611.36888-dsarena-evaluating-llms-as-data-science-agents-through.md) | 2026 | benchmark | 1 | #tema/avaliacao #tema/agentes #tema/ciencia #tema/benchmark #tema/juiz-llm #tema/estatistica |
 | [Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation](../Papers/avaliacao/2611.26077-same-judgement-different-scores-numerical-scoring-topology.md) | 2026 | analise | 1 | #tema/avaliacao #tema/juiz-llm #tema/estatistica #tema/calibracao |
 | [When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols](../Papers/avaliacao/2612.11523-when-majority-vote-hurts-llm-judge-panels-can-trail-a.md) | 2026 | analise | 1 | #tema/avaliacao #tema/juiz-llm #tema/multiagente #tema/estatistica #tema/agentes |
@@ -100,6 +103,13 @@ O juiz LLM usa um modelo para avaliar as respostas de outro, seguindo uma rubric
 | [LUCID: Statistically Grounded Self-Correction for LLM Reasoning Evaluation](../Papers/raciocinio/2611.31595-lucid-statistically-grounded-self-correction-for-llm.md) | 2026 | metodo | 0 | #tema/avaliacao #tema/juiz-llm #tema/calibracao #tema/estatistica #tema/autocorrecao |
 | [ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems](../Papers/memoria-rag-contexto/2311.09476-ares-an-automated-evaluation-framework-for-retrieval.md) | 2023 | metodo |  | #tema/rag #tema/avaliacao #tema/juiz-llm #tema/dados-sinteticos |
 | [PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish](../Papers/memoria-rag-contexto/2612.19069-polirag-bench-a-multi-domain-benchmark-for-citation-aware.md) | 2026 | benchmark | 0 | #tema/rag #tema/benchmark #tema/avaliacao #tema/multilingue #tema/juiz-llm |
+| [Multimodal RewardBench: Holistic Evaluation of Reward Models for Vision Language Models](../Papers/avaliacao/2502.14191-multimodal-rewardbench-holistic-evaluation-of-reward-models.md) | 2025 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/juiz-llm #tema/multimodal #tema/recompensa |
+| [RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation](../Papers/avaliacao/2612.23642-relgraph-judge-verifying-inter-claim-relations-for-long.md) | 2026 | metodo | 0 | #tema/avaliacao #tema/juiz-llm #tema/alucinacao #tema/grafo #tema/verificacao |
+| [PandaLM: An Automatic Evaluation Benchmark for LLM Instruction Tuning Optimization](../Papers/avaliacao/2306.05087-pandalm-an-automatic-evaluation-benchmark-for-llm.md) | 2023 | benchmark |  | #tema/avaliacao #tema/juiz-llm #tema/instrucao #tema/pesos-abertos |
+| [Prometheus: Inducing Fine-grained Evaluation Capability in Language Models](../Papers/avaliacao/2310.08491-prometheus-inducing-fine-grained-evaluation-capability-in.md) | 2023 | modelo |  | #tema/avaliacao #tema/juiz-llm #tema/pesos-abertos #tema/recompensa |
+| [MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models](../Papers/avaliacao/2612.29149-mira-mint-a-german-benchmark-for-generating-and-checking.md) | 2026 | benchmark | 0 | #tema/avaliacao #tema/benchmark #tema/juiz-llm #tema/educacao #tema/multilingue |
+| [G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment](../Papers/avaliacao/2303.16634-g-eval-nlg-evaluation-using-gpt-4-with-better-human.md) | 2023 | metodo |  | #tema/avaliacao #tema/juiz-llm #tema/cot #tema/estatistica |
+| [JudgeLM: Fine-tuned Large Language Models are Scalable Judges](../Papers/avaliacao/2310.17631-judgelm-fine-tuned-large-language-models-are-scalable-judges.md) | 2023 | modelo |  | #tema/avaliacao #tema/juiz-llm #tema/pesos-abertos #tema/instrucao |
 | [AI Can Learn Scientific Taste](../Papers/matematica-e-ciencia/2603.14473-ai-can-learn-scientific-taste.md) | 2026 | metodo |  | #tema/recompensa #tema/rl #tema/agentes #tema/ciencia #tema/avaliacao #tema/juiz-llm |
 | [MetroLLM-Bench: Evaluating Language Models as Transit Kiosk Runtimes](../Papers/ajuste-fino-e-fusao/2609.10016-metrollm-bench-evaluating-language-models-as-transit-kiosk.md) | 2026 | benchmark | 0 | #tema/benchmark #tema/avaliacao #tema/juiz-llm #tema/agentes #tema/peft #tema/ferramentas |
 | [Does CoT-Pass@k Really Check the CoT? A Multilingual Mathematical Audit](../Papers/portugues-e-multilingue/2609.32622-does-cot-pass-k-really-check-the-cot-a-multilingual.md) | 2026 | analise | 0 | #tema/avaliacao #tema/juiz-llm #tema/raciocinio #tema/cot #tema/multilingue #tema/matematica |
@@ -114,10 +124,11 @@ O juiz LLM usa um modelo para avaliar as respostas de outro, seguindo uma rubric
 - [RAGAS](https://github.com/explodinggradients/ragas): Biblioteca para avaliar e otimizar aplicações com LLMs usando métricas objetivas, baseadas em LLM ou tradicionais. Também gera conjuntos de teste e se integra a frameworks como LangChain e ferramentas de observabilidade.
 - [Prometheus-Eval](https://github.com/prometheus-eval/prometheus-eval): Projeto aberto para avaliar respostas de LLMs com os modelos Prometheus como juízes. O repositório reúne a biblioteca de avaliação e o benchmark BiGGen-Bench.
 
-## Posts (3)
+## Posts (4)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Interpretabilidade pode não detectar vieses aprendidos com juízes LLM](../Posts/X/2026-12-22-interpretabilidade-pode-nao-detectar-vieses.md) | @paperswithcodee | X | 2026-12-22 |
 | [OCR Arena 2.0 compara 16 modelos de OCR nos seus próprios documentos com juiz-LLM](../Posts/X/2026-12-18-ocr-arena-2-0-compara-16-modelos-de-ocr-nos-seus.md) | @kushalbyatnal | X | 2026-12-18 |
 | [RULER: critérios de recompensa em inglês avaliados por LLM no GRPO](../Posts/X/2026-11-30-ruler-criterios-de-recompensa-em-ingles-avaliados.md) | @akshay_pachaar | X | 2026-11-30 |
 | [Revisor usa LLM e acusa autor de referências alucinadas que não existem no paper](../Posts/Reddit/2026-04-29-revisor-usa-llm-e-acusa-autor-de-referencias.md) | u/ConcernConscious4131 | Reddit | 2026-04-29 |

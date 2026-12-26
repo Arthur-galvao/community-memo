@@ -155,10 +155,16 @@ Baixa precisão é o uso de formatos numéricos estreitos, como meia precisão o
 - [Making LLMs even more accessible with bitsandbytes, 4-bit quantization and QLoRA](https://huggingface.co/blog/4bit-transformers-bitsandbytes): Explica como rodar modelos em 4 bits no transformers com a biblioteca bitsandbytes, cobrindo grande parte dos modelos do Hugging Face. Também mostra como treinar adaptadores sobre modelos de 4 bits com as ferramentas do QLoRA.
 - [Transformers documentation: Quantization overview](https://huggingface.co/docs/transformers/main/en/quantization/overview): Visão geral da quantização no Transformers: pesos e às vezes ativações guardados em menos bits para reduzir memória. A página descreve mais de 20 métodos integrados via from_pretrained() e a diferença entre quantizar ao carregar e carregar um checkpoint já quantizado.
 
-## Posts (9)
+## Posts (15)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Quantização com grade espiral girada supera NF4 e INT4](../Posts/X/2026-12-25-quantizacao-com-grade-espiral-girada-supera-nf4-e.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [Proteger a camada KV de maior erro não é a melhor escolha](../Posts/X/2026-12-25-proteger-a-camada-kv-de-maior-erro-nao-e-a-melhor.md) | @i_mranjan | X | 2026-12-25 |
+| [Razão áurea reduz erro de KV cache em 1.073× em 7B](../Posts/X/2026-12-25-razao-aurea-reduz-erro-de-kv-cache-em-1-073-em-7b.md) | @unifiedenergy11 | X | 2026-12-25 |
+| [Nesterov Policy Optimization estabiliza RL assíncrono sem esquecimento](../Posts/X/2026-12-25-nesterov-policy-optimization-estabiliza-rl.md) | @paperswithcodee | X | 2026-12-25 |
+| [Alpie Seed 9B combina DoRA, GRPO e quantização de 4 bits](../Posts/X/2026-12-24-alpie-seed-9b-combina-dora-grpo-e-quantizacao-de-4.md) | @169Pi_ai | X | 2026-12-24 |
+| [Manter últimos 128 tokens em BF16 reduz perda do KV em 2 bits](../Posts/X/2026-12-20-manter-ultimos-128-tokens-em-bf16-reduz-perda-do-kv.md) | @KurodaTech | X | 2026-12-20 |
 | [PR no llama.cpp melhora a qualidade de modelos GGUF de 3 bits](../Posts/X/2026-12-19-pr-no-llama-cpp-melhora-a-qualidade-de-modelos-gguf.md) | @Oluwaphilemon1 | X | 2026-12-19 |
 | [Cohere adiciona quantização MXFP8 online ao vLLM](../Posts/X/2026-12-18-cohere-adiciona-quantizacao-mxfp8-online-ao-vllm.md) | @cohere | X | 2026-12-18 |
 | [Unsloth lança quantizações do Muse Glimmer 1.5 com Q4_K_XL quase sem perdas](../Posts/X/2026-12-18-unsloth-lanca-quantizacoes-do-muse-glimmer-1-5-com.md) | @danielhanchen | X | 2026-12-18 |

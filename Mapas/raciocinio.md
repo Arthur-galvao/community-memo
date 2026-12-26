@@ -3,7 +3,7 @@ tags: [mapa, area/raciocinio]
 ---
 # Raciocínio e computação em tempo de teste
 
-[Início](../README.md) · 194 papers · 25 posts · [catálogo com mais 283 papers](../Catalogo/raciocinio.md)
+[Início](../README.md) · 194 papers · 27 posts · [catálogo com mais 283 papers](../Catalogo/raciocinio.md)
 
 ## Panorama
 
@@ -322,10 +322,12 @@ A coleção ainda cobre pouco o raciocínio multimodal em profundidade, como mos
 | [bespokelabs/Bespoke-Stratos-17k](https://huggingface.co/datasets/bespokelabs/Bespoke-Stratos-17k) | O autor replicou e melhorou o pipeline de dados do Berkeley Sky-T1 usando dados de destilação SFT do DeepSeek-R1, com perguntas, traços de raciocínio e respostas. Serviu ao treino do Bespoke-Stratos-32B e do Bespoke-Stratos-7B, fine-tunes do Qwen-2.5. | 362 | #tema/dados #tema/raciocinio #tema/destilacao #tema/peft |
 | [open-r1/Mixture-of-Thoughts](https://huggingface.co/datasets/open-r1/Mixture-of-Thoughts) | Dataset curado com 350 mil traços de raciocínio verificados, destilados do DeepSeek-R1, cobrindo matemática, programação e ciência. Foi usado no projeto Open R1 para treinar o OpenR1-Distill-7B por SFT. | 343 | #tema/raciocinio #tema/destilacao #tema/cot #tema/dados |
 
-## Posts (25)
+## Posts (27)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Modelo usa apenas seis tokens latentes para resolver problemas de matemática](../Posts/X/2026-12-25-modelo-usa-apenas-seis-tokens-latentes-para.md) | @0xpipimd | X | 2026-12-25 |
+| [Ramo paralelo no último loop supera loop sequencial extra](../Posts/X/2026-12-20-ramo-paralelo-no-ultimo-loop-supera-loop-sequencial.md) | @VincentLi748309 | X | 2026-12-20 |
 | [Autor diz ter treinado órgão de raciocínio de 43.000 parâmetros dentro do Qwen2.5-7B](../Posts/X/2026-12-16-autor-diz-ter-treinado-orgao-de-raciocinio-de-43.md) | @unifiedenergy11 | X | 2026-12-16 |
 | [Estudo: LLMs exploram cada vez menos o espaço de soluções conforme o CoT cresce](../Posts/X/2026-12-14-estudo-llms-exploram-cada-vez-menos-o-espaco-de.md) | @aviral_kumar2 | X | 2026-12-14 |
 | [StepJEPA: raciocinar no espaço latente supera cadeia de pensamento em provas](../Posts/X/2026-12-10-stepjepa-raciocinar-no-espaco-latente-supera-cadeia.md) | @ashabrawy201 | X | 2026-12-10 |

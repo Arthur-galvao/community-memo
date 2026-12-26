@@ -50,10 +50,13 @@ Batching é agrupar várias requisições no mesmo passo de computação para ap
 - [bentoml/BentoML](https://github.com/bentoml/BentoML): Framework em Python para construir APIs de inferência, filas de jobs, apps de LLM e pipelines multimodelo. Segundo o autor, cobre serving, LLMOps e MLOps.
 - [vLLM Documentation](https://docs.vllm.ai/en/latest/): Documentação do vLLM, motor de inferência e serving para LLMs. Traz guias de inferência offline e online, serving, treinamento e atualização de pesos.
 
-## Posts (3)
+## Posts (6)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [StrideKV busca o KV cache a cada dois passos e ganha 66% de vazão](../Posts/X/2026-12-25-stridekv-busca-o-kv-cache-a-cada-dois-passos-e.md) | @crazyMLguy | X | 2026-12-25 |
+| [MFlashKV gera até 9,2× mais rápido com RTX 5090 e NVMe](../Posts/X/2026-12-25-mflashkv-gera-ate-9-2-mais-rapido-com-rtx-5090-e.md) | @saladday | X | 2026-12-25 |
+| [NeuralSplice coordena engines de inferência sem forks](../Posts/X/2026-12-20-neuralsplice-coordena-engines-de-inferencia-sem.md) | @AgentSparko | X | 2026-12-20 |
 | [loopy: engine de inferência LLM em Rust com APIs OpenAI e Anthropic](../Posts/X/2026-12-14-loopy-engine-de-inferencia-llm-em-rust-com-apis.md) | @thecsguy | X | 2026-12-14 |
 | [Como o vLLM evita que um prompt longo trave os outros com chunked prefill](../Posts/X/2026-12-08-como-o-vllm-evita-que-um-prompt-longo-trave-os.md) | @_avichawla | X | 2026-12-08 |
 | [Thread apresenta cinco inference engines usados para servir LLMs](../Posts/X/2026-11-02-thread-apresenta-cinco-inference-engines-usados.md) | @goyalshaliniuk | X | 2026-11-02 |

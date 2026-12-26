@@ -3,7 +3,7 @@ tags: [mapa, area/interpretabilidade]
 ---
 # Interpretabilidade
 
-[Início](../README.md) · 156 papers · 22 posts · [catálogo com mais 248 papers](../Catalogo/interpretabilidade.md)
+[Início](../README.md) · 156 papers · 27 posts · [catálogo com mais 248 papers](../Catalogo/interpretabilidade.md)
 
 ## Panorama
 
@@ -264,10 +264,15 @@ Esta coleção é majoritariamente sobre transformers de texto e modelos pequeno
 |---|---|---|---|
 | [weightspacelabs/theta-embeddings](https://huggingface.co/datasets/weightspacelabs/theta-embeddings) | Tabelas com embeddings de 50 mil modelos em três backbones Theta (200M, 1B e 3B), cada modelo representado como um latente de 128 dimensões, com categorias grosseiras usadas para colorir os mapas. | 397 | #tema/embeddings #tema/pesos #tema/modelos-pequenos |
 
-## Posts (22)
+## Posts (27)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Goodfire adiciona neurônios QK esparsos à atenção para interpretabilidade](../Posts/X/2026-12-25-goodfire-adiciona-neuronios-qk-esparsos-a-atencao.md) | @GoodfireAI | X | 2026-12-25 |
+| [Atenção linear do Qwen3.5 já teria neurônios interpretáveis](../Posts/X/2026-12-24-atencao-linear-do-qwen3-5-ja-teria-neuronios.md) | @treetowntree | X | 2026-12-24 |
+| [Stress test do Plato’s Key mostra direção forte sem transferir respostas](../Posts/X/2026-12-22-stress-test-do-platos-key-mostra-direcao-forte-sem.md) | @latentone_ | X | 2026-12-22 |
+| [Plato’s Key gera novas linhas de pesquisa entre LLMs](../Posts/X/2026-12-21-platos-key-gera-novas-linhas-de-pesquisa-entre-llms.md) | @viviencheng__ | X | 2026-12-21 |
+| [Sondas causais revelam dois mecanismos por trás do mesmo ganho](../Posts/X/2026-12-20-sondas-causais-revelam-dois-mecanismos-por-tras-do.md) | @gurtej__gill_ | X | 2026-12-20 |
 | [Líder de interpretabilidade do Google DeepMind teria pedido demissão, relata post](../Posts/X/2026-12-19-lider-de-interpretabilidade-do-google-deepmind.md) | @maryashakil | X | 2026-12-19 |
 | [Neel Nanda diz estar mais otimista com a interpretabilidade após um bom 2026](../Posts/X/2026-12-18-neel-nanda-diz-estar-mais-otimista-com-a.md) | @NeelNanda5 | X | 2026-12-18 |
 | [Paper Usersonas investiga como os LLMs representam internamente o usuário](../Posts/X/2026-12-18-paper-usersonas-investiga-como-os-llms-representam.md) | @jankulveit | X | 2026-12-18 |

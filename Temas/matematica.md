@@ -9,7 +9,7 @@ Matemática é o domínio de raciocínio formal e simbólico usado como teste ri
 
 [Início](../README.md)
 
-## Papers (113)
+## Papers (115)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -113,6 +113,8 @@ Matemática é o domínio de raciocínio formal e simbólico usado como teste ri
 | [PAL: Program-aided Language Models](../Papers/agentes/2211.10435-pal-program-aided-language-models.md) | 2022 | metodo |  | #tema/raciocinio #tema/cot #tema/codigo #tema/matematica |
 | [MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization](../Papers/codigo/2612.27619-mdobench-a-coding-benchmark-for-multidisciplinary-design.md) | 2026 | benchmark | 0 | #tema/benchmark #tema/avaliacao #tema/codigo #tema/agentes #tema/matematica |
 | [Implicit Neural Tokenizers](../Papers/memoria-rag-contexto/2612.26601-implicit-neural-tokenizers.md) | 2026 | metodo | 0 | #tema/tokenizacao #tema/pretreino #tema/matematica #tema/codigo |
+| [Training Verifiers to Solve Math Word Problems](../Papers/avaliacao/2110.14168-training-verifiers-to-solve-math-word-problems.md) | 2021 | dataset |  | #tema/avaliacao #tema/matematica #tema/raciocinio #tema/verificacao #tema/benchmark |
+| [Measuring Mathematical Problem Solving With the MATH Dataset](../Papers/avaliacao/2103.03874-measuring-mathematical-problem-solving-with-the-math-dataset.md) | 2021 | dataset |  | #tema/avaliacao #tema/matematica #tema/raciocinio #tema/benchmark |
 | [MMFormalizer: Multimodal Autoformalization in the Wild](../Papers/matematica-e-ciencia/2601.03017-mmformalizer-multimodal-autoformalization-in-the-wild.md) | 2026 | metodo |  | #tema/multimodal #tema/matematica #tema/fisica #tema/visao #tema/prova-formal |
 | [MathAtlas: A Benchmark for Autoformalization in the Wild](../Papers/matematica-e-ciencia/2605.14061-mathatlas-a-benchmark-for-autoformalization-in-the-wild.md) | 2026 | benchmark |  | #tema/benchmark #tema/matematica #tema/prova-formal #tema/dados #tema/grafo |
 | [Aristotle: IMO-level Automated Theorem Proving](../Papers/matematica-e-ciencia/2510.01346-aristotle-imo-level-automated-theorem-proving.md) | 2025 | sistema |  | #tema/prova-formal #tema/lean #tema/matematica #tema/agentes #tema/busca |
@@ -157,10 +159,14 @@ Matemática é o domínio de raciocínio formal e simbólico usado como teste ri
 - [NuminaMath-CoT](https://huggingface.co/datasets/AI-MO/NuminaMath-CoT): Dataset de textos de matemática com cadeias de raciocínio, em formato parquet e idioma inglês, com tamanho entre 100 mil e 1 milhão de amostras. A página do Hugging Face indica licença Apache-2.0 e as tags aimo e math.
 - [MathArena](https://matharena.ai/): Plataforma de avaliação de LLMs em matemática criada pelo SRI Lab da ETH Zurich e pelo INSAIT, com competições como AIME e HMMT e benchmarks Lean, ArXivLean e SmallMath. A página traz atualizações de modelos em dezembro de 2026.
 
-## Posts (11)
+## Posts (15)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [FloMoT usa difusão contínua sem verificação autorregressiva](../Posts/X/2026-12-25-flomot-usa-difusao-continua-sem-verificacao.md) | @xxxdemo9 | X | 2026-12-25 |
+| [Modelo usa apenas seis tokens latentes para resolver problemas de matemática](../Posts/X/2026-12-25-modelo-usa-apenas-seis-tokens-latentes-para.md) | @0xpipimd | X | 2026-12-25 |
+| [Recurloop preserva estado entre tokens em modelos looped](../Posts/X/2026-12-24-recurloop-preserva-estado-entre-tokens-em-modelos.md) | @GaoDalie_AI | X | 2026-12-24 |
+| [Manter últimos 128 tokens em BF16 reduz perda do KV em 2 bits](../Posts/X/2026-12-20-manter-ultimos-128-tokens-em-bf16-reduz-perda-do-kv.md) | @KurodaTech | X | 2026-12-20 |
 | [Sete entusiastas e agentes de IA resolvem o Problema #361 de Erdős em Lean 4](../Posts/X/2026-12-19-sete-entusiastas-e-agentes-de-ia-resolvem-o.md) | @RyanYanBuilds | X | 2026-12-19 |
 | [Matemáticos contestam provas Lean embaralhadas de Alpöge; MIT confirma 41 válidas](../Posts/X/2026-12-19-matematicos-contestam-provas-lean-embaralhadas-de.md) | @aeejazkhan | X | 2026-12-19 |
 | [Paper prova em Lean 4 que JEPA e LeJEPA colapsam para 1% de acurácia em todo ótimo global](../Posts/X/2026-12-18-paper-prova-em-lean-4-que-jepa-e-lejepa-colapsam.md) | @superalesha | X | 2026-12-18 |

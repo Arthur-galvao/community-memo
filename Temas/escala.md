@@ -5,11 +5,11 @@ tags: [tema/escala]
 
 Leis de escala descrevem como a perda tende a cair quando crescem dados, parâmetros e computação, orientando o orçamento de treino. Elas ajudam a decidir se vale mais aumentar o modelo, o corpus ou o tempo de treino. As curvas são empíricas e aproximadas, e extrapolar para tarefas específicas ou para além da faixa observada é arriscado.
 
-**Temas vizinhos:** [Pré-treino (pretraining)](pretreino.md), [Dados](dados.md), [Multimodal](multimodal.md), [Pesos abertos (open weights)](pesos-abertos.md), [Mixture of Experts (MoE)](moe.md), [Recorrência (recurrent layers)](recorrencia.md)
+**Temas vizinhos:** [Pré-treino (pretraining)](pretreino.md), [Dados](dados.md), [Multimodal](multimodal.md), [Pesos abertos (open weights)](pesos-abertos.md), [Mixture of Experts (MoE)](moe.md), [Avaliação (evaluation)](avaliacao.md)
 
 [Início](../README.md)
 
-## Papers (151)
+## Papers (152)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -153,6 +153,7 @@ Leis de escala descrevem como a perda tende a cair quando crescem dados, parâme
 | [Don't Drop Dropout: Optimizing Layer Sparsity for Efficient LLM Training and Inference](../Papers/inferencia/2609.05275-don-t-drop-dropout-optimizing-layer-sparsity-for-efficient.md) | 2026 | analise | 0 | #tema/pretreino #tema/poda #tema/decodificacao-especulativa #tema/escala |
 | [MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies](../Papers/modelos-pequenos-e-local/2404.06395-minicpm-unveiling-the-potential-of-small-language-models.md) | 2024 | modelo |  | #tema/modelos-pequenos #tema/escala #tema/pretreino #tema/otimizador #tema/pesos-abertos |
 | [BM25 Wins at Scale: A Scaling Study of Retrieval-Augmented Generation Paradigms](../Papers/memoria-rag-contexto/2607.26497-bm25-wins-at-scale-a-scaling-study-of-retrieval-augmented.md) | 2026 | analise |  | #tema/rag #tema/busca #tema/avaliacao #tema/escala #tema/embeddings #tema/grafo |
+| [Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models](../Papers/avaliacao/2206.04615-beyond-the-imitation-game-quantifying-and-extrapolating-the.md) | 2022 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/escala #tema/calibracao #tema/vies |
 | [Efficient Dictionary Learning with Switch Sparse Autoencoders](../Papers/interpretabilidade/2410.08201-efficient-dictionary-learning-with-switch-sparse.md) | 2024 | metodo |  | #tema/sae #tema/interpretabilidade #tema/moe #tema/escala |
 | [Stable Video Diffusion: Scaling Latent Video Diffusion Models to Large Datasets](../Papers/multimodal-e-mundo/2311.15127-stable-video-diffusion-scaling-latent-video-diffusion.md) | 2023 | modelo |  | #tema/difusao #tema/video #tema/dados #tema/multimodal #tema/escala |
 | [Janus-Pro: Unified Multimodal Understanding and Generation with Data and Model Scaling](../Papers/multimodal-e-mundo/2501.17811-janus-pro-unified-multimodal-understanding-and-generation.md) | 2025 | modelo |  | #tema/multimodal #tema/imagem #tema/escala #tema/dados #tema/pesos-abertos |
@@ -179,10 +180,20 @@ Leis de escala descrevem como a perda tende a cair quando crescem dados, parâme
 - [CS336: Language Modeling from Scratch](https://stanford-cs336.github.io/spring2025/): Disciplina de Stanford que ensina a construir um modelo de linguagem do zero. As tarefas cobrem tokenizador, arquitetura e otimizador, leis de escala e conversão de dumps crus do Common Crawl em dados de pretreino utilizáveis.
 - [Hydra: RL multi-agente para pesquisa na web (blog da Perplexity)](https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research): O blog da Perplexity Frontier Research apresenta o Hydra, um sistema de RL multi-agente que treina equipes de agentes de linguagem para pesquisa aberta na web ao vivo. O texto relata que cada agente roda pequenos programas em um sandbox de código para buscar e verificar fontes, coordena-se com colegas por um quadro de mensagens compartilhado e aprende com avaliadores de citação sem referência, moldados por custo em dólar e latência paralela modelada. A publicação anuncia a abertura do harness, da CLI e dos pesos do Hydra 1 Flash, e relata ganhos de coordenação e de custo em avaliações legais e financeiras.
 
-## Posts (20)
+## Posts (30)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [LeT escala Transformers de 0,16B a 7B prevendo embeddings](../Posts/X/2026-12-24-let-escala-transformers-de-0-16b-a-7b-prevendo.md) | @SihanXuOfficial | X | 2026-12-24 |
+| [Meta compara expansões do residual stream e propõe ESC](../Posts/X/2026-12-24-meta-compara-expansoes-do-residual-stream-e-propoe.md) | @paperswithcodee | X | 2026-12-24 |
+| [Prime Intellect publica relatório técnico do INTELLECT-4](../Posts/X/2026-12-24-prime-intellect-publica-relatorio-tecnico-do.md) | @PrimeIntellect | X | 2026-12-24 |
+| [Late-start RL reduz geração de rollouts em tarefas agênticas longas](../Posts/X/2026-12-22-late-start-rl-reduz-geracao-de-rollouts-em-tarefas.md) | @ShubhamPat1556 | X | 2026-12-22 |
+| [Autor aposta em looped transformers como próxima mudança de infra](../Posts/X/2026-12-22-autor-aposta-em-looped-transformers-como-proxima.md) | @eray_baydemir | X | 2026-12-22 |
+| [Resposta associa compressão ótima de tokens ao escalonamento de compute](../Posts/X/2026-12-21-resposta-associa-compressao-otima-de-tokens-ao.md) | @aliteracy | X | 2026-12-21 |
+| [Vocabulário menor melhora eficiência de MoEs](../Posts/X/2026-12-21-vocabulario-menor-melhora-eficiencia-de-moes.md) | @ChengLuo_lc | X | 2026-12-21 |
+| [Pré-treino com brackets economiza 21B de tokens em modelo de 3B](../Posts/X/2026-12-20-pre-treino-com-brackets-economiza-21b-de-tokens-em.md) | @joelniklaus | X | 2026-12-20 |
+| [Ramo paralelo no último loop supera loop sequencial extra](../Posts/X/2026-12-20-ramo-paralelo-no-ultimo-loop-supera-loop-sequencial.md) | @VincentLi748309 | X | 2026-12-20 |
+| [Estudo da Meta sugere modelo de 1,28B em bytes superando tokens](../Posts/X/2026-12-19-estudo-da-meta-sugere-modelo-de-1-28b-em-bytes.md) | @CrazyShyyt | X | 2026-12-19 |
 | [Weight Space Labs apresenta Theta, modelo de fundação de redes neurais](../Posts/X/2026-12-18-weight-space-labs-apresenta-theta-modelo-de.md) | @WeightSpaceLabs | X | 2026-12-18 |
 | [DeepSeek V4.1 Flash 1214 seria o lançamento aberto mais popular do trimestre](../Posts/X/2026-12-17-deepseek-v4-1-flash-1214-seria-o-lancamento-aberto.md) | @vercel_dev | X | 2026-12-17 |
 | [Hydra 1 Flash: modelo aberto treinado com RL multi-agente assíncrono](../Posts/X/2026-12-16-hydra-1-flash-modelo-aberto-treinado-com-rl-multi.md) | @denisyarats | X | 2026-12-16 |

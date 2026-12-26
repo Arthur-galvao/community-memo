@@ -74,3 +74,11 @@ Português é o idioma de trabalho do vault, sobretudo na variante brasileira, c
 - [Open Portuguese LLM Leaderboard - resultados brutos](https://huggingface.co/datasets/eduagarcia-temp/llm_pt_leaderboard_raw_results): Repositório de resultados brutos por modelo e tarefa do Open Portuguese LLM Leaderboard. Permite auditar e reproduzir as pontuações individuais que compõem o placar.
 - [Sabiá 4 Thinking](https://maritaca.ai/blog/sabia-4-thinking): Post da Maritaca AI sobre o Sabiá 4 Thinking, modelo de raciocínio da família Sabiá. Anuncia qualidade de fronteira em português pelo menor custo da categoria, com ganhos em uso de ferramentas, jurídico e qualidade das respostas.
 - [TucanoBR (Tucano)](https://huggingface.co/TucanoBR): Organização no Hugging Face que se descreve como desenvolvedora de modelos de fundação para línguas de baixos recursos. Reúne modelos Tucano e datasets como GigaVerbo e Tucano-SFT.
+
+## Posts (3)
+
+| Post | Autor | Rede | Data |
+|---|---|---|---|
+| [Modelo TTS pt-BR com menos de 1 MB roda em firmware ESP32](../Posts/X/2026-12-24-modelo-tts-pt-br-com-menos-de-1-mb-roda-em-firmware.md) | @semfence | X | 2026-12-24 |
+| [Lab brasileiro treina embeddings abertos por cerca de US$ 4](../Posts/X/2026-12-24-lab-brasileiro-treina-embeddings-abertos-por-cerca.md) | @daayoff | X | 2026-12-24 |
+| [Autor detalha treino do Martelo-1 para português do Brasil](../Posts/X/2026-12-19-autor-detalha-treino-do-martelo-1-para-portugues-do.md) | @fabriciocarraro | X | 2026-12-19 |

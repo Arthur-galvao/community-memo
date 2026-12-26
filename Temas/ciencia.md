@@ -9,7 +9,7 @@ Ciência é o processo de formular hipóteses, testar previsões e revisar concl
 
 [Início](../README.md)
 
-## Papers (89)
+## Papers (90)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -88,6 +88,7 @@ Ciência é o processo de formular hipóteses, testar previsões e revisar concl
 | [Can AI Agents Make Open-Ended Scientific Discovery? Evidence from Station](../Papers/matematica-e-ciencia/2610.08927-can-ai-agents-make-open-ended-scientific-discovery-evidence.md) | 2026 | sistema | 1 | #tema/agentes #tema/multiagente #tema/ciencia #tema/avaliacao |
 | [POSEIDON: Scaling Training Environments for Scientific Agents from Code Repositories](../Papers/matematica-e-ciencia/2610.32448-poseidon-scaling-training-environments-for-scientific.md) | 2026 | dataset | 1 | #tema/dados #tema/ciencia #tema/agentes #tema/codigo |
 | [AI Scientists as Engines of Discovery: A Case for Development within Reformed Institutions](../Papers/matematica-e-ciencia/2606.22859-ai-scientists-as-engines-of-discovery-a-case-for.md) | 2026 | posicao | 1 | #tema/agentes #tema/multiagente #tema/ciencia #tema/seguranca #tema/interpretabilidade |
+| [GPQA: A Graduate-Level Google-Proof Q&A Benchmark](../Papers/avaliacao/2311.12022-gpqa-a-graduate-level-google-proof-q-a-benchmark.md) | 2023 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/ciencia #tema/raciocinio |
 | [OpticsLab: Can LLM Agents Run Laboratory Experiments?](../Papers/avaliacao/2612.13082-opticslab-can-llm-agents-run-laboratory-experiments.md) | 2026 | benchmark | 0 | #tema/agentes #tema/ciencia #tema/avaliacao #tema/benchmark #tema/fisica #tema/ferramentas |
 | [Equivariant Sparse Autoencoders: Mechanistic Interpretability of Neural Networks on Symmetric Data](../Papers/interpretabilidade/2511.09432-equivariant-sparse-autoencoders-mechanistic.md) | 2025 | metodo | 0 | #tema/sae #tema/interpretabilidade #tema/estatistica #tema/ciencia |
 | [A Mechanistic Interpretability Study of an Astronomy Foundation Model](../Papers/interpretabilidade/2611.15653-a-mechanistic-interpretability-study-of-an-astronomy.md) | 2026 | analise | 0 | #tema/interpretabilidade #tema/multimodal #tema/ciencia #tema/probing #tema/circuitos |
@@ -130,10 +131,12 @@ Ciência é o processo de formular hipóteses, testar previsões e revisar concl
 - [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana): Ferramenta em Python para automatizar a criação de ilustrações acadêmicas voltadas a cientistas de IA.
 - [NVIDIA/earth2mip](https://github.com/NVIDIA/earth2mip): Framework em Python do Earth-2, projeto da NVIDIA, que permite a pesquisadores de clima comparar modelos de IA para tempo e clima.
 
-## Posts (4)
+## Posts (6)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [RAS aplica recursive self-improvement a campanhas científicas](../Posts/X/2026-12-25-ras-aplica-recursive-self-improvement-a-campanhas.md) | @yibo_02 | X | 2026-12-25 |
+| [NVIDIA abre PhysicsNeMo para simulações científicas aceleradas](../Posts/X/2026-12-20-nvidia-abre-physicsnemo-para-simulacoes-cientificas.md) | @CrazyShyyt | X | 2026-12-20 |
 | [PrimeIntellect pós-treina Nemotron 3.5 Super VL para design de chips](../Posts/X/2026-12-18-primeintellect-pos-treina-nemotron-3-5-super-vl.md) | @PrimeIntellect | X | 2026-12-18 |
 | [Claude aponta inconsistências entre figuras e números em paper da Nature](../Posts/X/2026-12-14-claude-aponta-inconsistencias-entre-figuras-e.md) | @AaronBlotnick | X | 2026-12-14 |
 | [Centenas de papers de ML usaram randn() do MATLAB, R ou Python para gerar dados](../Posts/Reddit/2026-12-12-centenas-de-papers-de-ml-usaram-randn-do-matlab-r.md) | u/Strong_Boy_757 | Reddit | 2026-12-12 |

@@ -79,10 +79,11 @@ Lean é um assistente de provas e linguagem de programação com tipos dependent
 - [DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2): Modelo de linguagem aberto para prova formal de teoremas em Lean 4, com dados de cold start coletados por um pipeline recursivo de prova baseado no DeepSeek-V3. O treino combina raciocínio informal e formal em um único modelo.
 - [MathArena](https://matharena.ai/): Plataforma de avaliação de LLMs em matemática criada pelo SRI Lab da ETH Zurich e pelo INSAIT, com competições como AIME e HMMT e benchmarks Lean, ArXivLean e SmallMath. A página traz atualizações de modelos em dezembro de 2026.
 
-## Posts (12)
+## Posts (13)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Autor publica 158 páginas de matemática contra JEPA como base única](../Posts/X/2026-12-22-autor-publica-158-paginas-de-matematica-contra-jepa.md) | @SteinsCTH | X | 2026-12-22 |
 | [Sete entusiastas e agentes de IA resolvem o Problema #361 de Erdős em Lean 4](../Posts/X/2026-12-19-sete-entusiastas-e-agentes-de-ia-resolvem-o.md) | @RyanYanBuilds | X | 2026-12-19 |
 | [Matemáticos contestam provas Lean embaralhadas de Alpöge; MIT confirma 41 válidas](../Posts/X/2026-12-19-matematicos-contestam-provas-lean-embaralhadas-de.md) | @aeejazkhan | X | 2026-12-19 |
 | [Paper prova em Lean 4 que JEPA e LeJEPA colapsam para 1% de acurácia em todo ótimo global](../Posts/X/2026-12-18-paper-prova-em-lean-4-que-jepa-e-lejepa-colapsam.md) | @superalesha | X | 2026-12-18 |

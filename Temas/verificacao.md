@@ -9,7 +9,7 @@ Verificação é a checagem de uma saída contra critérios explícitos, por mei
 
 [Início](../README.md)
 
-## Papers (114)
+## Papers (116)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -123,6 +123,8 @@ Verificação é a checagem de uma saída contra critérios explícitos, por mei
 | [Dockerless: Environment-Free Program Verifier for Coding Agents](../Papers/codigo/2606.28436-dockerless-environment-free-program-verifier-for-coding.md) | 2026 | metodo |  | #tema/verificacao #tema/agentes #tema/swe #tema/recompensa #tema/custo |
 | [Bilevel Coordinated Reflection: A Game-Theoretic Approach to Multi-Agent LLM Systems](../Papers/codigo/2609.02750-bilevel-coordinated-reflection-a-game-theoretic-approach-to.md) | 2026 | teoria |  | #tema/multiagente #tema/teoria #tema/agentes #tema/memoria #tema/verificacao |
 | [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](../Papers/memoria-rag-contexto/2310.11511-self-rag-learning-to-retrieve-generate-and-critique-through.md) | 2023 | metodo |  | #tema/rag #tema/verificacao #tema/instrucao #tema/autocorrecao |
+| [RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation](../Papers/avaliacao/2612.23642-relgraph-judge-verifying-inter-claim-relations-for-long.md) | 2026 | metodo | 0 | #tema/avaliacao #tema/juiz-llm #tema/alucinacao #tema/grafo #tema/verificacao |
+| [Training Verifiers to Solve Math Word Problems](../Papers/avaliacao/2110.14168-training-verifiers-to-solve-math-word-problems.md) | 2021 | dataset |  | #tema/avaliacao #tema/matematica #tema/raciocinio #tema/verificacao #tema/benchmark |
 | [Chain-of-Verification Reduces Hallucination in Large Language Models](../Papers/seguranca-e-honestidade/2309.11495-chain-of-verification-reduces-hallucination-in-large.md) | 2023 | metodo |  | #tema/alucinacao #tema/verificacao #tema/autocorrecao #tema/raciocinio |
 | [Theory-Level Autoformalization: From Isolated Statements to Unified Formal Knowledge Bases](../Papers/matematica-e-ciencia/2607.13292-theory-level-autoformalization-from-isolated-statements-to.md) | 2026 | posicao |  | #tema/prova-formal #tema/matematica #tema/verificacao |
 | [Triage-PiEvo: Evidence Admission for Principle-Evolving Scientific Agents](../Papers/matematica-e-ciencia/2610.14683-triage-pievo-evidence-admission-for-principle-evolving.md) | 2026 | metodo | 0 | #tema/agentes #tema/verificacao #tema/ciencia #tema/evolutivo #tema/autocorrecao |
@@ -136,7 +138,7 @@ Verificação é a checagem de uma saída contra critérios explícitos, por mei
 - [PRM800K](https://github.com/openai/prm800k): Dataset de supervisão de processo com 800 mil rótulos de corretude por passo em soluções de problemas do MATH. Acompanha o artigo Let's Verify Step by Step.
 - [anthropics/rattle (repositório oficial)](https://github.com/anthropics/rattle): Repositório da Anthropic para Rattle, linguagem com tipos dependentes e contratos verificados em AnTT, acompanhada do assistente de provas AnTT e de um modelo formal de x86 e Linux em Lean e AnTT. O README lista como demos um zlib verificado que descompacta cerca de 1.5x mais rápido que o libdeflate em benchmark preliminar, um raytracer verificado e mais de 230,000 teoremas da Mathlib traduzidos e checados.
 
-## Posts (8)
+## Posts (9)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
@@ -148,3 +150,4 @@ Verificação é a checagem de uma saída contra critérios explícitos, por mei
 | [LeanPDE: coleção para verificar computações numéricas em larga escala no Lean](../Posts/X/2026-12-07-leanpde-colecao-para-verificar-computacoes.md) | @AnimaAnandkumar | X | 2026-12-07 |
 | [Paper: amortizar o design sequencial de experimentos em LLMs de raciocínio](../Posts/X/2026-10-29-paper-amortizar-o-design-sequencial-de-experimentos.md) | @_akhaliq | X | 2026-10-29 |
 | [Solução de Navier-Stokes da OpenAI não bate com a verificação em Lean](../Posts/X/2026-10-08-solucao-de-navier-stokes-da-openai-nao-bate-com-a.md) | @ValerioCapraro | X | 2026-10-08 |
+| [Bend 2 usa checagem de provas para bloquear erros de IA](../Posts/X/2026-09-17-bend-2-usa-checagem-de-provas-para-bloquear-erros.md) | @VictorTaelin | X | 2026-09-17 |

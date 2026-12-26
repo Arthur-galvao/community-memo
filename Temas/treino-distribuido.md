@@ -59,10 +59,13 @@ No treino distribuído, vários aceleradores dividem os dados, as camadas ou os 
 - [verl](https://github.com/volcengine/verl): Biblioteca de treino por reforço para LLMs inspirada no Volcano Engine. É usada para rodar algoritmos como GRPO e PPO em modelos de raciocínio.
 - [Axolotl — Free and Open Source LLM Fine-tuning Framework](https://docs.axolotl.ai/): Framework aberto para ajuste fino de LLMs, com referência de configuração e guias de LoRA, otimizações de LoRA, QLoRA com FSDP e MoE LoRA em NVFP4. A documentação cita suporte recente a modelos como Mistral Large 4 e melhorias de treino distribuído com LoRA.
 
-## Posts (4)
+## Posts (7)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Polyphase Looped Language Models treina loops com mais estabilidade](../Posts/X/2026-12-25-polyphase-looped-language-models-treina-loops-com.md) | @zekunwang28 | X | 2026-12-25 |
+| [Nesterov Policy Optimization estabiliza RL assíncrono sem esquecimento](../Posts/X/2026-12-25-nesterov-policy-optimization-estabiliza-rl.md) | @paperswithcodee | X | 2026-12-25 |
+| [Lab brasileiro treina embeddings abertos por cerca de US$ 4](../Posts/X/2026-12-24-lab-brasileiro-treina-embeddings-abertos-por-cerca.md) | @daayoff | X | 2026-12-24 |
 | [Prime Intellect detalha INTELLECT-4: 5M rollouts em 9.5 dias de RL](../Posts/X/2026-12-19-prime-intellect-detalha-intellect-4-5m-rollouts-em.md) | @PrimeIntellect | X | 2026-12-19 |
 | [Livro do time de pós-treino da Hugging Face cobre o pipeline de treinar um LLM](../Posts/Reddit/2026-12-15-livro-do-time-de-pos-treino-da-hugging-face-cobre-o.md) | u/lewtun | Reddit | 2026-12-15 |
 | [NVIDIA usa TensorRT LLM como rollout no NeMo RL e lidera tempo de treino GRPO](../Posts/X/2026-12-14-nvidia-usa-tensorrt-llm-como-rollout-no-nemo-rl-e.md) | @NVIDIAAIInfra | X | 2026-12-14 |

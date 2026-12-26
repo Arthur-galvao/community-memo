@@ -97,12 +97,24 @@ Na recorrência, o estado escondido de um passo alimenta o passo seguinte, o que
 - [Flash Linear Attention (FLA)](https://github.com/fla-org/flash-linear-attention): Biblioteca de kernels e camadas de atenção linear e RNNs lineares, com implementações de RetNet, GLA, DeltaNet, Gated DeltaNet, RWKV, Mamba e várias outras ligadas aos seus artigos.
 - [ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories (blog da Liquid AI)](https://www.liquid.ai/blog/parattt): Post da Liquid AI sobre o ParaTTT, método que estima em paralelo as atualizações de memória de camadas de test-time training e refina as estimativas em rodadas. A empresa relata que um modelo de 340 milhões de parâmetros treina 7.3× mais rápido que o TTT-MLP em oito GPUs AMD MI325X e que o método supera Gated DeltaNet e Mamba-2 na extração de informações de documentos, em modelos de 340M e 1.3B parâmetros.
 
-## Posts (5)
+## Posts (17)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [RecurSearch aplica RLMs a AutoResearch com contexto crescente](../Posts/X/2026-12-25-recursearch-aplica-rlms-a-autoresearch-com-contexto.md) | @tylilacKaruha | X | 2026-12-25 |
+| [Polyphase Looped Language Models treina loops com mais estabilidade](../Posts/X/2026-12-25-polyphase-looped-language-models-treina-loops-com.md) | @zekunwang28 | X | 2026-12-25 |
+| [Choir Choir propõe modelo tiny com loops em experts e entre eles](../Posts/X/2026-12-25-choir-choir-propoe-modelo-tiny-com-loops-em-experts.md) | @puhcko | X | 2026-12-25 |
+| [LLM escreve pesos de Transformers looped sem gradiente descendente](../Posts/X/2026-12-25-llm-escreve-pesos-de-transformers-looped-sem.md) | @AhmedHeaklAI | X | 2026-12-25 |
+| [Paper sobre Loop Transformer combina loops paralelos e decodificação especulativa](../Posts/X/2026-12-24-paper-sobre-loop-transformer-combina-loops.md) | @rosinality | X | 2026-12-24 |
+| [Recurloop preserva estado entre tokens em modelos looped](../Posts/X/2026-12-24-recurloop-preserva-estado-entre-tokens-em-modelos.md) | @GaoDalie_AI | X | 2026-12-24 |
+| [Panorama reúne 12 arquiteturas looped de outubro a dezembro](../Posts/X/2026-12-24-panorama-reune-12-arquiteturas-looped-de-outubro-a.md) | @TheTuringPost | X | 2026-12-24 |
+| [Looped CNNs superam Looped ViTs com o mesmo número de parâmetros](../Posts/X/2026-12-24-looped-cnns-superam-looped-vits-com-o-mesmo-numero.md) | @askalphaxiv | X | 2026-12-24 |
+| [Autor aposta em looped transformers como próxima mudança de infra](../Posts/X/2026-12-22-autor-aposta-em-looped-transformers-como-proxima.md) | @eray_baydemir | X | 2026-12-22 |
+| [Sequential separa estado e predição em Transformers](../Posts/X/2026-12-20-sequential-separa-estado-e-predicao-em-transformers.md) | @ryankim17920 | X | 2026-12-20 |
+| [Ramo paralelo no último loop supera loop sequencial extra](../Posts/X/2026-12-20-ramo-paralelo-no-ultimo-loop-supera-loop-sequencial.md) | @VincentLi748309 | X | 2026-12-20 |
 | [Liquid AI apresenta ParaTTT para acelerar modelos recorrentes](../Posts/X/2026-12-18-liquid-ai-apresenta-parattt-para-acelerar-modelos.md) | @liquidai | X | 2026-12-18 |
 | [Discussão: Transformers não têm recorrência de memória latente entre camadas](../Posts/Reddit/2026-12-16-discussao-transformers-nao-tem-recorrencia-de.md) | u/Typical-Scene-5794 | Reddit | 2026-12-16 |
+| [LoopMax acelera Looped Transformers em média 9,9×](../Posts/X/2026-12-15-loopmax-acelera-looped-transformers-em-media-9-9.md) | @TheAITimeline | X | 2026-12-15 |
 | [Cadence: redes neurais em tempo real sem backprop, pesos congelados ou janela de contexto](../Posts/X/2026-12-13-cadence-redes-neurais-em-tempo-real-sem-backprop.md) | @muellerberndt | X | 2026-12-13 |
 | [Experimento repete camadas do Inkling 2 Mini até 30 vezes e observa estabilização](../Posts/X/2026-12-12-experimento-repete-camadas-do-inkling-2-mini-ate-30.md) | @ZhongyangLi0124 | X | 2026-12-12 |
 | [Rede de ReSUs aprende features hierárquicas sem backpropagation](../Posts/Reddit/2026-05-09-rede-de-resus-aprende-features-hierarquicas-sem.md) | u/44th--Hokage | Reddit | 2026-05-09 |

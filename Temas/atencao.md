@@ -187,10 +187,20 @@ A atenção é o mecanismo que permite a cada token consultar os demais e montar
 - [BertViz](https://github.com/jessevig/bertviz): Ferramenta para visualizar a atenção em modelos transformer, conforme descrito no repositório. Ajuda a inspecionar padrões de atenção entre tokens como apoio à interpretabilidade.
 - [Thread: Circuits](https://distill.pub/2020/circuits/): Thread do Distill que pergunta o que se pode aprender ao investir pesadamente na engenharia reversa de uma única rede neural. Reúne uma série de artigos visuais sobre circuitos em redes neurais.
 
-## Posts (12)
+## Posts (22)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Goodfire adiciona neurônios QK esparsos à atenção para interpretabilidade](../Posts/X/2026-12-25-goodfire-adiciona-neuronios-qk-esparsos-a-atencao.md) | @GoodfireAI | X | 2026-12-25 |
+| [Gated and Higher-Rank Delta Learning generaliza atualizações residuais](../Posts/X/2026-12-25-gated-and-higher-rank-delta-learning-generaliza.md) | @yifanzhang_ | X | 2026-12-25 |
+| [H-Net lê bytes crus e aprende onde cortar sem tokenizer](../Posts/X/2026-12-25-h-net-le-bytes-crus-e-aprende-onde-cortar-sem.md) | @GaoDalie_AI | X | 2026-12-25 |
+| [Choir Choir propõe modelo tiny com loops em experts e entre eles](../Posts/X/2026-12-25-choir-choir-propoe-modelo-tiny-com-loops-em-experts.md) | @puhcko | X | 2026-12-25 |
+| [Paper sobre Loop Transformer combina loops paralelos e decodificação especulativa](../Posts/X/2026-12-24-paper-sobre-loop-transformer-combina-loops.md) | @rosinality | X | 2026-12-24 |
+| [Panorama reúne 12 arquiteturas looped de outubro a dezembro](../Posts/X/2026-12-24-panorama-reune-12-arquiteturas-looped-de-outubro-a.md) | @TheTuringPost | X | 2026-12-24 |
+| [Meta compara expansões do residual stream e propõe ESC](../Posts/X/2026-12-24-meta-compara-expansoes-do-residual-stream-e-propoe.md) | @paperswithcodee | X | 2026-12-24 |
+| [Atenção linear do Qwen3.5 já teria neurônios interpretáveis](../Posts/X/2026-12-24-atencao-linear-do-qwen3-5-ja-teria-neuronios.md) | @treetowntree | X | 2026-12-24 |
+| [Sequential separa estado e predição em Transformers](../Posts/X/2026-12-20-sequential-separa-estado-e-predicao-em-transformers.md) | @ryankim17920 | X | 2026-12-20 |
+| [Paper da Meta dá atenção bidireacional a LLM preservando KV cache](../Posts/X/2026-12-20-paper-da-meta-da-atencao-bidireacional-a-llm.md) | @TheAITimeline | X | 2026-12-20 |
 | [Diferença entre LLMs autorregressivos e LLMs de difusão](../Posts/X/2026-12-18-diferenca-entre-llms-autorregressivos-e-llms-de.md) | @akshay_pachaar | X | 2026-12-18 |
 | [DFly2-QSA propõe draft especulativo de 382M para o Qwen4-35B-A3B](../Posts/X/2026-12-18-dfly2-qsa-propoe-draft-especulativo-de-382m-para-o.md) | @Oluwaphilemon1 | X | 2026-12-18 |
 | [Stanford publica curso de interpretabilidade mecânica com 10 aulas e 11 notebooks](../Posts/X/2026-12-17-stanford-publica-curso-de-interpretabilidade.md) | @himanshustwts | X | 2026-12-17 |

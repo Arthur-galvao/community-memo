@@ -123,10 +123,11 @@ Esparsidade é a propriedade de uma representação ter muitos valores zero, sej
 - [deepseek-ai/DeepSeek-MoE](https://github.com/deepseek-ai/DeepSeek-MoE): Repositório do DeepSeekMoE, trabalho sobre especialização de especialistas em modelos de linguagem mixture-of-experts. A licença é MIT.
 - [LLM Compressor](https://github.com/vllm-project/llm-compressor): Conjunto de algoritmos de quantização e transformações para pesos, ativações, KV cache e atenção. A página destaca novos podadores de especialistas (HOPE, AIMER e RAZOR) e suporte ampliado a quantização de camadas de predição multi-token.
 
-## Posts (5)
+## Posts (6)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Paper sobre Loop Transformer combina loops paralelos e decodificação especulativa](../Posts/X/2026-12-24-paper-sobre-loop-transformer-combina-loops.md) | @rosinality | X | 2026-12-24 |
 | [OpenNeon: projeto aberto tenta reproduzir a arquitetura do Gemini 4 Neon](../Posts/X/2026-12-16-openneon-projeto-aberto-tenta-reproduzir-a.md) | @KyeGomezB | X | 2026-12-16 |
 | [Asynchronous Attention reaproveita a atenção do token anterior para acelerar MoE](../Posts/X/2026-12-10-asynchronous-attention-reaproveita-a-atencao-do.md) | @SohirMaskey | X | 2026-12-10 |
 | [Estudo mede previsibilidade da ativação de experts em dezesseis modelos MoE](../Posts/X/2026-12-08-estudo-mede-previsibilidade-da-ativacao-de-experts.md) | @DaizeDongCS | X | 2026-12-08 |

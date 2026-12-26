@@ -51,8 +51,9 @@ Modelos de espaço de estados representam a sequência por um estado interno atu
 - [ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories (blog da Liquid AI)](https://www.liquid.ai/blog/parattt): Post da Liquid AI sobre o ParaTTT, método que estima em paralelo as atualizações de memória de camadas de test-time training e refina as estimativas em rodadas. A empresa relata que um modelo de 340 milhões de parâmetros treina 7.3× mais rápido que o TTT-MLP em oito GPUs AMD MI325X e que o método supera Gated DeltaNet e Mamba-2 na extração de informações de documentos, em modelos de 340M e 1.3B parâmetros.
 - [FutureMLS-Lab/FlashStates (repositório)](https://github.com/FutureMLS-Lab/FlashStates): Repositório do FlashStates, projeto para desbloquear gestão flexível de estados híbridos em inferência de LLMs para agentes, sob licença Apache 2.0. A descrição e o README associam o código a atenção linear, Mamba, CUDA e modelos como GLM, Kimi e Qwen, e apontam para o site flashstates.ai e para o paper na alphaXiv.
 
-## Posts (1)
+## Posts (2)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [DiffuMamba-H-8B reduz pico de GPU e dobra throughput](../Posts/X/2026-12-25-diffumamba-h-8b-reduz-pico-de-gpu-e-dobra-throughput.md) | @VaibhavS_16 | X | 2026-12-25 |
 | [Liquid AI apresenta ParaTTT para acelerar modelos recorrentes](../Posts/X/2026-12-18-liquid-ai-apresenta-parattt-para-acelerar-modelos.md) | @liquidai | X | 2026-12-18 |

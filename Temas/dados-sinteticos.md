@@ -160,10 +160,14 @@ Dados sintéticos são exemplos produzidos por modelos, regras ou simuladores em
 - [Open R1](https://github.com/huggingface/open-r1): Reprodução totalmente aberta do DeepSeek-R1, com scripts de SFT e GRPO via TRL, geração de dados sintéticos com Distilabel e datasets como Mixture-of-Thoughts. O mantenedor informa que o projeto não é mais mantido e indica o TRL para treino hoje.
 - [Reasoning Gym](https://github.com/open-thought/reasoning-gym): Coleção de ambientes procedurais para treinar e avaliar raciocínio, cobrindo tarefas como álgebra, lógica e contagem. Gera dados sintéticos com dificuldade controlável.
 
-## Posts (5)
+## Posts (9)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Método supera SFT e GRPO quando o modelo falha em todos os rollouts](../Posts/X/2026-12-25-metodo-supera-sft-e-grpo-quando-o-modelo-falha-em.md) | @ShubhamPat1556 | X | 2026-12-25 |
+| [Dataset aberto reúne 10.051 traces verificadas para small models](../Posts/X/2026-12-25-dataset-aberto-reune-10-051-traces-verificadas-para.md) | @NFT_Chen | X | 2026-12-25 |
+| [Agentes reescrevem tarefas de RL e mais que dobram ganho no Terminal-Bench](../Posts/X/2026-12-20-agentes-reescrevem-tarefas-de-rl-e-mais-que-dobram.md) | @TheAITimeline | X | 2026-12-20 |
+| [Pré-treino com brackets economiza 21B de tokens em modelo de 3B](../Posts/X/2026-12-20-pre-treino-com-brackets-economiza-21b-de-tokens-em.md) | @joelniklaus | X | 2026-12-20 |
 | [Membro da equipe detalha treino do Nemotron-Cascade 3 e promete relatório](../Posts/X/2026-12-19-membro-da-equipe-detalha-treino-do-nemotron-cascade.md) | @wbx_life | X | 2026-12-19 |
 | [Antinuous lança plataforma de ajuste fino construída com a Context.dev](../Posts/X/2026-12-17-antinuous-lanca-plataforma-de-ajuste-fino.md) | @antinuous_ | X | 2026-12-17 |
 | [Como gerar supervisão para LLMs raciocinarem sobre contrafactuais](../Posts/X/2026-12-07-como-gerar-supervisao-para-llms-raciocinarem-sobre.md) | @MihaelaVDS | X | 2026-12-07 |

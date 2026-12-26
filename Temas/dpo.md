@@ -55,8 +55,9 @@ A otimização direta de preferências ajusta a política usando diretamente par
 - [Preference Tuning LLMs with Direct Preference Optimization Methods](https://huggingface.co/blog/pref-tuning): Avaliação empírica de DPO, IPO e KTO em modelos de 7B, com varredura de hiperparâmetros como beta e avaliação no MT-Bench. Conclui que DPO é o mais robusto no conjunto, e inclui adendo sobre um erro corrigido na implementação de IPO no TRL.
 - [TRL (Transformers Reinforcement Learning)](https://huggingface.co/docs/trl): Biblioteca completa para treinar modelos de linguagem com SFT, GRPO, DPO, modelagem de recompensa e outros métodos. Inclui o AsyncGRPOTrainer estável, que desacopla geração e treino com um servidor vLLM. Documenta integrações com PEFT, DeepSpeed, Unsloth e vLLM.
 
-## Posts (1)
+## Posts (2)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Alinhamento geral de chat melhora 14B em 9,2 pontos em código](../Posts/X/2026-12-25-alinhamento-geral-de-chat-melhora-14b-em-9-2-pontos.md) | @che_shr_cat | X | 2026-12-25 |
 | [SFT, DPO e RLVR explicados pelas formas de supervisão](../Posts/X/2026-10-14-sft-dpo-e-rlvr-explicados-pelas-formas-de-supervisao.md) | @_avichawla | X | 2026-10-14 |

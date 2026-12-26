@@ -3,7 +3,7 @@ tags: [mapa]
 ---
 # Modelos abertos no Hugging Face
 
-731 modelos entre os mais curtidos e os mais ativos em 19/12/2026. São dados do próprio Hugging Face; nada foi testado. [Início](README.md)
+731 modelos entre os mais curtidos e os mais ativos em 26/12/2026. São dados do próprio Hugging Face; nada foi testado. [Início](README.md)
 
 ## Texto (387)
 
@@ -70,7 +70,7 @@ tags: [mapa]
 | [microsoft/Phi-3-mini-128k-instruct](https://huggingface.co/microsoft/Phi-3-mini-128k-instruct) | 1.7k | 112.6k | mit | 2024-04-22 |  |
 | [jialinyyzz/humanizer](https://huggingface.co/jialinyyzz/humanizer) | 1.7k | 571.3k | apache-2.0 | 2026-09-11 |  |
 | [deepseek-ai/DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) | 1.7k | 755k | mit | 2025-01-20 | [2501.12948](Papers/pos-treino-e-rl/2501.12948-deepseek-r1-incentivizing-reasoning-capability-in-llms-via.md) |
-| [google/gemma-2-2b-it](https://huggingface.co/google/gemma-2-2b-it) | 1.6k | 249.7k | gemma | 2024-07-16 | [2009.03300](https://arxiv.org/abs/2009.03300) |
+| [google/gemma-2-2b-it](https://huggingface.co/google/gemma-2-2b-it) | 1.6k | 249.7k | gemma | 2024-07-16 | [2009.03300](Papers/avaliacao/2009.03300-measuring-massive-multitask-language-understanding.md) |
 | [deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B) | 1.6k | 523.8k | mit | 2025-01-20 | [2501.12948](Papers/pos-treino-e-rl/2501.12948-deepseek-r1-incentivizing-reasoning-capability-in-llms-via.md) |
 | [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | 1.6k | 4710.4k | apache-2.0 | 2024-09-16 | [2309.00071](https://arxiv.org/abs/2309.00071) |
 | [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | 1.6k | 5361.5k | apache-2.0 | 2025-04-27 | [2309.00071](https://arxiv.org/abs/2309.00071) |
@@ -82,7 +82,7 @@ tags: [mapa]
 | [LiquidAI/LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) | 1.5k | 152k | other | 2026-10-23 | [2612.00514](Papers/multimodal-e-mundo/2612.00514-lfm3-technical-report.md) |
 | [microsoft/Phi-3-mini-4k-instruct](https://huggingface.co/microsoft/Phi-3-mini-4k-instruct) | 1.5k | 286.9k | mit | 2024-04-22 |  |
 | [prism-ml/Ternary-Bonsai-27B-gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf) | 1.4k | 29k | apache-2.0 | 2026-07-04 |  |
-| [google/gemma-3-1b-it](https://huggingface.co/google/gemma-3-1b-it) | 1.4k | 196.7k | gemma | 2025-03-10 | [1905.07830](https://arxiv.org/abs/1905.07830) |
+| [google/gemma-3-1b-it](https://huggingface.co/google/gemma-3-1b-it) | 1.4k | 196.7k | gemma | 2025-03-10 | [1905.07830](Papers/avaliacao/1905.07830-hellaswag-can-a-machine-really-finish-your-sentence.md) |
 | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | 1.4k | 84.9k | apache-2.0 | 2026-11-18 | [2506.07900](https://arxiv.org/abs/2506.07900) |
 | [litert-community/Gemma3-1B-IT](https://huggingface.co/litert-community/Gemma3-1B-IT) | 1.4k | 12.7k | gemma | 2025-03-11 |  |
 | [zai-org/GLM-4.5](https://huggingface.co/zai-org/GLM-4.5) | 1.4k | 198.1k | mit | 2025-07-20 | [2508.06471](https://arxiv.org/abs/2508.06471) |
@@ -145,7 +145,7 @@ tags: [mapa]
 | [tencent/Hy3](https://huggingface.co/tencent/Hy3) | 979 | 14.7k | apache-2.0 | 2026-07-02 |  |
 | [microsoft/Phi-3-vision-128k-instruct](https://huggingface.co/microsoft/Phi-3-vision-128k-instruct) | 969 | 46.5k | mit | 2024-05-19 |  |
 | [deepseek-ai/DeepSeek-R1-Zero](https://huggingface.co/deepseek-ai/DeepSeek-R1-Zero) | 968 | 5.9k | mit | 2025-01-20 | [2501.12948](Papers/pos-treino-e-rl/2501.12948-deepseek-r1-incentivizing-reasoning-capability-in-llms-via.md) |
-| [google/gemma-2-9b-it](https://huggingface.co/google/gemma-2-9b-it) | 953 | 521.3k | gemma | 2024-06-24 | [2009.03300](https://arxiv.org/abs/2009.03300) |
+| [google/gemma-2-9b-it](https://huggingface.co/google/gemma-2-9b-it) | 953 | 521.3k | gemma | 2024-06-24 | [2009.03300](Papers/avaliacao/2009.03300-measuring-massive-multitask-language-understanding.md) |
 | [unsloth/gpt-oss-20b-GGUF](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 952 | 551.7k | apache-2.0 | 2025-08-05 |  |
 | [prism-ml/Bonsai-27B-gguf](https://huggingface.co/prism-ml/Bonsai-27B-gguf) | 948 | 123.5k | apache-2.0 | 2026-07-04 |  |
 | [deepseek-ai/DeepSeek-R1-Distill-Qwen-7B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) | 936 | 271.7k | mit | 2025-01-20 | [2501.12948](Papers/pos-treino-e-rl/2501.12948-deepseek-r1-incentivizing-reasoning-capability-in-llms-via.md) |
@@ -181,7 +181,7 @@ tags: [mapa]
 | [Qwen/Qwen3-235B-A22B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507) | 810 | 20.3k | apache-2.0 | 2025-07-21 | [2402.17463](https://arxiv.org/abs/2402.17463) |
 | [prism-ml/Bonsai-8B-gguf](https://huggingface.co/prism-ml/Bonsai-8B-gguf) | 804 | 64.8k | apache-2.0 | 2026-03-18 |  |
 | [nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB) | 800 | 241.9k | other | 2026-10-05 | [2509.04292](https://arxiv.org/abs/2509.04292) |
-| [google/gemma-2-2b](https://huggingface.co/google/gemma-2-2b) | 796 | 72.7k | gemma | 2024-07-16 | [2009.03300](https://arxiv.org/abs/2009.03300) |
+| [google/gemma-2-2b](https://huggingface.co/google/gemma-2-2b) | 796 | 72.7k | gemma | 2024-07-16 | [2009.03300](Papers/avaliacao/2009.03300-measuring-massive-multitask-language-understanding.md) |
 | [Qwen/Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | 794 | 3604.1k | apache-2.0 | 2024-09-16 | [2407.10671](https://arxiv.org/abs/2407.10671) |
 | [Qwen/Qwen-7B-Chat](https://huggingface.co/Qwen/Qwen-7B-Chat) | 790 | 43.8k | other | 2023-08-03 | [2309.16609](Papers/modelos-pequenos-e-local/2309.16609-qwen-technical-report.md) |
 | [Qwen/Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) | 782 | 3270.6k | apache-2.0 | 2025-04-27 | [2309.00071](https://arxiv.org/abs/2309.00071) |
@@ -200,7 +200,7 @@ tags: [mapa]
 | [upstage/Solar-Open2-250B](https://huggingface.co/upstage/Solar-Open2-250B) | 745 | 42.9k | other | 2026-07-22 | [2607.20062](https://arxiv.org/abs/2607.20062) |
 | [XiaomiMiMo/MiMo-V2-Flash](https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash) | 743 | 8k | mit | 2025-12-16 |  |
 | [Gustavosta/MagicPrompt-Stable-Diffusion](https://huggingface.co/Gustavosta/MagicPrompt-Stable-Diffusion) | 740 | 5.6k | mit | 2022-09-17 |  |
-| [google/gemma-2-9b](https://huggingface.co/google/gemma-2-9b) | 737 | 17k | gemma | 2024-06-24 | [2009.03300](https://arxiv.org/abs/2009.03300) |
+| [google/gemma-2-9b](https://huggingface.co/google/gemma-2-9b) | 737 | 17k | gemma | 2024-06-24 | [2009.03300](Papers/avaliacao/2009.03300-measuring-massive-multitask-language-understanding.md) |
 | [deepseek-ai/DeepSeek-V2.5](https://huggingface.co/deepseek-ai/DeepSeek-V2.5) | 734 | 2.4k | other | 2024-09-05 | [2405.04434](Papers/arquiteturas/2405.04434-deepseek-v2-a-strong-economical-and-efficient-mixture-of.md) |
 | [deepseek-ai/DeepSeek-V3.2-Speciale](https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale) | 732 | 2.6k | mit | 2025-11-28 |  |
 | [anon8231489123/gpt4-x-alpaca-13b-native-4bit-128g](https://huggingface.co/anon8231489123/gpt4-x-alpaca-13b-native-4bit-128g) | 727 | 218 | ? | 2023-04-01 |  |
@@ -217,7 +217,7 @@ tags: [mapa]
 | [TheBloke/Llama-2-13B-chat-GGML](https://huggingface.co/TheBloke/Llama-2-13B-chat-GGML) | 692 | 191 | other | 2023-07-18 | [2307.09288](https://arxiv.org/abs/2307.09288) |
 | [Open-Orca/Mistral-7B-OpenOrca](https://huggingface.co/Open-Orca/Mistral-7B-OpenOrca) | 692 | 493 | apache-2.0 | 2023-09-29 | [2306.02707](https://arxiv.org/abs/2306.02707) |
 | [Qwen/Qwen2-7B-Instruct](https://huggingface.co/Qwen/Qwen2-7B-Instruct) | 692 | 220.7k | apache-2.0 | 2024-06-04 | [2309.00071](https://arxiv.org/abs/2309.00071) |
-| [google/gemma-3n-E2B-it-litert-lm](https://huggingface.co/google/gemma-3n-E2B-it-litert-lm) | 692 | 2.1k | gemma | 2025-06-06 | [1905.07830](https://arxiv.org/abs/1905.07830) |
+| [google/gemma-3n-E2B-it-litert-lm](https://huggingface.co/google/gemma-3n-E2B-it-litert-lm) | 692 | 2.1k | gemma | 2025-06-06 | [1905.07830](Papers/avaliacao/1905.07830-hellaswag-can-a-machine-really-finish-your-sentence.md) |
 | [deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct](https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct) | 691 | 65k | other | 2024-06-14 | [2401.06066](Papers/arquiteturas/2401.06066-deepseekmoe-towards-ultimate-expert-specialization-in.md) |
 | [shenzhi-wang/Llama3-8B-Chinese-Chat](https://huggingface.co/shenzhi-wang/Llama3-8B-Chinese-Chat) | 689 | 9.4k | llama3 | 2024-04-21 | [2403.07691](https://arxiv.org/abs/2403.07691) |
 | [bigcode/starcoder2-15b](https://huggingface.co/bigcode/starcoder2-15b) | 685 | 4.7k | bigcode-openrail-m | 2024-02-20 | [2305.13245](Papers/arquiteturas/2305.13245-gqa-training-generalized-multi-query-transformer-models.md) |
@@ -247,7 +247,7 @@ tags: [mapa]
 | [black-forest-labs/flung-8b](https://huggingface.co/black-forest-labs/flung-8b) | 647 | 8.3k | cc-by-nc-4.0 | 2026-12-04 | [2612.06003](https://arxiv.org/abs/2612.06003) |
 | [NousResearch/Arete-27B](https://huggingface.co/NousResearch/Arete-27B) | 643 | 13.4k | apache-2.0 | 2026-11-06 |  |
 | [Qwen/Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) | 637 | 1813k | apache-2.0 | 2025-04-27 | [2505.09388](Papers/avaliacao/2505.09388-qwen3-technical-report.md) |
-| [google/gemma-3n-E4B-it-litert-lm](https://huggingface.co/google/gemma-3n-E4B-it-litert-lm) | 637 | 2.5k | gemma | 2025-06-06 | [1905.07830](https://arxiv.org/abs/1905.07830) |
+| [google/gemma-3n-E4B-it-litert-lm](https://huggingface.co/google/gemma-3n-E4B-it-litert-lm) | 637 | 2.5k | gemma | 2025-06-06 | [1905.07830](Papers/avaliacao/1905.07830-hellaswag-can-a-machine-really-finish-your-sentence.md) |
 | [baichuan-inc/Baichuan-13B-Chat](https://huggingface.co/baichuan-inc/Baichuan-13B-Chat) | 633 | 8k | ? | 2023-07-08 | [2104.09864](https://arxiv.org/abs/2104.09864) |
 | [meta-llama/Llama-2-7b-chat](https://huggingface.co/meta-llama/Llama-2-7b-chat) | 631 | 21 | llama2 | 2023-07-09 | [2307.09288](https://arxiv.org/abs/2307.09288) |
 | [slm4all/SLM4ALL-v1](https://huggingface.co/slm4all/SLM4ALL-v1) | 631 | 93.2k | apache-2.0 | 2026-12-10 |  |
@@ -272,7 +272,7 @@ tags: [mapa]
 | [Qwen/Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B) | 582 | 12203.2k | apache-2.0 | 2025-04-27 | [2309.00071](https://arxiv.org/abs/2309.00071) |
 | [microsoft/Phi-3.5-MoE-instruct](https://huggingface.co/microsoft/Phi-3.5-MoE-instruct) | 580 | 15.8k | mit | 2024-08-17 | [2404.14219](Papers/modelos-pequenos-e-local/2404.14219-phi-3-technical-report-a-highly-capable-language-model.md) |
 | [agentica-org/DeepScaleR-1.5B-Preview](https://huggingface.co/agentica-org/DeepScaleR-1.5B-Preview) | 579 | 3.9k | mit | 2025-01-29 |  |
-| [google/gemma-2-27b-it](https://huggingface.co/google/gemma-2-27b-it) | 576 | 16.5k | gemma | 2024-06-24 | [2009.03300](https://arxiv.org/abs/2009.03300) |
+| [google/gemma-2-27b-it](https://huggingface.co/google/gemma-2-27b-it) | 576 | 16.5k | gemma | 2024-06-24 | [2009.03300](Papers/avaliacao/2009.03300-measuring-massive-multitask-language-understanding.md) |
 | [NousResearch/Yarn-Mistral-7b-128k](https://huggingface.co/NousResearch/Yarn-Mistral-7b-128k) | 574 | 579 | apache-2.0 | 2023-10-31 | [2309.00071](https://arxiv.org/abs/2309.00071) |
 | [sapientinc/HRM-Text-1B](https://huggingface.co/sapientinc/HRM-Text-1B) | 573 | 2.9k | apache-2.0 | 2026-05-17 | [2605.20613](https://arxiv.org/abs/2605.20613) |
 | [inclusionAI/Ling-3.0-tiny](https://huggingface.co/inclusionAI/Ling-3.0-tiny) | 573 | 12.1k | mit | 2026-08-10 |  |
@@ -427,13 +427,13 @@ tags: [mapa]
 | [Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) | 2.3k | 1341.6k | apache-2.0 | 2026-04-21 |  |
 | [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | 2.3k | 10085.2k | apache-2.0 | 2026-11-20 |  |
 | [meta-models/Muse-Glimmer-30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) | 2.2k | 159.5k | apache-2.0 | 2026-08-09 | [2504.13181](https://arxiv.org/abs/2504.13181) |
-| [google/gemma-3-27b-it](https://huggingface.co/google/gemma-3-27b-it) | 2.1k | 233.5k | gemma | 2025-03-01 | [1905.07830](https://arxiv.org/abs/1905.07830) |
+| [google/gemma-3-27b-it](https://huggingface.co/google/gemma-3-27b-it) | 2.1k | 233.5k | gemma | 2025-03-01 | [1905.07830](Papers/avaliacao/1905.07830-hellaswag-can-a-machine-really-finish-your-sentence.md) |
 | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | 1.9k | 3041.5k | apache-2.0 | 2026-03-11 | [2607.02770](Papers/multimodal-e-mundo/2607.02770-gemma-4-technical-report.md) |
 | [unsloth/Qwen3.8-Flash-Next-GGUF](https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF) | 1.9k | 9045.5k | other | 2026-08-26 |  |
 | [thinkingmachines/Inkling](https://huggingface.co/thinkingmachines/Inkling) | 1.9k | 130.1k | apache-2.0 | 2026-07-14 |  |
 | [unsloth/Qwen3.6-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF) | 1.9k | 2299.4k | apache-2.0 | 2026-04-16 |  |
 | [microsoft/Florence-2-large](https://huggingface.co/microsoft/Florence-2-large) | 1.9k | 253.8k | mit | 2024-06-15 | [2311.06242](https://arxiv.org/abs/2311.06242) |
-| [google/gemma-3-4b-it](https://huggingface.co/google/gemma-3-4b-it) | 1.8k | 898.6k | gemma | 2025-02-20 | [1905.07830](https://arxiv.org/abs/1905.07830) |
+| [google/gemma-3-4b-it](https://huggingface.co/google/gemma-3-4b-it) | 1.8k | 898.6k | gemma | 2025-02-20 | [1905.07830](Papers/avaliacao/1905.07830-hellaswag-can-a-machine-really-finish-your-sentence.md) |
 | [Qwen/Qwen2.5-VL-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct) | 1.8k | 2770k | apache-2.0 | 2025-01-26 | [2309.00071](https://arxiv.org/abs/2309.00071) |
 | [microsoft/OmniParser](https://huggingface.co/microsoft/OmniParser) | 1.7k | 1.6k | mit | 2024-10-07 | [2408.00203](https://arxiv.org/abs/2408.00203) |
 | [meta-llama/Llama-3.2-11B-Vision-Instruct](https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct) | 1.7k | 44.3k | llama3.2 | 2024-09-18 | [2204.05149](https://arxiv.org/abs/2204.05149) |
@@ -446,7 +446,7 @@ tags: [mapa]
 | [Qwen/Qwen3.5-35B-A3B](https://huggingface.co/Qwen/Qwen3.5-35B-A3B) | 1.6k | 673.9k | apache-2.0 | 2026-02-24 |  |
 | [stepfun-ai/GOT-OCR2_0](https://huggingface.co/stepfun-ai/GOT-OCR2_0) | 1.6k | 103.4k | apache-2.0 | 2024-09-12 | [2409.01704](https://arxiv.org/abs/2409.01704) |
 | [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 1.5k | 6.1k | other | 2026-12-16 |  |
-| [google/gemma-3n-E4B-it-litert-preview](https://huggingface.co/google/gemma-3n-E4B-it-litert-preview) | 1.5k | 0 | gemma | 2025-05-18 | [1905.07830](https://arxiv.org/abs/1905.07830) |
+| [google/gemma-3n-E4B-it-litert-preview](https://huggingface.co/google/gemma-3n-E4B-it-litert-preview) | 1.5k | 0 | gemma | 2025-05-18 | [1905.07830](Papers/avaliacao/1905.07830-hellaswag-can-a-machine-really-finish-your-sentence.md) |
 | [vikhyatk/moondream2](https://huggingface.co/vikhyatk/moondream2) | 1.4k | 1770.6k | apache-2.0 | 2024-03-04 |  |
 | [moonshotai/Kimi-K2.7-Code](https://huggingface.co/moonshotai/Kimi-K2.7-Code) | 1.4k | 76k | other | 2026-06-11 |  |
 | [unsloth/gemma-4-26B-A4B-it-GGUF](https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF) | 1.4k | 6185.8k | apache-2.0 | 2026-04-01 |  |

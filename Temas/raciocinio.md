@@ -5,11 +5,11 @@ tags: [tema/raciocinio]
 
 Raciocínio, em IA, é a capacidade de decompor um problema em etapas intermediárias antes de chegar à resposta. Ele é útil em matemática, planejamento e outras tarefas compostas, nas quais um único salto é pouco confiável. Cadeias mais longas gastam mais tokens e latência, e nem sempre maior extensão significa maior precisão, pois o modelo pode justificar um erro inicial.
 
-**Temas vizinhos:** [Cadeia de raciocínio (chain of thought, CoT)](cot.md), [Avaliação (evaluation)](avaliacao.md), [Aprendizado por reforço (RL)](rl.md), [Recompensa (reward)](recompensa.md), [Agentes (agents)](agentes.md), [Matemática](matematica.md)
+**Temas vizinhos:** [Cadeia de raciocínio (chain of thought, CoT)](cot.md), [Avaliação (evaluation)](avaliacao.md), [Aprendizado por reforço (RL)](rl.md), [Recompensa (reward)](recompensa.md), [Matemática](matematica.md), [Agentes (agents)](agentes.md)
 
 [Início](../README.md)
 
-## Papers (392)
+## Papers (398)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -381,6 +381,12 @@ Raciocínio, em IA, é a capacidade de decompor um problema em etapas intermedi�
 | [VBVR-Pro: A Scalable and Verifiable Suite for Native Visual Reasoning](../Papers/codigo/2608.26105-vbvr-pro-a-scalable-and-verifiable-suite-for-native-visual.md) | 2026 | dataset |  | #tema/multimodal #tema/visao #tema/video #tema/raciocinio #tema/recompensa |
 | [Investigating the Role of Reasoning-Language Alignment in Monolingual Retrieval-Augmented Generation](../Papers/memoria-rag-contexto/2610.03136-investigating-the-role-of-reasoning-language-alignment-in.md) | 2026 | analise | 0 | #tema/rag #tema/multilingue #tema/raciocinio #tema/avaliacao |
 | [Can Test-Time Memory Evolution Outperform Test-Time Training for Scientific Discovery?](../Papers/memoria-rag-contexto/2610.32046-can-test-time-memory-evolution-outperform-test-time.md) | 2026 | metodo | 0 | #tema/memoria #tema/agentes #tema/raciocinio #tema/custo |
+| [Training Verifiers to Solve Math Word Problems](../Papers/avaliacao/2110.14168-training-verifiers-to-solve-math-word-problems.md) | 2021 | dataset |  | #tema/avaliacao #tema/matematica #tema/raciocinio #tema/verificacao #tema/benchmark |
+| [ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates](../Papers/avaliacao/2612.29148-clintrace-benchmarking-clinical-reasoning-as-evidence.md) | 2026 | benchmark | 0 | #tema/avaliacao #tema/benchmark #tema/raciocinio |
+| [MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark](../Papers/avaliacao/2406.01574-mmlu-pro-a-more-robust-and-challenging-multi-task-language.md) | 2024 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/raciocinio #tema/cot |
+| [GPQA: A Graduate-Level Google-Proof Q&A Benchmark](../Papers/avaliacao/2311.12022-gpqa-a-graduate-level-google-proof-q-a-benchmark.md) | 2023 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/ciencia #tema/raciocinio |
+| [Measuring Mathematical Problem Solving With the MATH Dataset](../Papers/avaliacao/2103.03874-measuring-mathematical-problem-solving-with-the-math-dataset.md) | 2021 | dataset |  | #tema/avaliacao #tema/matematica #tema/raciocinio #tema/benchmark |
+| [Measuring Massive Multitask Language Understanding](../Papers/avaliacao/2009.03300-measuring-massive-multitask-language-understanding.md) | 2020 | benchmark |  | #tema/avaliacao #tema/benchmark #tema/raciocinio #tema/dados |
 | [Qwen3 Technical Report](../Papers/avaliacao/2505.09388-qwen3-technical-report.md) | 2025 | modelo |  | #tema/pesos-abertos #tema/relatorio-tecnico #tema/moe #tema/raciocinio #tema/multilingue #tema/orcamento-de-raciocinio |
 | [From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search](../Papers/avaliacao/2607.24280-from-proprietary-to-open-source-bridging-the-distribution.md) | 2026 | metodo |  | #tema/destilacao #tema/rl #tema/agentes #tema/busca #tema/raciocinio |
 | [Identifying Semantic Induction Heads to Understand In-Context Learning](../Papers/interpretabilidade/2402.13055-identifying-semantic-induction-heads-to-understand-in.md) | 2024 | analise |  | #tema/interpretabilidade #tema/atencao #tema/raciocinio |
@@ -481,10 +487,24 @@ Raciocínio, em IA, é a capacidade de decompor um problema em etapas intermedi�
 - [DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2): Modelo de linguagem aberto para prova formal de teoremas em Lean 4, com dados de cold start coletados por um pipeline recursivo de prova baseado no DeepSeek-V3. O treino combina raciocínio informal e formal em um único modelo.
 - [Sabiá 4 Thinking](https://maritaca.ai/blog/sabia-4-thinking): Post da Maritaca AI sobre o Sabiá 4 Thinking, modelo de raciocínio da família Sabiá. Anuncia qualidade de fronteira em português pelo menor custo da categoria, com ganhos em uso de ferramentas, jurídico e qualidade das respostas.
 
-## Posts (41)
+## Posts (55)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [A²-JEPA melhora planejamento com metas não vistas de 23,9% a 71,9%](../Posts/X/2026-12-25-a2-jepa-melhora-planejamento-com-metas-nao-vistas.md) | @Zhiwei4869 | X | 2026-12-25 |
+| [Alinhamento geral de chat melhora 14B em 9,2 pontos em código](../Posts/X/2026-12-25-alinhamento-geral-de-chat-melhora-14b-em-9-2-pontos.md) | @che_shr_cat | X | 2026-12-25 |
+| [Teste de US$ 48,27 comparou Pedagogical RL com GRPO e DAPO](../Posts/X/2026-12-25-teste-de-us-48-27-comparou-pedagogical-rl-com-grpo.md) | @ethantsliu | X | 2026-12-25 |
+| [Dataset aberto reúne 10.051 traces verificadas para small models](../Posts/X/2026-12-25-dataset-aberto-reune-10-051-traces-verificadas-para.md) | @NFT_Chen | X | 2026-12-25 |
+| [FloMoT usa difusão contínua sem verificação autorregressiva](../Posts/X/2026-12-25-flomot-usa-difusao-continua-sem-verificacao.md) | @xxxdemo9 | X | 2026-12-25 |
+| [Modelo usa apenas seis tokens latentes para resolver problemas de matemática](../Posts/X/2026-12-25-modelo-usa-apenas-seis-tokens-latentes-para.md) | @0xpipimd | X | 2026-12-25 |
+| [Neutrino-2 comprime Inkling-2-Mini 11× para 4,8 GB](../Posts/X/2026-12-25-neutrino-2-comprime-inkling-2-mini-11-para-4-8-gb.md) | @paperswithcodee | X | 2026-12-25 |
+| [Recurloop preserva estado entre tokens em modelos looped](../Posts/X/2026-12-24-recurloop-preserva-estado-entre-tokens-em-modelos.md) | @GaoDalie_AI | X | 2026-12-24 |
+| [Nested-MoE evita checkpoints comprimidos por faixa de memória](../Posts/X/2026-12-24-nested-moe-evita-checkpoints-comprimidos-por-faixa.md) | @ethantsliu | X | 2026-12-24 |
+| [Pedagogical RL usa professor privilegiado para ensinar o próprio LLM](../Posts/X/2026-12-22-pedagogical-rl-usa-professor-privilegiado-para.md) | @souradipchakr18 | X | 2026-12-22 |
+| [NemoSand transplanta Engram ao Mistral 5 Nano sem novo treino](../Posts/X/2026-12-21-nemosand-transplanta-engram-ao-mistral-5-nano-sem.md) | @rna4219 | X | 2026-12-21 |
+| [Fast Weight External Memory dá memória sem gradientes em tempo de teste](../Posts/X/2026-12-21-fast-weight-external-memory-da-memoria-sem.md) | @paperswithcodee | X | 2026-12-21 |
+| [Sondas causais revelam dois mecanismos por trás do mesmo ganho](../Posts/X/2026-12-20-sondas-causais-revelam-dois-mecanismos-por-tras-do.md) | @gurtej__gill_ | X | 2026-12-20 |
+| [Ramo paralelo no último loop supera loop sequencial extra](../Posts/X/2026-12-20-ramo-paralelo-no-ultimo-loop-supera-loop-sequencial.md) | @VincentLi748309 | X | 2026-12-20 |
 | [Prime Intellect lança INTELLECT-4, pós-treinado do DeepSeek V4 Flash Base](../Posts/X/2026-12-19-prime-intellect-lanca-intellect-4-pos-treinado-do.md) | @samsja19 | X | 2026-12-19 |
 | [Doze métodos de RL pós-treino para raciocínio de LLMs, de 2017 a 2026](../Posts/X/2026-12-18-doze-metodos-de-rl-pos-treino-para-raciocinio-de.md) | @TheTuringPost | X | 2026-12-18 |
 | [Post relata iWSP, método em que um agente escreve os pesos em código](../Posts/X/2026-12-18-post-relata-iwsp-metodo-em-que-um-agente-escreve-os.md) | @thesupermannx | X | 2026-12-18 |

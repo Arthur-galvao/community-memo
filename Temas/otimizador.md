@@ -74,8 +74,11 @@ O otimizador decide como transformar o gradiente em atualizações dos parâmetr
 - [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations): Mais de 60 implementações e tutoriais de papers de deep learning com notas ao lado do código, cobrindo transformers, otimizadores, GANs, aprendizado por reforço, CapsNet e destilação. Escrito em Python com PyTorch, licença MIT.
 - [DeepSpeed](https://github.com/microsoft/DeepSpeed): Biblioteca de otimização para tornar treino e inferência distribuídos fáceis, eficientes e efetivos. O repositório lista os modelos de grande escala treinados com ela.
 
-## Posts (1)
+## Posts (4)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Gated and Higher-Rank Delta Learning generaliza atualizações residuais](../Posts/X/2026-12-25-gated-and-higher-rank-delta-learning-generaliza.md) | @yifanzhang_ | X | 2026-12-25 |
+| [Nesterov Policy Optimization estabiliza RL assíncrono sem esquecimento](../Posts/X/2026-12-25-nesterov-policy-optimization-estabiliza-rl.md) | @paperswithcodee | X | 2026-12-25 |
+| [Agente via MCP altera LR schedule usando índice de 360 técnicas](../Posts/X/2026-12-24-agente-via-mcp-altera-lr-schedule-usando-indice-de.md) | @wthagi | X | 2026-12-24 |
 | [PhiloLM: modelo de 112M treinado do zero só com textos de filosofia](../Posts/Reddit/2026-11-21-philolm-modelo-de-112m-treinado-do-zero-so-com.md) | u/antcroca159 | Reddit | 2026-11-21 |

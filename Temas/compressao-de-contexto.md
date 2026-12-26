@@ -104,10 +104,17 @@ Compressão de contexto é a redução controlada do histórico ou dos documento
 - [yigitkucuk/zerogrep (repositório oficial)](https://github.com/yigitkucuk/zerogrep): Repositório oficial do ZeroGrep, servidor MCP open-source sob licença MIT que funciona como Repo RAM para agentes de código. O README descreve o empacotamento do repositório, das dependências e do histórico do git em um prefixo byte-estável do SubQ Savant 1.4 (até 3.35M tokens), com edições anexadas como diffs e 16 ferramentas MCP. O projeto requer SUBQ_API_KEY e lista benchmarks como 87.4% de F1 micro no Snyk VulnBench 2.0 e 89.1% Acc@1 no SWE-bench Lite.
 - [Introducing Context Highlights](https://www.context.dev/blog/introducing-context-highlights): Post do blog da Context.dev que apresenta o Context Highlights, que devolve trechos relevantes de uma página para uma consulta e reduz os tokens que o agente precisa processar. O texto relata que, em uma adaptação do benchmark WebCode com 250 pares de URL e pergunta, o Context Highlights obteve 76,0% de groundedness com 229 tokens em média, contra 75,6% e 286 tokens do Exa Highlights, e que no SimpleQA Verified alcançou 76,7% de acurácia com 183 tokens.
 
-## Posts (19)
+## Posts (26)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Proteger a camada KV de maior erro não é a melhor escolha](../Posts/X/2026-12-25-proteger-a-camada-kv-de-maior-erro-nao-e-a-melhor.md) | @i_mranjan | X | 2026-12-25 |
+| [Autor relata 4,2M de tokens em memória fixa abaixo de 12 MB](../Posts/X/2026-12-25-autor-relata-4-2m-de-tokens-em-memoria-fixa-abaixo.md) | @RealAntonShur | X | 2026-12-25 |
+| [Slop Sans destila modelo de 9B em fonte que sublinha texto de IA](../Posts/X/2026-12-24-slop-sans-destila-modelo-de-9b-em-fonte-que.md) | @michael_chomsky | X | 2026-12-24 |
+| [Qwenling usa sidecar MES-KV de 10,8 MB para contexto O(1)](../Posts/X/2026-12-24-qwenling-usa-sidecar-mes-kv-de-10-8-mb-para.md) | @mikan_919_main | X | 2026-12-24 |
+| [Neutrino-2 comprime modelo looped de 26,4B para 4,8 GB](../Posts/X/2026-12-24-neutrino-2-comprime-modelo-looped-de-26-4b-para-4-8.md) | @fermion_ai | X | 2026-12-24 |
+| [Nested-MoE evita checkpoints comprimidos por faixa de memória](../Posts/X/2026-12-24-nested-moe-evita-checkpoints-comprimidos-por-faixa.md) | @ethantsliu | X | 2026-12-24 |
+| [Alocador Jenga recupera até 4,92× de vazão em H100](../Posts/X/2026-12-20-alocador-jenga-recupera-ate-4-92-de-vazao-em-h100.md) | @heman10x | X | 2026-12-20 |
 | [Narmer: plugin de KV cache compacta contexto de 4M tokens sem retreinar](../Posts/X/2026-12-18-narmer-plugin-de-kv-cache-compacta-contexto-de-4m.md) | @timgilmour | X | 2026-12-18 |
 | [Skill oficial para auditar e enxugar a configuração do Claude](../Posts/Instagram/2026-12-10-skill-oficial-para-auditar-e-enxugar-a-configuracao.md) | @stridejosh.ai | Instagram | 2026-12-10 |
 | [Google DeepMind: teto geométrico de embeddings vetoriais / RAG](../Posts/X/2026-12-09-google-deepmind-teto-geometrico-de-embeddings.md) | @CrazyShyyt | X | 2026-12-09 |

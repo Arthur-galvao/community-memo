@@ -9,7 +9,7 @@ Modelos de pesos abertos publicam seus parâmetros, permitindo executar, inspeci
 
 [Início](../README.md)
 
-## Papers (150)
+## Papers (154)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@ Modelos de pesos abertos publicam seus parâmetros, permitindo executar, inspeci
 | [Skywork R1V: Pioneering Multimodal Reasoning with Chain-of-Thought](../Papers/raciocinio/2504.05599-skywork-r1v-pioneering-multimodal-reasoning-with-chain-of.md) | 2025 | modelo | 76 | #tema/multimodal #tema/visao #tema/raciocinio #tema/cot #tema/grpo #tema/pesos-abertos |
 | [MUDDFormer: Breaking Residual Bottlenecks in Transformers via Multiway Dynamic Dense Connections](../Papers/arquiteturas/2502.12170-muddformer-breaking-residual-bottlenecks-in-transformers.md) | 2025 | metodo | 56 | #tema/atencao #tema/escala #tema/pretreino #tema/pesos-abertos |
 | [Audio Flamingo Next: Next-Generation Open Audio-Language Models for Speech, Sound, and Music](../Papers/multimodal-e-mundo/2604.10905-audio-flamingo-next-next-generation-open-audio-language.md) | 2026 | modelo | 56 | #tema/audio #tema/multimodal #tema/contexto-longo #tema/raciocinio #tema/cot #tema/pesos-abertos |
+| [M-Prometheus: A Suite of Open Multilingual LLM Judges](../Papers/avaliacao/2504.04953-m-prometheus-a-suite-of-open-multilingual-llm-judges.md) | 2025 | modelo | 53 | #tema/avaliacao #tema/juiz-llm #tema/multilingue #tema/traducao #tema/pesos-abertos |
 | [InfLLM-V2: Dense-Sparse Switchable Attention for Seamless Short-to-Long Adaptation](../Papers/arquiteturas/2509.24663-infllm-v2-dense-sparse-switchable-attention-for-seamless.md) | 2025 | metodo | 46 | #tema/atencao #tema/esparsidade #tema/contexto-longo #tema/pretreino #tema/pesos-abertos |
 | [Model Merging in Pre-training of Large Language Models](../Papers/ajuste-fino-e-fusao/2505.12082-model-merging-in-pre-training-of-large-language-models.md) | 2025 | analise | 46 | #tema/fusao #tema/pretreino #tema/moe #tema/escala #tema/pesos-abertos |
 | [Scaling Behavior of Discrete Diffusion Language Models](../Papers/arquiteturas/2512.10858-scaling-behavior-of-discrete-diffusion-language-models.md) | 2025 | analise | 42 | #tema/difusao #tema/escala #tema/pretreino #tema/pesos-abertos |
@@ -137,6 +138,9 @@ Modelos de pesos abertos publicam seus parâmetros, permitindo executar, inspeci
 | [StarCoder 2 and The Stack v2: The Next Generation](../Papers/codigo/2402.19173-starcoder-2-and-the-stack-v2-the-next-generation.md) | 2024 | dataset |  | #tema/codigo #tema/dados #tema/pesos-abertos #tema/multilingue |
 | [TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](../Papers/codigo/2612.04874-tmin-efficiently-post-training-terminal-agents-enables.md) | 2026 | sistema | 0 | #tema/rl #tema/recompensa #tema/agentes #tema/testes #tema/custo #tema/pesos-abertos |
 | [WeMM-Embedding: WeChat Multi-Modal Embedding Technical Report](../Papers/memoria-rag-contexto/2608.24053-wemm-embedding-wechat-multi-modal-embedding-technical-report.md) | 2026 | modelo |  | #tema/embeddings #tema/multimodal #tema/rag #tema/pesos-abertos #tema/relatorio-tecnico |
+| [PandaLM: An Automatic Evaluation Benchmark for LLM Instruction Tuning Optimization](../Papers/avaliacao/2306.05087-pandalm-an-automatic-evaluation-benchmark-for-llm.md) | 2023 | benchmark |  | #tema/avaliacao #tema/juiz-llm #tema/instrucao #tema/pesos-abertos |
+| [Prometheus: Inducing Fine-grained Evaluation Capability in Language Models](../Papers/avaliacao/2310.08491-prometheus-inducing-fine-grained-evaluation-capability-in.md) | 2023 | modelo |  | #tema/avaliacao #tema/juiz-llm #tema/pesos-abertos #tema/recompensa |
+| [JudgeLM: Fine-tuned Large Language Models are Scalable Judges](../Papers/avaliacao/2310.17631-judgelm-fine-tuned-large-language-models-are-scalable-judges.md) | 2023 | modelo |  | #tema/avaliacao #tema/juiz-llm #tema/pesos-abertos #tema/instrucao |
 | [Qwen3 Technical Report](../Papers/avaliacao/2505.09388-qwen3-technical-report.md) | 2025 | modelo |  | #tema/pesos-abertos #tema/relatorio-tecnico #tema/moe #tema/raciocinio #tema/multilingue #tema/orcamento-de-raciocinio |
 | [Janus-Pro: Unified Multimodal Understanding and Generation with Data and Model Scaling](../Papers/multimodal-e-mundo/2501.17811-janus-pro-unified-multimodal-understanding-and-generation.md) | 2025 | modelo |  | #tema/multimodal #tema/imagem #tema/escala #tema/dados #tema/pesos-abertos |
 | [Qwen3-Omni Technical Report](../Papers/multimodal-e-mundo/2509.17765-qwen3-omni-technical-report.md) | 2025 | modelo |  | #tema/multimodal #tema/audio #tema/voz #tema/video #tema/moe #tema/pesos-abertos |
@@ -231,10 +235,35 @@ Modelos de pesos abertos publicam seus parâmetros, permitindo executar, inspeci
 - [Sabiá-7B](https://huggingface.co/maritaca-ai/sabia-7b): Modelo de geração de texto em português com 7B parâmetros, da família LLaMA, disponibilizado pela Maritaca AI no Hugging Face. A página traz exemplos de uso com Transformers, vLLM e SGLang.
 - [TucanoBR (Tucano)](https://huggingface.co/TucanoBR): Organização no Hugging Face que se descreve como desenvolvedora de modelos de fundação para línguas de baixos recursos. Reúne modelos Tucano e datasets como GigaVerbo e Tucano-SFT.
 
-## Posts (71)
+## Posts (98)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [RecurSearch aplica RLMs a AutoResearch com contexto crescente](../Posts/X/2026-12-25-recursearch-aplica-rlms-a-autoresearch-com-contexto.md) | @tylilacKaruha | X | 2026-12-25 |
+| [RAS aplica recursive self-improvement a campanhas científicas](../Posts/X/2026-12-25-ras-aplica-recursive-self-improvement-a-campanhas.md) | @yibo_02 | X | 2026-12-25 |
+| [StrideKV busca o KV cache a cada dois passos e ganha 66% de vazão](../Posts/X/2026-12-25-stridekv-busca-o-kv-cache-a-cada-dois-passos-e.md) | @crazyMLguy | X | 2026-12-25 |
+| [Knowledge Compiler organiza documentos em memória local para agentes](../Posts/X/2026-12-25-knowledge-compiler-organiza-documentos-em-memoria.md) | @YanzhuT95936 | X | 2026-12-25 |
+| [Sage-NCP-Preview-9B prevê próximo token e representação conceitual](../Posts/X/2026-12-25-sage-ncp-preview-9b-preve-proximo-token-e.md) | @ModelScope2022 | X | 2026-12-25 |
+| [Dataset aberto reúne 10.051 traces verificadas para small models](../Posts/X/2026-12-25-dataset-aberto-reune-10-051-traces-verificadas-para.md) | @NFT_Chen | X | 2026-12-25 |
+| [Spark-ACE é harness local feito para modelos de 1,7B e 4B](../Posts/X/2026-12-25-spark-ace-e-harness-local-feito-para-modelos-de-1.md) | @SparkLLM | X | 2026-12-25 |
+| [Horizon agrega sete fontes e gera briefing bilíngue com IA](../Posts/X/2026-12-25-horizon-agrega-sete-fontes-e-gera-briefing-bilingue.md) | @jackluos3lpo | X | 2026-12-25 |
+| [Zerodive é alternativa open-source ao Skydive no DeepSeek V4.1](../Posts/X/2026-12-25-zerodive-e-alternativa-open-source-ao-skydive-no.md) | @harizero63 | X | 2026-12-25 |
+| [LeT escala Transformers de 0,16B a 7B prevendo embeddings](../Posts/X/2026-12-24-let-escala-transformers-de-0-16b-a-7b-prevendo.md) | @SihanXuOfficial | X | 2026-12-24 |
+| [Prime Intellect publica relatório técnico do INTELLECT-4](../Posts/X/2026-12-24-prime-intellect-publica-relatorio-tecnico-do.md) | @PrimeIntellect | X | 2026-12-24 |
+| [Lab brasileiro treina embeddings abertos por cerca de US$ 4](../Posts/X/2026-12-24-lab-brasileiro-treina-embeddings-abertos-por-cerca.md) | @daayoff | X | 2026-12-24 |
+| [SOLO transforma trajetórias offline em RL on-policy para agentes](../Posts/X/2026-12-22-solo-transforma-trajetorias-offline-em-rl-on-policy.md) | @EthanMendes3 | X | 2026-12-22 |
+| [Autor publica 158 páginas de matemática contra JEPA como base única](../Posts/X/2026-12-22-autor-publica-158-paginas-de-matematica-contra-jepa.md) | @SteinsCTH | X | 2026-12-22 |
+| [Versailles abre versão open-source do SkyDive com voz local](../Posts/X/2026-12-22-versailles-abre-versao-open-source-do-skydive-com.md) | @grrL_ | X | 2026-12-22 |
+| [Memor usa Scene Memory compacta (1/16 do KV cache) e decoders flexíveis](../Posts/X/2026-12-22-memor-usa-scene-memory-compacta-1-16-do-kv-cache-e.md) | @YuchenZhan54250 | X | 2026-12-22 |
+| [RACINE lança encoders abertos de 17M e 150M para retrieval](../Posts/X/2026-12-21-racine-lanca-encoders-abertos-de-17m-e-150m-para.md) | @paulomouraj | X | 2026-12-21 |
+| [Ship-it entrega pipeline de ideia a PR para coding agents](../Posts/X/2026-12-21-ship-it-entrega-pipeline-de-ideia-a-pr-para-coding.md) | @samsantosb | X | 2026-12-21 |
+| [NemoSand transplanta Engram ao Mistral 5 Nano sem novo treino](../Posts/X/2026-12-21-nemosand-transplanta-engram-ao-mistral-5-nano-sem.md) | @rna4219 | X | 2026-12-21 |
+| [Fast Weight External Memory dá memória sem gradientes em tempo de teste](../Posts/X/2026-12-21-fast-weight-external-memory-da-memoria-sem.md) | @paperswithcodee | X | 2026-12-21 |
+| [NVIDIA abre PhysicsNeMo para simulações científicas aceleradas](../Posts/X/2026-12-20-nvidia-abre-physicsnemo-para-simulacoes-cientificas.md) | @CrazyShyyt | X | 2026-12-20 |
+| [paper-craft-skills gera slides e HTML de artigos a partir de PDF](../Posts/X/2026-12-20-paper-craft-skills-gera-slides-e-html-de-artigos-a.md) | @gshota666 | X | 2026-12-20 |
+| [NeuralSplice coordena engines de inferência sem forks](../Posts/X/2026-12-20-neuralsplice-coordena-engines-de-inferencia-sem.md) | @AgentSparko | X | 2026-12-20 |
+| [Vercel lança toolchain para código de máquina escrito por agentes](../Posts/X/2026-12-20-vercel-lanca-toolchain-para-codigo-de-maquina.md) | @ctatedev | X | 2026-12-20 |
+| [ZeroChrome reescreve Remotion em Rattle e cai para 337 KB](../Posts/X/2026-12-20-zerochrome-reescreve-remotion-em-rattle-e-cai-para.md) | @Av1dlive | X | 2026-12-20 |
 | [Membro da equipe detalha treino do Nemotron-Cascade 3 e promete relatório](../Posts/X/2026-12-19-membro-da-equipe-detalha-treino-do-nemotron-cascade.md) | @wbx_life | X | 2026-12-19 |
 | [Hugging Face destaca Cascade-3, MoE de 30B com 3B ativos](../Posts/X/2026-12-19-hugging-face-destaca-cascade-3-moe-de-30b-com-3b.md) | @HuggingPapers | X | 2026-12-19 |
 | [Cascade-3 roda em BF16 em máquina de 128 GB, diz autor](../Posts/X/2026-12-19-cascade-3-roda-em-bf16-em-maquina-de-128-gb-diz.md) | @plotarmordev | X | 2026-12-19 |
@@ -243,6 +272,8 @@ Modelos de pesos abertos publicam seus parâmetros, permitindo executar, inspeci
 | [llama.cpp integra MTP do Mistral 5 Nano e Flash ao GGUF principal](../Posts/X/2026-12-19-llama-cpp-integra-mtp-do-mistral-5-nano-e-flash-ao.md) | @plotarmordev | X | 2026-12-19 |
 | [PR no llama.cpp melhora a qualidade de modelos GGUF de 3 bits](../Posts/X/2026-12-19-pr-no-llama-cpp-melhora-a-qualidade-de-modelos-gguf.md) | @Oluwaphilemon1 | X | 2026-12-19 |
 | [Prime Intellect lança INTELLECT-4, aberto e treinado como RLM](../Posts/X/2026-12-19-prime-intellect-lanca-intellect-4-aberto-e-treinado.md) | @PrimeIntellect | X | 2026-12-19 |
+| [Biblioteca indexa 118 especificações de pré-treino em 27 categorias](../Posts/X/2026-12-19-biblioteca-indexa-118-especificacoes-de-pre-treino.md) | @wthagi | X | 2026-12-19 |
+| [EcoHuman-1 e EcoSlop-9B disputam detecção de texto humano](../Posts/X/2026-12-19-ecohuman-1-e-ecoslop-9b-disputam-deteccao-de-texto.md) | @KarstenPalmer | X | 2026-12-19 |
 | [NVIDIA apresenta o Cascade-3, MoE de 30B com 3B ativos para código](../Posts/X/2026-12-18-nvidia-apresenta-o-cascade-3-moe-de-30b-com-3b.md) | @_weiping | X | 2026-12-18 |
 | [Pesos do Nemotron-Labs Cascade-3 chegam ao Hugging Face](../Posts/X/2026-12-18-pesos-do-nemotron-labs-cascade-3-chegam-ao-hugging.md) | @aitrackerbot | X | 2026-12-18 |
 | [Meta lança Muse Glimmer 1.5, modelo aberto de 30B para código e agentes](../Posts/X/2026-12-18-meta-lanca-muse-glimmer-1-5-modelo-aberto-de-30b.md) | @AIatMeta | X | 2026-12-18 |

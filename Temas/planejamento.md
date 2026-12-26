@@ -108,8 +108,12 @@ Planejamento é decompor um objetivo em passos ordenados e revisar o plano confo
 - [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents): Post de engenharia da Anthropic que distingue workflows (caminhos pré-definidos) de agentes (que dirigem o próprio processo e o uso de ferramentas). Apresenta padrões como encadeamento de prompts, roteamento, paralelização, orquestrador-trabalhadores e avaliador-otimizador, além de recomendações para projetar ferramentas.
 - [Agents](https://huyenchip.com/2025/01/07/agents.html): Post longo que define um agente pelo ambiente em que opera e pelas ações que pode executar via ferramentas. Cobre planejamento, função calling, reflexão e correção de erro, além de modos de falha de agentes e como avaliá-los por planejamento, execução de ferramentas e eficiência.
 
-## Posts (1)
+## Posts (5)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [A²-JEPA melhora planejamento com metas não vistas de 23,9% a 71,9%](../Posts/X/2026-12-25-a2-jepa-melhora-planejamento-com-metas-nao-vistas.md) | @Zhiwei4869 | X | 2026-12-25 |
+| [RecurSearch aplica RLMs a AutoResearch com contexto crescente](../Posts/X/2026-12-25-recursearch-aplica-rlms-a-autoresearch-com-contexto.md) | @tylilacKaruha | X | 2026-12-25 |
+| [Baba Bench Hard avalia planejamento de longo horizonte sem ferramentas](../Posts/X/2026-12-25-baba-bench-hard-avalia-planejamento-de-longo.md) | @MaroczyBind | X | 2026-12-25 |
+| [SOLO transforma trajetórias offline em RL on-policy para agentes](../Posts/X/2026-12-22-solo-transforma-trajetorias-offline-em-rl-on-policy.md) | @EthanMendes3 | X | 2026-12-22 |
 | [Action Decision Models ajudam agentes de computer-use a escolher a próxima ação](../Posts/X/2026-12-13-action-decision-models-ajudam-agentes-de-computer.md) | @askalphaxiv | X | 2026-12-13 |

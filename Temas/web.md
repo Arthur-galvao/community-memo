@@ -9,7 +9,7 @@ A web é o conjunto de páginas e serviços acessíveis por protocolos de rede, 
 
 [Início](../README.md)
 
-## Papers (26)
+## Papers (27)
 
 | Paper | Ano | Tipo | Citações | Temas |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ A web é o conjunto de páginas e serviços acessíveis por protocolos de rede, 
 | [WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents](../Papers/multimodal-e-mundo/2611.17955-webarena-pro-a-heterogeneous-multimodal-reproducible.md) | 2026 | benchmark | 1 | #tema/agentes #tema/benchmark #tema/avaliacao #tema/multimodal #tema/web #tema/uso-de-computador |
 | [WebGPT: Browser-assisted question-answering with human feedback](../Papers/agentes/2112.09332-webgpt-browser-assisted-question-answering-with-human.md) | 2021 | metodo |  | #tema/agentes #tema/web #tema/ferramentas #tema/rlhf #tema/recompensa |
 | [WebArena: A Realistic Web Environment for Building Autonomous Agents](../Papers/agentes/2307.13854-webarena-a-realistic-web-environment-for-building.md) | 2023 | benchmark |  | #tema/web #tema/agentes #tema/benchmark #tema/avaliacao #tema/uso-de-computador |
+| [Auditing Web Agent Evaluation on WebArena-Lite: Human Review of Outcomes and Trajectories](../Papers/avaliacao/2610.01491-auditing-web-agent-evaluation-on-webarena-lite-human-review.md) | 2026 | analise |  | #tema/avaliacao #tema/agentes #tema/web #tema/harness |
 | [LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics](../Papers/interpretabilidade/2611.41539-lenslapse-in-browser-logit-lens-for-interactive-exploration.md) | 2026 | sistema | 0 | #tema/interpretabilidade #tema/ferramentas #tema/web #tema/multilingue #tema/privacidade |
 | [WebInject: Prompt Injection Attack to Web Agents](../Papers/seguranca-e-honestidade/2505.11717-webinject-prompt-injection-attack-to-web-agents.md) | 2025 | metodo |  | #tema/prompt-injection #tema/agentes #tema/multimodal #tema/web #tema/seguranca |
 | [EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents](../Papers/portugues-e-multilingue/2612.16826-evidencequest-a-woven-deterministically-graded-benchmark.md) | 2026 | benchmark | 0 | #tema/portugues #tema/agentes #tema/benchmark #tema/ferramentas #tema/web #tema/avaliacao |
@@ -63,10 +64,13 @@ A web é o conjunto de páginas e serviços acessíveis por protocolos de rede, 
 - [Free People API (Monid)](https://monid.ai/lp/free-people-api): Página da Monid para a Free People API, que oferece quatro endpoints de custo zero para o agente buscar pessoas em linguagem natural ou por cargo, empresa e localização, ler perfis completos do LinkedIn e encontrar e-mails de trabalho. O texto fala em uma chave só, sem assinaturas, e cita configuração via SKILL.md para agentes.
 - [Free Social API (Monid)](https://monid.ai/lp/free-social-api): Página da Monid para a Free Social API, que deixa agentes buscarem no Reddit, TikTok e YouTube, lerem criadores e extraírem transcrições por custo zero, sem assinaturas. A página lista endpoints gratuitos como busca e posts do Reddit, perfis e transcrições do TikTok e busca, vídeo, transcrição e comentários do YouTube.
 
-## Posts (13)
+## Posts (16)
 
 | Post | Autor | Rede | Data |
 |---|---|---|---|
+| [Horizon agrega sete fontes e gera briefing bilíngue com IA](../Posts/X/2026-12-25-horizon-agrega-sete-fontes-e-gera-briefing-bilingue.md) | @jackluos3lpo | X | 2026-12-25 |
+| [Autor mapeia 12 endpoints públicos da API fxtwitter para agentes](../Posts/X/2026-12-24-autor-mapeia-12-endpoints-publicos-da-api-fxtwitter.md) | @voidJan | X | 2026-12-24 |
+| [Pack gratuito reúne skills de web-scraping e motion design](../Posts/X/2026-12-21-pack-gratuito-reune-skills-de-web-scraping-e-motion.md) | @greco_dev | X | 2026-12-21 |
 | [Context.dev lança CLI v2 em Go com busca e scraping no terminal](../Posts/X/2026-12-18-context-dev-lanca-cli-v2-em-go-com-busca-e-scraping.md) | @getcontextdev | X | 2026-12-18 |
 | [Autor ligado à Context.dev destaca CLI v2 reescrita em Go](../Posts/X/2026-12-18-autor-ligado-a-context-dev-destaca-cli-v2-reescrita.md) | @mynameisyahia | X | 2026-12-18 |
 | [Context.dev lança Brand Intelligence para agentes](../Posts/X/2026-12-17-context-dev-lanca-brand-intelligence-para-agentes.md) | @getcontextdev | X | 2026-12-17 |
